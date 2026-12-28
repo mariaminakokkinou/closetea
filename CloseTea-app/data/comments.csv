@@ -1,0 +1,361 @@
+comment_id,outfit_id,user_id,text,created_at
+m0000,o0220,u109,Stealing this layering idea.,2026-12-22T21:02:37.903141+00:00
+m0001,o1160,u051,That color is so good.,2026-12-13T14:02:37.903141+00:00
+m0002,o0409,u075,Stealing this layering idea.,2026-12-20T22:02:37.903141+00:00
+m0003,o1143,u158,Such a good look ✨,2026-12-21T14:02:37.903141+00:00
+m0004,o0022,u177,Where did you find those shoes?,2026-12-12T23:02:37.903141+00:00
+m0005,o0503,u076,That color is so good.,2026-12-23T13:02:37.903141+00:00
+m0006,o0174,u040,Such a good look ✨,2026-12-12T19:02:37.903141+00:00
+m0007,o0067,u011,Stealing this layering idea.,2026-12-28T04:02:37.903141+00:00
+m0008,o0342,u157,Where did you find those shoes?,2026-12-09T04:02:37.903141+00:00
+m0009,o0450,u146,That color is so good.,2026-12-25T22:02:37.903141+00:00
+m0010,o0974,u035,That color is so good.,2026-12-22T19:02:37.903141+00:00
+m0011,o1386,u059,Stealing this layering idea.,2026-12-12T19:02:37.903141+00:00
+m0012,o1103,u038,Love how this all comes together!,2026-12-21T13:02:37.903141+00:00
+m0013,o0963,u001,That color is so good.,2026-12-25T02:02:37.903141+00:00
+m0014,o1407,u176,Where did you find those shoes?,2026-12-23T02:02:37.903141+00:00
+m0015,o1375,u105,Where did you find those shoes?,2026-12-16T08:02:37.903141+00:00
+m0016,o0877,u040,Where did you find those shoes?,2026-12-16T21:02:37.903141+00:00
+m0017,o0443,u001,Such a good look ✨,2026-12-21T23:02:37.903141+00:00
+m0018,o0663,u056,Such a good look ✨,2026-12-27T12:02:37.903141+00:00
+m0019,o0394,u160,Where did you find those shoes?,2026-12-28T04:02:37.903141+00:00
+m0020,o1202,u131,Such a good look ✨,2026-12-26T13:02:37.903141+00:00
+m0021,o0967,u097,Where did you find those shoes?,2026-12-21T01:02:37.903141+00:00
+m0022,o0247,u029,Such a good look ✨,2026-12-11T22:02:37.903141+00:00
+m0023,o1037,u073,Stealing this layering idea.,2026-12-27T01:02:37.903141+00:00
+m0024,o0089,u162,Where did you find those shoes?,2026-12-25T02:02:37.903141+00:00
+m0025,o1029,u013,Such a good look ✨,2026-12-16T08:02:37.903141+00:00
+m0026,o1173,u154,That color is so good.,2026-12-26T06:02:37.903141+00:00
+m0027,o1411,u114,Stealing this layering idea.,2026-12-22T10:02:37.903141+00:00
+m0028,o1289,u194,That color is so good.,2026-12-14T12:02:37.903141+00:00
+m0029,o0425,u105,Stealing this layering idea.,2026-12-21T08:02:37.903141+00:00
+m0030,o0382,u145,Where did you find those shoes?,2026-12-16T04:02:37.903141+00:00
+m0031,o1486,u118,Such a good look ✨,2026-12-27T13:02:37.903141+00:00
+m0032,o1444,u022,Such a good look ✨,2026-12-16T08:02:37.903141+00:00
+m0033,o0640,u175,Such a good look ✨,2026-12-24T04:02:37.903141+00:00
+m0034,o0041,u034,That color is so good.,2026-12-12T22:02:37.903141+00:00
+m0035,o0833,u046,Where did you find those shoes?,2026-12-25T08:02:37.903141+00:00
+m0036,o0491,u174,That color is so good.,2026-12-22T22:02:37.903141+00:00
+m0037,o0029,u138,Such a good look ✨,2026-12-24T12:02:37.903141+00:00
+m0038,o1359,u068,Stealing this layering idea.,2026-12-26T06:02:37.903141+00:00
+m0039,o0211,u172,Stealing this layering idea.,2026-12-19T20:02:37.903141+00:00
+m0040,o1135,u163,Stealing this layering idea.,2026-12-23T04:02:37.903141+00:00
+m0041,o1310,u074,Where did you find those shoes?,2026-12-26T03:02:37.903141+00:00
+m0042,o0092,u185,Such a good look ✨,2026-12-10T04:02:37.903141+00:00
+m0043,o1153,u129,Where did you find those shoes?,2026-12-09T17:02:37.903141+00:00
+m0044,o0151,u086,Where did you find those shoes?,2026-12-13T02:02:37.903141+00:00
+m0045,o0500,u048,That color is so good.,2026-12-13T15:02:37.903141+00:00
+m0046,o0728,u037,That color is so good.,2026-12-15T01:02:37.903141+00:00
+m0047,o0740,u129,Love how this all comes together!,2026-12-23T00:02:37.903141+00:00
+m0048,o1260,u008,Such a good look ✨,2026-12-24T00:02:37.903141+00:00
+m0049,o1147,u175,Love how this all comes together!,2026-12-12T15:02:37.903141+00:00
+m0050,o0548,u120,Stealing this layering idea.,2026-12-19T11:02:37.903141+00:00
+m0051,o0831,u158,Where did you find those shoes?,2026-12-09T23:02:37.903141+00:00
+m0052,o0076,u152,Such a good look ✨,2026-12-10T22:02:37.903141+00:00
+m0053,o0691,u173,That color is so good.,2026-12-18T08:02:37.903141+00:00
+m0054,o0585,u044,Stealing this layering idea.,2026-12-15T18:02:37.903141+00:00
+m0055,o0392,u001,Where did you find those shoes?,2026-12-17T05:02:37.903141+00:00
+m0056,o1479,u135,Such a good look ✨,2026-12-11T12:02:37.903141+00:00
+m0057,o0059,u089,Such a good look ✨,2026-12-16T18:02:37.903141+00:00
+m0058,o0802,u097,That color is so good.,2026-12-24T14:02:37.903141+00:00
+m0059,o0391,u095,Where did you find those shoes?,2026-12-17T18:02:37.903141+00:00
+m0060,o1082,u057,Such a good look ✨,2026-12-26T23:02:37.903141+00:00
+m0061,o0398,u048,That color is so good.,2026-12-10T17:02:37.903141+00:00
+m0062,o0317,u179,Such a good look ✨,2026-12-15T10:02:37.903141+00:00
+m0063,o0969,u117,Where did you find those shoes?,2026-12-25T08:02:37.903141+00:00
+m0064,o0343,u014,Where did you find those shoes?,2026-12-24T02:02:37.903141+00:00
+m0065,o0836,u167,Love how this all comes together!,2026-12-18T18:02:37.903141+00:00
+m0066,o0020,u186,Where did you find those shoes?,2026-12-24T22:02:37.903141+00:00
+m0067,o0173,u171,Such a good look ✨,2026-12-15T17:02:37.903141+00:00
+m0068,o1246,u110,Love how this all comes together!,2026-12-25T09:02:37.903141+00:00
+m0069,o1433,u140,Love how this all comes together!,2026-12-18T17:02:37.903141+00:00
+m0070,o0879,u138,Stealing this layering idea.,2026-12-26T13:02:37.903141+00:00
+m0071,o0520,u163,Such a good look ✨,2026-12-22T07:02:37.903141+00:00
+m0072,o0076,u086,Love how this all comes together!,2026-12-18T10:02:37.903141+00:00
+m0073,o0665,u153,Love how this all comes together!,2026-12-16T09:02:37.903141+00:00
+m0074,o1134,u174,That color is so good.,2026-12-20T02:02:37.903141+00:00
+m0075,o1228,u043,Such a good look ✨,2026-12-11T19:02:37.903141+00:00
+m0076,o1133,u005,Such a good look ✨,2026-12-09T15:02:37.903141+00:00
+m0077,o1428,u070,Where did you find those shoes?,2026-12-27T09:02:37.903141+00:00
+m0078,o0303,u190,Stealing this layering idea.,2026-12-21T08:02:37.903141+00:00
+m0079,o1322,u035,Such a good look ✨,2026-12-16T09:02:37.903141+00:00
+m0080,o0254,u081,Love how this all comes together!,2026-12-10T05:02:37.903141+00:00
+m0081,o0813,u087,Love how this all comes together!,2026-12-08T13:02:37.903141+00:00
+m0082,o1048,u094,Love how this all comes together!,2026-12-22T03:02:37.903141+00:00
+m0083,o0619,u182,Love how this all comes together!,2026-12-21T12:02:37.903141+00:00
+m0084,o1234,u191,That color is so good.,2026-12-15T13:02:37.903141+00:00
+m0085,o0060,u004,Such a good look ✨,2026-12-09T00:02:37.903141+00:00
+m0086,o1488,u022,Stealing this layering idea.,2026-12-22T19:02:37.903141+00:00
+m0087,o0032,u028,That color is so good.,2026-12-13T07:02:37.903141+00:00
+m0088,o0537,u171,Such a good look ✨,2026-12-14T03:02:37.903141+00:00
+m0089,o0597,u087,Stealing this layering idea.,2026-12-09T22:02:37.903141+00:00
+m0090,o1182,u125,Such a good look ✨,2026-12-26T09:02:37.903141+00:00
+m0091,o0206,u110,Love how this all comes together!,2026-12-13T03:02:37.903141+00:00
+m0092,o1399,u043,Where did you find those shoes?,2026-12-18T21:02:37.903141+00:00
+m0093,o0311,u047,Stealing this layering idea.,2026-12-12T22:02:37.903141+00:00
+m0094,o1016,u066,Such a good look ✨,2026-12-09T06:02:37.903141+00:00
+m0095,o1230,u127,Stealing this layering idea.,2026-12-25T03:02:37.903141+00:00
+m0096,o0643,u128,Where did you find those shoes?,2026-12-14T04:02:37.903141+00:00
+m0097,o0588,u094,Love how this all comes together!,2026-12-10T08:02:37.903141+00:00
+m0098,o0962,u147,That color is so good.,2026-12-26T19:02:37.903141+00:00
+m0099,o1246,u009,Stealing this layering idea.,2026-12-27T11:02:37.903141+00:00
+m0100,o0536,u151,Such a good look ✨,2026-12-13T18:02:37.903141+00:00
+m0101,o1369,u148,Stealing this layering idea.,2026-12-10T19:02:37.903141+00:00
+m0102,o0401,u145,Where did you find those shoes?,2026-12-18T23:02:37.903141+00:00
+m0103,o0819,u028,Such a good look ✨,2026-12-22T16:02:37.903141+00:00
+m0104,o0977,u030,Such a good look ✨,2026-12-15T13:02:37.903141+00:00
+m0105,o0145,u179,Love how this all comes together!,2026-12-20T14:02:37.903141+00:00
+m0106,o0312,u148,Where did you find those shoes?,2026-12-26T04:02:37.903141+00:00
+m0107,o0598,u061,Where did you find those shoes?,2026-12-10T11:02:37.903141+00:00
+m0108,o1361,u057,Love how this all comes together!,2026-12-08T16:02:37.903141+00:00
+m0109,o0533,u188,Love how this all comes together!,2026-12-09T02:02:37.903141+00:00
+m0110,o0493,u034,Stealing this layering idea.,2026-12-12T03:02:37.903141+00:00
+m0111,o0282,u158,That color is so good.,2026-12-10T12:02:37.903141+00:00
+m0112,o1156,u144,Where did you find those shoes?,2026-12-21T13:02:37.903141+00:00
+m0113,o0948,u048,Love how this all comes together!,2026-12-14T23:02:37.903141+00:00
+m0114,o1125,u000,Love how this all comes together!,2026-12-21T19:02:37.903141+00:00
+m0115,o0952,u183,Stealing this layering idea.,2026-12-19T05:02:37.903141+00:00
+m0116,o1172,u056,Love how this all comes together!,2026-12-25T00:02:37.903141+00:00
+m0117,o1253,u097,Stealing this layering idea.,2026-12-15T18:02:37.903141+00:00
+m0118,o0525,u167,Stealing this layering idea.,2026-12-23T15:02:37.903141+00:00
+m0119,o0356,u064,Where did you find those shoes?,2026-12-26T07:02:37.903141+00:00
+m0120,o0685,u011,Stealing this layering idea.,2026-12-10T03:02:37.903141+00:00
+m0121,o0737,u132,That color is so good.,2026-12-20T15:02:37.903141+00:00
+m0122,o0204,u097,Stealing this layering idea.,2026-12-20T21:02:37.903141+00:00
+m0123,o0398,u083,Where did you find those shoes?,2026-12-26T22:02:37.903141+00:00
+m0124,o0667,u127,Such a good look ✨,2026-12-19T19:02:37.903141+00:00
+m0125,o1160,u118,Such a good look ✨,2026-12-20T14:02:37.903141+00:00
+m0126,o0187,u161,Love how this all comes together!,2026-12-10T18:02:37.903141+00:00
+m0127,o1300,u047,Stealing this layering idea.,2026-12-11T09:02:37.903141+00:00
+m0128,o0147,u105,Stealing this layering idea.,2026-12-20T16:02:37.903141+00:00
+m0129,o0458,u080,That color is so good.,2026-12-25T13:02:37.903141+00:00
+m0130,o1000,u171,Such a good look ✨,2026-12-16T01:02:37.903141+00:00
+m0131,o0983,u114,Such a good look ✨,2026-12-12T10:02:37.903141+00:00
+m0132,o1216,u096,That color is so good.,2026-12-24T10:02:37.903141+00:00
+m0133,o0925,u113,Love how this all comes together!,2026-12-12T23:02:37.903141+00:00
+m0134,o0153,u188,Stealing this layering idea.,2026-12-14T22:02:37.903141+00:00
+m0135,o1043,u137,Stealing this layering idea.,2026-12-16T12:02:37.903141+00:00
+m0136,o0732,u163,That color is so good.,2026-12-19T16:02:37.903141+00:00
+m0137,o1148,u037,That color is so good.,2026-12-27T06:02:37.903141+00:00
+m0138,o1027,u102,Where did you find those shoes?,2026-12-10T09:02:37.903141+00:00
+m0139,o1391,u013,Love how this all comes together!,2026-12-10T16:02:37.903141+00:00
+m0140,o0940,u133,Where did you find those shoes?,2026-12-16T15:02:37.903141+00:00
+m0141,o0599,u047,Where did you find those shoes?,2026-12-25T08:02:37.903141+00:00
+m0142,o0861,u150,Such a good look ✨,2026-12-26T23:02:37.903141+00:00
+m0143,o0309,u158,Love how this all comes together!,2026-12-15T03:02:37.903141+00:00
+m0144,o0880,u075,Stealing this layering idea.,2026-12-20T12:02:37.903141+00:00
+m0145,o0769,u000,Love how this all comes together!,2026-12-17T10:02:37.903141+00:00
+m0146,o1135,u133,Stealing this layering idea.,2026-12-15T05:02:37.903141+00:00
+m0147,o1071,u176,That color is so good.,2026-12-21T19:02:37.903141+00:00
+m0148,o1293,u050,Where did you find those shoes?,2026-12-12T12:02:37.903141+00:00
+m0149,o0354,u068,Love how this all comes together!,2026-12-17T16:02:37.903141+00:00
+m0150,o0350,u039,That color is so good.,2026-12-18T19:02:37.903141+00:00
+m0151,o1483,u049,Where did you find those shoes?,2026-12-19T17:02:37.903141+00:00
+m0152,o0822,u058,Such a good look ✨,2026-12-10T18:02:37.903141+00:00
+m0153,o0483,u130,Love how this all comes together!,2026-12-23T04:02:37.903141+00:00
+m0154,o1341,u132,Such a good look ✨,2026-12-14T08:02:37.903141+00:00
+m0155,o0779,u157,Where did you find those shoes?,2026-12-09T01:02:37.903141+00:00
+m0156,o1281,u071,That color is so good.,2026-12-21T04:02:37.903141+00:00
+m0157,o0710,u031,Stealing this layering idea.,2026-12-18T23:02:37.903141+00:00
+m0158,o1043,u071,That color is so good.,2026-12-11T14:02:37.903141+00:00
+m0159,o0959,u044,Love how this all comes together!,2026-12-17T21:02:37.903141+00:00
+m0160,o0659,u151,That color is so good.,2026-12-14T21:02:37.903141+00:00
+m0161,o0812,u181,Such a good look ✨,2026-12-14T03:02:37.903141+00:00
+m0162,o0126,u101,That color is so good.,2026-12-12T21:02:37.903141+00:00
+m0163,o1023,u033,Stealing this layering idea.,2026-12-12T10:02:37.903141+00:00
+m0164,o1144,u039,Where did you find those shoes?,2026-12-12T04:02:37.903141+00:00
+m0165,o1280,u179,Where did you find those shoes?,2026-12-25T21:02:37.903141+00:00
+m0166,o1452,u053,Stealing this layering idea.,2026-12-08T13:02:37.903141+00:00
+m0167,o0478,u172,That color is so good.,2026-12-26T07:02:37.903141+00:00
+m0168,o0341,u002,Such a good look ✨,2026-12-11T00:02:37.903141+00:00
+m0169,o0816,u045,Where did you find those shoes?,2026-12-16T10:02:37.903141+00:00
+m0170,o0146,u019,Where did you find those shoes?,2026-12-14T11:02:37.903141+00:00
+m0171,o0263,u104,Such a good look ✨,2026-12-23T04:02:37.903141+00:00
+m0172,o0919,u092,Such a good look ✨,2026-12-19T23:02:37.903141+00:00
+m0173,o0228,u114,Love how this all comes together!,2026-12-24T08:02:37.903141+00:00
+m0174,o0717,u105,Love how this all comes together!,2026-12-18T23:02:37.903141+00:00
+m0175,o1354,u022,Such a good look ✨,2026-12-24T23:02:37.903141+00:00
+m0176,o0865,u103,Love how this all comes together!,2026-12-23T13:02:37.903141+00:00
+m0177,o1452,u077,Love how this all comes together!,2026-12-12T15:02:37.903141+00:00
+m0178,o1376,u069,Where did you find those shoes?,2026-12-11T13:02:37.903141+00:00
+m0179,o0126,u058,Love how this all comes together!,2026-12-25T23:02:37.903141+00:00
+m0180,o1250,u103,Stealing this layering idea.,2026-12-21T04:02:37.903141+00:00
+m0181,o1346,u155,Stealing this layering idea.,2026-12-13T08:02:37.903141+00:00
+m0182,o1052,u112,Such a good look ✨,2026-12-24T17:02:37.903141+00:00
+m0183,o0577,u103,Love how this all comes together!,2026-12-16T07:02:37.903141+00:00
+m0184,o0333,u127,Stealing this layering idea.,2026-12-13T21:02:37.903141+00:00
+m0185,o1352,u098,Love how this all comes together!,2026-12-13T16:02:37.903141+00:00
+m0186,o1199,u080,Such a good look ✨,2026-12-19T12:02:37.903141+00:00
+m0187,o1250,u022,That color is so good.,2026-12-25T15:02:37.903141+00:00
+m0188,o1284,u180,Love how this all comes together!,2026-12-13T12:02:37.903141+00:00
+m0189,o1497,u105,Where did you find those shoes?,2026-12-16T03:02:37.903141+00:00
+m0190,o0267,u037,Where did you find those shoes?,2026-12-28T08:02:37.903141+00:00
+m0191,o0149,u010,Such a good look ✨,2026-12-25T20:02:37.903141+00:00
+m0192,o0956,u196,That color is so good.,2026-12-24T02:02:37.903141+00:00
+m0193,o0784,u046,Love how this all comes together!,2026-12-08T22:02:37.903141+00:00
+m0194,o0864,u196,Love how this all comes together!,2026-12-27T07:02:37.903141+00:00
+m0195,o0727,u094,Such a good look ✨,2026-12-21T13:02:37.903141+00:00
+m0196,o1153,u138,Stealing this layering idea.,2026-12-15T11:02:37.903141+00:00
+m0197,o0048,u022,Where did you find those shoes?,2026-12-23T14:02:37.903141+00:00
+m0198,o0814,u164,Love how this all comes together!,2026-12-09T10:02:37.903141+00:00
+m0199,o0529,u081,Stealing this layering idea.,2026-12-12T02:02:37.903141+00:00
+m0200,o1179,u149,Such a good look ✨,2026-12-21T14:02:37.903141+00:00
+m0201,o0762,u014,Stealing this layering idea.,2026-12-20T03:02:37.903141+00:00
+m0202,o0736,u147,That color is so good.,2026-12-17T12:02:37.903141+00:00
+m0203,o1430,u112,Such a good look ✨,2026-12-20T14:02:37.903141+00:00
+m0204,o0468,u025,Where did you find those shoes?,2026-12-12T16:02:37.903141+00:00
+m0205,o0191,u051,Stealing this layering idea.,2026-12-19T04:02:37.903141+00:00
+m0206,o0687,u134,Love how this all comes together!,2026-12-26T00:02:37.903141+00:00
+m0207,o0791,u108,Love how this all comes together!,2026-12-24T16:02:37.903141+00:00
+m0208,o0151,u015,Such a good look ✨,2026-12-12T00:02:37.903141+00:00
+m0209,o0898,u109,Love how this all comes together!,2026-12-23T14:02:37.903141+00:00
+m0210,o0911,u120,That color is so good.,2026-12-17T20:02:37.903141+00:00
+m0211,o1320,u183,Such a good look ✨,2026-12-22T17:02:37.903141+00:00
+m0212,o0939,u177,That color is so good.,2026-12-25T21:02:37.903141+00:00
+m0213,o0966,u073,Stealing this layering idea.,2026-12-11T03:02:37.903141+00:00
+m0214,o1193,u058,Where did you find those shoes?,2026-12-27T07:02:37.903141+00:00
+m0215,o1244,u076,Love how this all comes together!,2026-12-17T23:02:37.903141+00:00
+m0216,o1228,u059,Where did you find those shoes?,2026-12-16T06:02:37.903141+00:00
+m0217,o1217,u070,That color is so good.,2026-12-17T18:02:37.903141+00:00
+m0218,o0893,u133,Where did you find those shoes?,2026-12-17T08:02:37.903141+00:00
+m0219,o0496,u110,Where did you find those shoes?,2026-12-09T23:02:37.903141+00:00
+m0220,o0262,u018,Such a good look ✨,2026-12-23T09:02:37.903141+00:00
+m0221,o1391,u040,Such a good look ✨,2026-12-10T05:02:37.903141+00:00
+m0222,o0882,u073,Such a good look ✨,2026-12-24T06:02:37.903141+00:00
+m0223,o1438,u120,Such a good look ✨,2026-12-28T09:02:37.903141+00:00
+m0224,o0293,u071,Love how this all comes together!,2026-12-13T06:02:37.903141+00:00
+m0225,o0805,u122,That color is so good.,2026-12-24T05:02:37.903141+00:00
+m0226,o0571,u095,Stealing this layering idea.,2026-12-18T13:02:37.903141+00:00
+m0227,o0137,u125,Stealing this layering idea.,2026-12-18T09:02:37.903141+00:00
+m0228,o0954,u119,That color is so good.,2026-12-22T23:02:37.903141+00:00
+m0229,o0983,u009,Such a good look ✨,2026-12-08T21:02:37.903141+00:00
+m0230,o0602,u094,That color is so good.,2026-12-19T02:02:37.903141+00:00
+m0231,o0555,u140,Such a good look ✨,2026-12-16T18:02:37.903141+00:00
+m0232,o1211,u122,Love how this all comes together!,2026-12-20T02:02:37.903141+00:00
+m0233,o0917,u177,Such a good look ✨,2026-12-13T16:02:37.903141+00:00
+m0234,o0570,u027,Such a good look ✨,2026-12-14T10:02:37.903141+00:00
+m0235,o0097,u155,Such a good look ✨,2026-12-15T08:02:37.903141+00:00
+m0236,o0583,u056,Such a good look ✨,2026-12-16T16:02:37.903141+00:00
+m0237,o0016,u040,Love how this all comes together!,2026-12-18T15:02:37.903141+00:00
+m0238,o1274,u128,That color is so good.,2026-12-15T02:02:37.903141+00:00
+m0239,o1041,u130,Love how this all comes together!,2026-12-21T19:02:37.903141+00:00
+m0240,o1426,u090,Stealing this layering idea.,2026-12-12T05:02:37.903141+00:00
+m0241,o1269,u176,Love how this all comes together!,2026-12-14T12:02:37.903141+00:00
+m0242,o0659,u026,Stealing this layering idea.,2026-12-26T01:02:37.903141+00:00
+m0243,o0008,u034,Stealing this layering idea.,2026-12-19T14:02:37.903141+00:00
+m0244,o1312,u143,Stealing this layering idea.,2026-12-16T11:02:37.903141+00:00
+m0245,o0194,u069,Love how this all comes together!,2026-12-09T00:02:37.903141+00:00
+m0246,o0707,u144,Such a good look ✨,2026-12-08T20:02:37.903141+00:00
+m0247,o0878,u029,Such a good look ✨,2026-12-13T18:02:37.903141+00:00
+m0248,o1430,u026,Stealing this layering idea.,2026-12-15T11:02:37.903141+00:00
+m0249,o0128,u089,Where did you find those shoes?,2026-12-25T03:02:37.903141+00:00
+m0250,o0004,u135,Where did you find those shoes?,2026-12-22T20:02:37.903141+00:00
+m0251,o1061,u096,Stealing this layering idea.,2026-12-09T07:02:37.903141+00:00
+m0252,o0985,u084,That color is so good.,2026-12-25T13:02:37.903141+00:00
+m0253,o0791,u136,That color is so good.,2026-12-10T18:02:37.903141+00:00
+m0254,o1135,u098,Love how this all comes together!,2026-12-18T15:02:37.903141+00:00
+m0255,o1082,u106,Such a good look ✨,2026-12-10T18:02:37.903141+00:00
+m0256,o0339,u155,Love how this all comes together!,2026-12-25T22:02:37.903141+00:00
+m0257,o1114,u122,Stealing this layering idea.,2026-12-09T05:02:37.903141+00:00
+m0258,o1413,u189,That color is so good.,2026-12-17T12:02:37.903141+00:00
+m0259,o1463,u198,Stealing this layering idea.,2026-12-08T11:02:37.903141+00:00
+m0260,o1246,u119,Such a good look ✨,2026-12-09T15:02:37.903141+00:00
+m0261,o0583,u093,Such a good look ✨,2026-12-15T09:02:37.903141+00:00
+m0262,o0375,u172,That color is so good.,2026-12-21T10:02:37.903141+00:00
+m0263,o0266,u137,That color is so good.,2026-12-25T20:02:37.903141+00:00
+m0264,o0771,u058,Stealing this layering idea.,2026-12-26T07:02:37.903141+00:00
+m0265,o1398,u130,That color is so good.,2026-12-21T07:02:37.903141+00:00
+m0266,o0033,u167,Where did you find those shoes?,2026-12-21T13:02:37.903141+00:00
+m0267,o0082,u116,Where did you find those shoes?,2026-12-15T03:02:37.903141+00:00
+m0268,o1098,u063,Love how this all comes together!,2026-12-22T12:02:37.903141+00:00
+m0269,o1232,u132,Such a good look ✨,2026-12-24T17:02:37.903141+00:00
+m0270,o0279,u114,Stealing this layering idea.,2026-12-26T21:02:37.903141+00:00
+m0271,o1109,u181,Love how this all comes together!,2026-12-19T21:02:37.903141+00:00
+m0272,o1479,u174,Where did you find those shoes?,2026-12-14T22:02:37.903141+00:00
+m0273,o0186,u116,Love how this all comes together!,2026-12-16T20:02:37.903141+00:00
+m0274,o0160,u083,Such a good look ✨,2026-12-18T15:02:37.903141+00:00
+m0275,o1074,u177,Where did you find those shoes?,2026-12-15T23:02:37.903141+00:00
+m0276,o0968,u025,Love how this all comes together!,2026-12-19T13:02:37.903141+00:00
+m0277,o0219,u069,That color is so good.,2026-12-24T07:02:37.903141+00:00
+m0278,o1047,u015,Where did you find those shoes?,2026-12-20T19:02:37.903141+00:00
+m0279,o0273,u162,Such a good look ✨,2026-12-21T16:02:37.903141+00:00
+m0280,o0647,u079,That color is so good.,2026-12-27T19:02:37.903141+00:00
+m0281,o1151,u188,Love how this all comes together!,2026-12-13T00:02:37.903141+00:00
+m0282,o0892,u091,Stealing this layering idea.,2026-12-21T05:02:37.903141+00:00
+m0283,o1144,u043,Stealing this layering idea.,2026-12-09T01:02:37.903141+00:00
+m0284,o0315,u131,Such a good look ✨,2026-12-17T08:02:37.903141+00:00
+m0285,o1341,u072,Where did you find those shoes?,2026-12-12T20:02:37.903141+00:00
+m0286,o0424,u147,Stealing this layering idea.,2026-12-23T05:02:37.903141+00:00
+m0287,o0245,u027,Love how this all comes together!,2026-12-23T09:02:37.903141+00:00
+m0288,o0103,u047,Love how this all comes together!,2026-12-28T01:02:37.903141+00:00
+m0289,o0294,u143,Love how this all comes together!,2026-12-20T11:02:37.903141+00:00
+m0290,o0326,u015,Stealing this layering idea.,2026-12-26T01:02:37.903141+00:00
+m0291,o1380,u137,Stealing this layering idea.,2026-12-09T14:02:37.903141+00:00
+m0292,o0431,u023,Stealing this layering idea.,2026-12-20T17:02:37.903141+00:00
+m0293,o1029,u171,Stealing this layering idea.,2026-12-23T09:02:37.903141+00:00
+m0294,o0182,u145,Stealing this layering idea.,2026-12-28T05:02:37.903141+00:00
+m0295,o1131,u121,Where did you find those shoes?,2026-12-22T08:02:37.903141+00:00
+m0296,o1034,u126,Such a good look ✨,2026-12-16T22:02:37.903141+00:00
+m0297,o1124,u041,That color is so good.,2026-12-10T07:02:37.903141+00:00
+m0298,o0443,u162,Where did you find those shoes?,2026-12-23T20:02:37.903141+00:00
+m0299,o1244,u080,Stealing this layering idea.,2026-12-23T02:02:37.903141+00:00
+m0300,o0863,u177,Stealing this layering idea.,2026-12-18T12:02:37.903141+00:00
+m0301,o1460,u113,Stealing this layering idea.,2026-12-23T05:02:37.903141+00:00
+m0302,o0395,u102,That color is so good.,2026-12-23T03:02:37.903141+00:00
+m0303,o0092,u156,Where did you find those shoes?,2026-12-15T00:02:37.903141+00:00
+m0304,o0301,u155,Love how this all comes together!,2026-12-10T17:02:37.903141+00:00
+m0305,o0037,u074,That color is so good.,2026-12-16T19:02:37.903141+00:00
+m0306,o0338,u164,That color is so good.,2026-12-14T13:02:37.903141+00:00
+m0307,o1210,u031,Love how this all comes together!,2026-12-10T21:02:37.903141+00:00
+m0308,o0917,u075,Such a good look ✨,2026-12-25T19:02:37.903141+00:00
+m0309,o1494,u065,Where did you find those shoes?,2026-12-17T05:02:37.903141+00:00
+m0310,o0957,u097,Where did you find those shoes?,2026-12-17T03:02:37.903141+00:00
+m0311,o1425,u012,Stealing this layering idea.,2026-12-09T10:02:37.903141+00:00
+m0312,o0266,u112,Stealing this layering idea.,2026-12-09T07:02:37.903141+00:00
+m0313,o1121,u020,Stealing this layering idea.,2026-12-21T05:02:37.903141+00:00
+m0314,o1090,u115,Where did you find those shoes?,2026-12-22T18:02:37.903141+00:00
+m0315,o0471,u031,Such a good look ✨,2026-12-23T02:02:37.903141+00:00
+m0316,o0920,u140,That color is so good.,2026-12-20T03:02:37.903141+00:00
+m0317,o0044,u080,That color is so good.,2026-12-18T05:02:37.903141+00:00
+m0318,o1367,u118,Stealing this layering idea.,2026-12-10T16:02:37.903141+00:00
+m0319,o1188,u036,Stealing this layering idea.,2026-12-16T04:02:37.903141+00:00
+m0320,o0313,u153,Such a good look ✨,2026-12-21T06:02:37.903141+00:00
+m0321,o0837,u140,Love how this all comes together!,2026-12-18T02:02:37.903141+00:00
+m0322,o0225,u158,Love how this all comes together!,2026-12-15T08:02:37.903141+00:00
+m0323,o0640,u177,Such a good look ✨,2026-12-16T00:02:37.903141+00:00
+m0324,o0152,u100,That color is so good.,2026-12-17T07:02:37.903141+00:00
+m0325,o1184,u182,Such a good look ✨,2026-12-17T16:02:37.903141+00:00
+m0326,o0013,u042,Stealing this layering idea.,2026-12-13T15:02:37.903141+00:00
+m0327,o0433,u028,Stealing this layering idea.,2026-12-17T13:02:37.903141+00:00
+m0328,o0849,u078,Stealing this layering idea.,2026-12-13T18:02:37.903141+00:00
+m0329,o0659,u187,Stealing this layering idea.,2026-12-17T09:02:37.903141+00:00
+m0330,o0999,u110,Love how this all comes together!,2026-12-15T04:02:37.903141+00:00
+m0331,o0096,u089,That color is so good.,2026-12-13T23:02:37.903141+00:00
+m0332,o0913,u197,That color is so good.,2026-12-27T11:02:37.903141+00:00
+m0333,o0723,u175,Stealing this layering idea.,2026-12-11T07:02:37.903141+00:00
+m0334,o1151,u109,That color is so good.,2026-12-26T04:02:37.903141+00:00
+m0335,o0481,u034,Love how this all comes together!,2026-12-09T12:02:37.903141+00:00
+m0336,o0268,u048,Where did you find those shoes?,2026-12-18T21:02:37.903141+00:00
+m0337,o1044,u195,Love how this all comes together!,2026-12-17T20:02:37.903141+00:00
+m0338,o0474,u114,Stealing this layering idea.,2026-12-24T05:02:37.903141+00:00
+m0339,o1336,u063,Where did you find those shoes?,2026-12-28T04:02:37.903141+00:00
+m0340,o1399,u175,Where did you find those shoes?,2026-12-08T20:02:37.903141+00:00
+m0341,o0966,u006,Where did you find those shoes?,2026-12-19T20:02:37.903141+00:00
+m0342,o0751,u008,Such a good look ✨,2026-12-09T21:02:37.903141+00:00
+m0343,o0242,u149,Stealing this layering idea.,2026-12-12T00:02:37.903141+00:00
+m0344,o0876,u099,Stealing this layering idea.,2026-12-21T05:02:37.903141+00:00
+m0345,o1243,u025,Such a good look ✨,2026-12-17T16:02:37.903141+00:00
+m0346,o1067,u176,Such a good look ✨,2026-12-21T15:02:37.903141+00:00
+m0347,o0786,u059,Such a good look ✨,2026-12-21T18:02:37.903141+00:00
+m0348,o0274,u050,Where did you find those shoes?,2026-12-16T18:02:37.903141+00:00
+m0349,o0103,u048,Stealing this layering idea.,2026-12-15T19:02:37.903141+00:00
+m0350,o0466,u096,That color is so good.,2026-12-15T19:02:37.903141+00:00
+m0351,o0513,u027,Such a good look ✨,2026-12-27T17:02:37.903141+00:00
+m0352,o0536,u029,Where did you find those shoes?,2026-12-12T09:02:37.903141+00:00
+m0353,o0943,u051,Love how this all comes together!,2026-12-11T19:02:37.903141+00:00
+m0354,o0901,u042,Where did you find those shoes?,2026-12-19T17:02:37.903141+00:00
+m0355,o1486,u057,Love how this all comes together!,2026-12-10T14:02:37.903141+00:00
+m0356,o1470,u032,Stealing this layering idea.,2026-12-28T10:02:37.903141+00:00
+m0357,o0413,u034,Love how this all comes together!,2026-12-12T18:02:37.903141+00:00
+m0358,o0783,u106,Such a good look ✨,2026-12-23T10:02:37.903141+00:00
+m0359,o1039,u103,Stealing this layering idea.,2026-12-21T12:02:37.903141+00:00

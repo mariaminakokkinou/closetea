@@ -1,0 +1,1501 @@
+outfit_id,creator_id,concept_id,title,occasion,season,created_at,item_count,category_mix,sponsored
+o0000,u096,c0210,Weekend favorite,Party,Winter,2026-12-07T09:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o0001,u096,c0241,The one that works,Weekend,Winter,2026-12-25T09:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0002,u124,c0317,The one that works,Work,Winter,2026-11-21T22:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o0003,u034,c0274,Soft layers,Work,Spring,2026-12-16T13:02:37.903141+00:00,2,Accessories/Tops,False
+o0004,u113,c0263,Weekend favorite,First date,Summer,2026-12-03T21:02:37.903141+00:00,3,Accessories/Bottoms/Dresses,False
+o0005,u083,c0400,The one that works,Party,Summer,2026-12-07T08:02:37.903141+00:00,2,Tops,False
+o0006,u057,c0362,Soft layers,Weekend,Autumn,2026-12-05T12:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0007,u110,c0297,The one that works,Work,Autumn,2026-12-11T07:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0008,u049,c0348,A good day uniform,Everyday,Autumn,2026-12-13T09:02:37.903141+00:00,3,Bottoms/Dresses/Tops,True
+o0009,u023,c0043,Color after dark,Party,Autumn,2026-12-24T03:02:37.903141+00:00,2,Dresses/Shoes,False
+o0010,u132,c0123,A little dressed up,First date,Autumn,2026-11-20T22:02:37.903141+00:00,2,Bottoms/Tops,False
+o0011,u081,c0400,Soft layers,Party,Summer,2026-11-19T02:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0012,u046,c0196,A good day uniform,Everyday,Spring,2026-12-03T17:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0013,u063,c0011,The one that works,Party,Winter,2026-12-04T15:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o0014,u136,c0240,A little dressed up,Party,Summer,2026-12-22T12:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0015,u005,c0340,Soft layers,Work,Spring,2026-11-27T04:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0016,u145,c0230,A little dressed up,Weekend,Summer,2026-11-21T01:02:37.903141+00:00,2,Bottoms/Dresses,True
+o0017,u080,c0345,Weekend favorite,First date,Summer,2026-11-30T16:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0018,u031,c0324,The one that works,Work,Autumn,2026-12-06T22:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0019,u092,c0095,A good day uniform,Weekend,Summer,2026-11-29T10:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0020,u125,c0268,Weekend favorite,First date,Spring,2026-12-17T21:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0021,u187,c0330,Soft layers,Party,Winter,2026-11-18T15:02:37.903141+00:00,4,Dresses/Shoes,False
+o0022,u032,c0129,A good day uniform,First date,Spring,2026-11-24T02:02:37.903141+00:00,4,Accessories/Dresses,False
+o0023,u094,c0288,The one that works,Work,Spring,2026-12-18T05:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0024,u064,c0213,Color after dark,Everyday,Winter,2026-12-26T06:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0025,u087,c0043,The one that works,Party,Autumn,2026-12-21T15:02:37.903141+00:00,3,Accessories/Outerwear,False
+o0026,u042,c0303,A good day uniform,First date,Autumn,2026-11-28T13:02:37.903141+00:00,3,Accessories/Dresses/Tops,True
+o0027,u069,c0201,Weekend favorite,Weekend,Winter,2026-12-23T11:02:37.903141+00:00,3,Bottoms/Outerwear,True
+o0028,u000,c0114,Soft layers,Party,Winter,2026-12-12T22:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o0029,u132,c0368,The one that works,Weekend,Summer,2026-12-14T19:02:37.903141+00:00,3,Bottoms/Tops,False
+o0030,u030,c0234,A little dressed up,Work,Winter,2026-12-14T23:02:37.903141+00:00,3,Dresses,False
+o0031,u183,c0263,The one that works,First date,Summer,2026-12-04T05:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o0032,u012,c0174,A good day uniform,Work,Summer,2026-12-01T09:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o0033,u063,c0374,Color after dark,Party,Autumn,2026-12-05T12:02:37.903141+00:00,3,Outerwear/Tops,False
+o0034,u180,c0139,The one that works,Weekend,Winter,2026-11-24T01:02:37.903141+00:00,3,Shoes/Tops,False
+o0035,u186,c0070,A good day uniform,Everyday,Spring,2026-12-06T08:02:37.903141+00:00,2,Bottoms/Tops,False
+o0036,u104,c0340,A little dressed up,Work,Spring,2026-11-18T13:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0037,u056,c0405,A little dressed up,Weekend,Winter,2026-12-09T05:02:37.903141+00:00,4,Dresses/Tops,True
+o0038,u106,c0112,Weekend favorite,First date,Summer,2026-11-20T12:02:37.903141+00:00,3,Accessories/Tops,False
+o0039,u157,c0295,A little dressed up,Everyday,Spring,2026-12-12T15:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0040,u114,c0113,The one that works,Weekend,Autumn,2026-12-05T19:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o0041,u052,c0305,A good day uniform,Weekend,Winter,2026-12-26T00:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0042,u141,c0125,A little dressed up,Everyday,Winter,2026-12-17T02:02:37.903141+00:00,2,Dresses/Shoes,False
+o0043,u138,c0291,Soft layers,Party,Spring,2026-12-11T14:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,True
+o0044,u032,c0039,Color after dark,Work,Summer,2026-11-23T22:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0045,u109,c0117,A little dressed up,Work,Autumn,2026-11-23T10:02:37.903141+00:00,3,Dresses/Tops,False
+o0046,u040,c0132,A good day uniform,First date,Spring,2026-11-24T21:02:37.903141+00:00,2,Accessories/Shoes,False
+o0047,u033,c0380,Weekend favorite,First date,Autumn,2026-12-16T11:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o0048,u032,c0192,Color after dark,First date,Winter,2026-12-10T00:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0049,u180,c0314,A good day uniform,First date,Autumn,2026-12-01T19:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0050,u037,c0372,Color after dark,Everyday,Autumn,2026-11-19T03:02:37.903141+00:00,2,Dresses/Tops,False
+o0051,u087,c0051,Soft layers,Work,Summer,2026-11-15T13:02:37.903141+00:00,2,Accessories/Tops,False
+o0052,u169,c0060,A little dressed up,Everyday,Summer,2026-12-26T01:02:37.903141+00:00,3,Accessories/Bottoms/Dresses,False
+o0053,u156,c0305,The one that works,Weekend,Winter,2026-11-21T05:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0054,u163,c0234,The one that works,Work,Winter,2026-11-27T00:02:37.903141+00:00,2,Dresses/Tops,False
+o0055,u157,c0174,Color after dark,Work,Summer,2026-12-26T10:02:37.903141+00:00,2,Accessories/Dresses,False
+o0056,u049,c0366,Color after dark,Party,Summer,2026-12-16T10:02:37.903141+00:00,4,Accessories/Bottoms/Tops,True
+o0057,u117,c0199,A good day uniform,First date,Spring,2026-12-15T00:02:37.903141+00:00,4,Shoes/Tops,True
+o0058,u157,c0047,The one that works,Everyday,Winter,2026-12-28T03:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0059,u037,c0320,The one that works,Weekend,Winter,2026-11-16T05:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,True
+o0060,u110,c0288,The one that works,Work,Spring,2026-11-19T19:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,True
+o0061,u064,c0341,A little dressed up,Weekend,Winter,2026-12-06T00:02:37.903141+00:00,3,Accessories/Dresses/Tops,True
+o0062,u057,c0355,Soft layers,First date,Spring,2026-12-28T04:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0063,u036,c0181,Soft layers,Work,Spring,2026-11-28T09:02:37.903141+00:00,2,Bottoms/Tops,False
+o0064,u121,c0019,Weekend favorite,Weekend,Winter,2026-11-26T09:02:37.903141+00:00,2,Accessories/Dresses,False
+o0065,u081,c0345,A little dressed up,First date,Summer,2026-12-02T20:02:37.903141+00:00,3,Shoes/Tops,False
+o0066,u107,c0171,Weekend favorite,First date,Autumn,2026-12-01T19:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o0067,u019,c0280,Soft layers,Everyday,Winter,2026-12-06T04:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0068,u155,c0105,A little dressed up,Everyday,Summer,2026-12-19T08:02:37.903141+00:00,2,Accessories,False
+o0069,u066,c0071,Weekend favorite,Everyday,Autumn,2026-12-12T16:02:37.903141+00:00,3,Accessories/Outerwear,False
+o0070,u087,c0207,A little dressed up,Work,Autumn,2026-11-29T01:02:37.903141+00:00,2,Accessories/Tops,False
+o0071,u137,c0379,Weekend favorite,Work,Autumn,2026-12-22T10:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o0072,u126,c0069,The one that works,First date,Autumn,2026-11-22T23:02:37.903141+00:00,4,Dresses/Outerwear,False
+o0073,u097,c0375,A good day uniform,First date,Autumn,2026-11-29T09:02:37.903141+00:00,4,Dresses/Outerwear,False
+o0074,u096,c0196,A little dressed up,Everyday,Spring,2026-11-21T19:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o0075,u065,c0294,A little dressed up,Weekend,Spring,2026-12-09T20:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0076,u064,c0064,The one that works,Weekend,Spring,2026-12-16T22:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,True
+o0077,u136,c0205,Color after dark,Weekend,Winter,2026-12-16T04:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0078,u039,c0284,A little dressed up,First date,Spring,2026-11-19T04:02:37.903141+00:00,3,Shoes/Tops,False
+o0079,u178,c0355,Weekend favorite,First date,Spring,2026-12-20T12:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0080,u055,c0155,Soft layers,Everyday,Summer,2026-12-09T09:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o0081,u147,c0354,A little dressed up,First date,Autumn,2026-11-30T18:02:37.903141+00:00,2,Bottoms/Tops,False
+o0082,u003,c0362,Color after dark,Weekend,Autumn,2026-12-27T02:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0083,u072,c0141,A little dressed up,Party,Summer,2026-12-09T16:02:37.903141+00:00,4,Shoes/Tops,False
+o0084,u152,c0329,Weekend favorite,Weekend,Spring,2026-11-25T05:02:37.903141+00:00,3,Accessories/Bottoms/Tops,False
+o0085,u040,c0017,Weekend favorite,Work,Winter,2026-12-23T00:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0086,u048,c0241,A good day uniform,Weekend,Winter,2026-11-15T04:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0087,u174,c0376,A little dressed up,Everyday,Summer,2026-12-22T11:02:37.903141+00:00,2,Dresses/Tops,False
+o0088,u179,c0067,Color after dark,First date,Winter,2026-12-02T14:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0089,u091,c0147,Color after dark,Everyday,Spring,2026-12-13T13:02:37.903141+00:00,3,Dresses/Outerwear,True
+o0090,u039,c0398,Weekend favorite,Work,Summer,2026-11-16T09:02:37.903141+00:00,4,Shoes/Tops,True
+o0091,u119,c0308,A good day uniform,First date,Summer,2026-11-30T06:02:37.903141+00:00,4,Accessories/Shoes,False
+o0092,u154,c0332,The one that works,First date,Spring,2026-12-17T21:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0093,u193,c0029,Soft layers,Work,Winter,2026-12-20T02:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o0094,u111,c0332,A good day uniform,First date,Spring,2026-12-15T14:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0095,u066,c0184,Soft layers,Weekend,Winter,2026-12-15T12:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0096,u020,c0362,A little dressed up,Weekend,Autumn,2026-12-13T14:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o0097,u092,c0250,Color after dark,Party,Autumn,2026-12-16T17:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0098,u186,c0072,A good day uniform,First date,Autumn,2026-11-13T15:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0099,u174,c0169,The one that works,Work,Spring,2026-12-01T23:02:37.903141+00:00,4,Accessories/Bottoms,False
+o0100,u071,c0156,Color after dark,Party,Winter,2026-12-27T23:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0101,u134,c0091,A little dressed up,Everyday,Autumn,2026-12-01T12:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,False
+o0102,u059,c0247,Soft layers,First date,Autumn,2026-12-05T07:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o0103,u106,c0172,Weekend favorite,First date,Winter,2026-12-20T23:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0104,u078,c0352,A little dressed up,Party,Spring,2026-12-16T12:02:37.903141+00:00,2,Outerwear/Shoes,True
+o0105,u089,c0078,Color after dark,Everyday,Autumn,2026-12-07T17:02:37.903141+00:00,4,Dresses/Shoes,True
+o0106,u153,c0218,Weekend favorite,Everyday,Summer,2026-12-16T01:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,False
+o0107,u031,c0058,Color after dark,Everyday,Autumn,2026-12-11T17:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,False
+o0108,u101,c0410,Color after dark,Work,Winter,2026-12-09T01:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0109,u057,c0260,The one that works,Weekend,Winter,2026-12-20T01:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0110,u109,c0330,Color after dark,Party,Winter,2026-12-10T17:02:37.903141+00:00,3,Shoes/Tops,False
+o0111,u099,c0114,Soft layers,Party,Winter,2026-11-19T05:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0112,u088,c0019,The one that works,Weekend,Winter,2026-11-28T04:02:37.903141+00:00,2,Accessories/Tops,False
+o0113,u065,c0147,Color after dark,Everyday,Spring,2026-11-24T23:02:37.903141+00:00,2,Accessories/Tops,False
+o0114,u074,c0012,A little dressed up,Everyday,Autumn,2026-11-17T08:02:37.903141+00:00,2,Bottoms/Tops,False
+o0115,u108,c0179,A good day uniform,Party,Autumn,2026-12-14T01:02:37.903141+00:00,2,Shoes,False
+o0116,u007,c0387,A little dressed up,Work,Autumn,2026-12-23T21:02:37.903141+00:00,3,Accessories/Bottoms,True
+o0117,u115,c0263,Soft layers,First date,Summer,2026-12-03T09:02:37.903141+00:00,2,Dresses,False
+o0118,u078,c0219,Weekend favorite,Weekend,Summer,2026-11-15T18:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0119,u051,c0037,A little dressed up,First date,Summer,2026-12-08T10:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o0120,u009,c0222,Weekend favorite,Weekend,Spring,2026-12-20T12:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0121,u020,c0014,Color after dark,First date,Autumn,2026-11-20T01:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,True
+o0122,u180,c0167,Soft layers,Weekend,Spring,2026-11-29T18:02:37.903141+00:00,3,Bottoms/Dresses,True
+o0123,u104,c0204,A good day uniform,First date,Winter,2026-12-15T14:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,False
+o0124,u030,c0266,Soft layers,Everyday,Autumn,2026-11-26T03:02:37.903141+00:00,2,Dresses,False
+o0125,u083,c0025,A good day uniform,Weekend,Spring,2026-11-14T20:02:37.903141+00:00,4,Dresses/Tops,False
+o0126,u005,c0333,Soft layers,Weekend,Summer,2026-11-23T12:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0127,u184,c0362,Weekend favorite,Weekend,Autumn,2026-11-15T16:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0128,u073,c0235,Weekend favorite,First date,Spring,2026-12-22T03:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,False
+o0129,u164,c0156,Color after dark,Party,Winter,2026-12-02T16:02:37.903141+00:00,4,Accessories/Outerwear/Shoes/Tops,False
+o0130,u061,c0224,Weekend favorite,Everyday,Summer,2026-12-26T01:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,True
+o0131,u139,c0010,Weekend favorite,Weekend,Autumn,2026-12-14T22:02:37.903141+00:00,2,Shoes,False
+o0132,u102,c0389,Weekend favorite,Work,Spring,2026-11-21T20:02:37.903141+00:00,3,Bottoms/Tops,False
+o0133,u180,c0356,Soft layers,Weekend,Winter,2026-11-22T11:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0134,u102,c0051,Soft layers,Work,Summer,2026-12-01T08:02:37.903141+00:00,2,Tops,False
+o0135,u100,c0121,The one that works,First date,Autumn,2026-11-15T04:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0136,u151,c0188,Soft layers,Party,Summer,2026-12-26T03:02:37.903141+00:00,2,Accessories/Tops,False
+o0137,u102,c0184,Weekend favorite,Weekend,Winter,2026-12-24T12:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0138,u075,c0405,A little dressed up,Weekend,Winter,2026-11-24T04:02:37.903141+00:00,2,Accessories/Tops,True
+o0139,u123,c0113,A good day uniform,Weekend,Autumn,2026-12-16T13:02:37.903141+00:00,3,Accessories/Bottoms/Tops,False
+o0140,u078,c0293,The one that works,Party,Spring,2026-12-18T12:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0141,u102,c0202,The one that works,Party,Spring,2026-11-18T12:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0142,u050,c0257,Soft layers,Weekend,Winter,2026-12-26T16:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0143,u097,c0120,A little dressed up,Everyday,Summer,2026-12-07T15:02:37.903141+00:00,2,Accessories/Dresses,False
+o0144,u162,c0191,Weekend favorite,Everyday,Winter,2026-11-20T16:02:37.903141+00:00,3,Dresses/Shoes,True
+o0145,u140,c0246,Soft layers,Weekend,Winter,2026-12-03T08:02:37.903141+00:00,2,Accessories/Tops,False
+o0146,u102,c0078,A little dressed up,Everyday,Autumn,2026-11-30T10:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0147,u121,c0121,Soft layers,First date,Autumn,2026-12-25T13:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0148,u132,c0372,The one that works,Everyday,Autumn,2026-11-28T23:02:37.903141+00:00,2,Accessories/Bottoms,True
+o0149,u177,c0256,A good day uniform,Everyday,Spring,2026-11-19T20:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o0150,u169,c0093,The one that works,Everyday,Winter,2026-11-13T22:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o0151,u172,c0215,Weekend favorite,Everyday,Spring,2026-12-26T08:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,True
+o0152,u075,c0022,A little dressed up,First date,Autumn,2026-11-14T15:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0153,u122,c0273,Color after dark,Everyday,Spring,2026-12-06T21:02:37.903141+00:00,2,Accessories,False
+o0154,u176,c0374,Color after dark,Party,Autumn,2026-11-25T12:02:37.903141+00:00,4,Outerwear/Shoes/Tops,False
+o0155,u067,c0390,Weekend favorite,Work,Winter,2026-12-16T11:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o0156,u089,c0209,Soft layers,Everyday,Autumn,2026-11-30T07:02:37.903141+00:00,2,Dresses,True
+o0157,u198,c0189,A little dressed up,First date,Autumn,2026-11-26T14:02:37.903141+00:00,3,Shoes/Tops,False
+o0158,u174,c0332,The one that works,First date,Spring,2026-12-07T07:02:37.903141+00:00,3,Accessories/Bottoms/Dresses,False
+o0159,u021,c0095,Weekend favorite,Weekend,Summer,2026-12-01T18:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0160,u068,c0051,Soft layers,Work,Summer,2026-12-26T16:02:37.903141+00:00,2,Accessories/Shoes,True
+o0161,u163,c0136,Weekend favorite,Everyday,Summer,2026-11-13T16:02:37.903141+00:00,3,Dresses/Tops,True
+o0162,u029,c0008,Soft layers,Party,Spring,2026-12-01T16:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0163,u134,c0094,Color after dark,Work,Summer,2026-11-14T04:02:37.903141+00:00,4,Dresses/Shoes/Tops,True
+o0164,u047,c0065,Color after dark,Everyday,Autumn,2026-11-15T21:02:37.903141+00:00,2,Dresses/Shoes,False
+o0165,u104,c0410,A good day uniform,Work,Winter,2026-11-19T17:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o0166,u106,c0237,A good day uniform,Everyday,Winter,2026-12-23T16:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0167,u129,c0416,A little dressed up,Weekend,Autumn,2026-12-05T03:02:37.903141+00:00,2,Accessories/Shoes,False
+o0168,u128,c0273,Color after dark,Everyday,Spring,2026-12-12T11:02:37.903141+00:00,3,Accessories/Outerwear/Tops,True
+o0169,u172,c0026,Weekend favorite,Weekend,Spring,2026-12-10T23:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0170,u000,c0148,Color after dark,Work,Spring,2026-11-23T23:02:37.903141+00:00,3,Accessories/Shoes,False
+o0171,u145,c0385,A good day uniform,Work,Spring,2026-11-24T06:02:37.903141+00:00,3,Bottoms/Dresses/Tops,True
+o0172,u073,c0240,The one that works,Party,Summer,2026-12-24T00:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0173,u088,c0188,Soft layers,Party,Summer,2026-12-21T18:02:37.903141+00:00,3,Accessories/Outerwear,False
+o0174,u102,c0282,Color after dark,First date,Summer,2026-12-21T06:02:37.903141+00:00,2,Shoes/Tops,False
+o0175,u108,c0137,Weekend favorite,Party,Spring,2026-12-03T17:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0176,u118,c0052,Soft layers,Work,Summer,2026-11-24T09:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0177,u143,c0015,The one that works,Work,Spring,2026-11-21T07:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0178,u111,c0417,Weekend favorite,Everyday,Spring,2026-12-16T00:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0179,u052,c0238,The one that works,Party,Spring,2026-12-24T12:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0180,u059,c0123,A good day uniform,First date,Autumn,2026-12-11T10:02:37.903141+00:00,3,Bottoms,False
+o0181,u065,c0266,Soft layers,Everyday,Autumn,2026-11-19T15:02:37.903141+00:00,4,Bottoms/Shoes/Tops,True
+o0182,u188,c0299,The one that works,Work,Autumn,2026-11-30T12:02:37.903141+00:00,2,Dresses/Tops,False
+o0183,u094,c0143,A little dressed up,Weekend,Summer,2026-12-07T17:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o0184,u132,c0213,Color after dark,Everyday,Winter,2026-11-22T15:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0185,u068,c0270,A good day uniform,Weekend,Summer,2026-12-06T13:02:37.903141+00:00,2,Accessories/Shoes,False
+o0186,u121,c0038,Soft layers,Weekend,Winter,2026-12-25T10:02:37.903141+00:00,4,Accessories/Dresses,False
+o0187,u129,c0333,A little dressed up,Weekend,Summer,2026-12-22T21:02:37.903141+00:00,2,Tops,False
+o0188,u075,c0278,Color after dark,Work,Autumn,2026-12-12T12:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0189,u052,c0297,Weekend favorite,Work,Autumn,2026-12-23T06:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0190,u196,c0332,Color after dark,First date,Spring,2026-12-12T15:02:37.903141+00:00,3,Accessories/Dresses,False
+o0191,u087,c0028,The one that works,Work,Winter,2026-12-03T20:02:37.903141+00:00,3,Accessories/Dresses/Shoes,True
+o0192,u080,c0192,The one that works,First date,Winter,2026-12-09T02:02:37.903141+00:00,2,Shoes/Tops,False
+o0193,u086,c0418,The one that works,First date,Summer,2026-12-25T05:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0194,u143,c0388,Weekend favorite,Weekend,Winter,2026-11-21T21:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0195,u144,c0285,Weekend favorite,First date,Spring,2026-11-30T17:02:37.903141+00:00,3,Outerwear/Shoes/Tops,False
+o0196,u163,c0070,Color after dark,Everyday,Spring,2026-12-10T04:02:37.903141+00:00,2,Dresses/Tops,True
+o0197,u016,c0356,A little dressed up,Weekend,Winter,2026-12-16T12:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0198,u185,c0047,A little dressed up,Everyday,Winter,2026-11-23T06:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,False
+o0199,u040,c0244,Soft layers,Party,Winter,2026-12-23T17:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0200,u163,c0405,Color after dark,Weekend,Winter,2026-11-23T15:02:37.903141+00:00,4,Shoes/Tops,False
+o0201,u056,c0201,Weekend favorite,Weekend,Winter,2026-12-22T01:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0202,u081,c0409,Weekend favorite,First date,Winter,2026-12-10T10:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0203,u133,c0035,Color after dark,Party,Summer,2026-12-08T19:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0204,u161,c0344,Soft layers,Party,Summer,2026-12-05T16:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o0205,u006,c0204,Weekend favorite,First date,Winter,2026-11-19T20:02:37.903141+00:00,2,Bottoms,False
+o0206,u058,c0248,Weekend favorite,Party,Autumn,2026-11-29T14:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o0207,u190,c0141,Color after dark,Party,Summer,2026-11-25T00:02:37.903141+00:00,2,Outerwear/Tops,False
+o0208,u019,c0297,A good day uniform,Work,Autumn,2026-12-07T06:02:37.903141+00:00,2,Accessories,False
+o0209,u044,c0055,Color after dark,Everyday,Summer,2026-11-17T12:02:37.903141+00:00,2,Outerwear/Tops,False
+o0210,u135,c0210,Color after dark,Party,Winter,2026-11-14T06:02:37.903141+00:00,3,Outerwear/Shoes/Tops,False
+o0211,u159,c0305,Weekend favorite,Weekend,Winter,2026-12-14T20:02:37.903141+00:00,3,Accessories/Tops,True
+o0212,u140,c0074,Weekend favorite,First date,Summer,2026-11-20T11:02:37.903141+00:00,2,Accessories/Shoes,False
+o0213,u192,c0258,Weekend favorite,First date,Winter,2026-11-18T12:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0214,u037,c0155,A little dressed up,Everyday,Summer,2026-11-26T13:02:37.903141+00:00,3,Accessories/Dresses/Tops,True
+o0215,u137,c0252,Color after dark,Work,Spring,2026-12-07T06:02:37.903141+00:00,2,Shoes/Tops,False
+o0216,u168,c0209,A little dressed up,Everyday,Autumn,2026-12-17T02:02:37.903141+00:00,4,Bottoms/Tops,False
+o0217,u105,c0343,Soft layers,Everyday,Autumn,2026-12-16T11:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,True
+o0218,u149,c0358,Soft layers,Weekend,Winter,2026-11-23T13:02:37.903141+00:00,4,Accessories/Outerwear/Tops,True
+o0219,u027,c0368,Soft layers,Weekend,Summer,2026-12-18T13:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,False
+o0220,u079,c0328,A good day uniform,Work,Summer,2026-12-23T21:02:37.903141+00:00,3,Accessories/Shoes,False
+o0221,u177,c0373,The one that works,Everyday,Spring,2026-12-19T11:02:37.903141+00:00,3,Dresses/Tops,False
+o0222,u196,c0008,A good day uniform,Party,Spring,2026-12-01T20:02:37.903141+00:00,3,Bottoms/Shoes,False
+o0223,u056,c0088,A little dressed up,Work,Winter,2026-12-04T03:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0224,u163,c0277,The one that works,Everyday,Winter,2026-12-07T23:02:37.903141+00:00,2,Bottoms/Tops,False
+o0225,u149,c0056,Soft layers,Work,Summer,2026-12-15T12:02:37.903141+00:00,2,Dresses/Tops,False
+o0226,u110,c0316,Weekend favorite,First date,Summer,2026-12-25T17:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0227,u132,c0085,Soft layers,Party,Autumn,2026-11-26T18:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0228,u093,c0114,Soft layers,Party,Winter,2026-11-25T11:02:37.903141+00:00,3,Accessories/Shoes,False
+o0229,u160,c0054,A little dressed up,First date,Winter,2026-12-20T20:02:37.903141+00:00,3,Outerwear/Shoes,False
+o0230,u130,c0155,Color after dark,Everyday,Summer,2026-12-13T13:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0231,u047,c0010,A little dressed up,Weekend,Autumn,2026-12-19T08:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0232,u114,c0049,The one that works,Party,Winter,2026-11-13T14:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,False
+o0233,u155,c0389,Color after dark,Work,Spring,2026-11-28T04:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0234,u021,c0018,A little dressed up,First date,Autumn,2026-12-08T11:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0235,u089,c0292,A good day uniform,Work,Summer,2026-12-14T14:02:37.903141+00:00,2,Dresses/Shoes,True
+o0236,u180,c0232,Color after dark,First date,Spring,2026-11-16T08:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,True
+o0237,u054,c0067,A little dressed up,First date,Winter,2026-12-14T12:02:37.903141+00:00,3,Bottoms/Dresses/Tops,True
+o0238,u137,c0155,Color after dark,Everyday,Summer,2026-11-26T23:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,False
+o0239,u079,c0131,A good day uniform,Work,Spring,2026-11-21T22:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o0240,u176,c0181,A little dressed up,Work,Spring,2026-12-23T05:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0241,u071,c0350,The one that works,Work,Summer,2026-12-01T22:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0242,u063,c0392,A little dressed up,Weekend,Autumn,2026-12-24T12:02:37.903141+00:00,3,Dresses/Tops,True
+o0243,u110,c0299,A good day uniform,Work,Autumn,2026-12-08T20:02:37.903141+00:00,4,Outerwear/Tops,True
+o0244,u020,c0389,Color after dark,Work,Spring,2026-11-21T19:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,True
+o0245,u077,c0418,A good day uniform,First date,Summer,2026-12-21T06:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0246,u094,c0060,Weekend favorite,Everyday,Summer,2026-12-13T22:02:37.903141+00:00,4,Bottoms/Dresses,False
+o0247,u093,c0146,A good day uniform,Party,Spring,2026-12-19T21:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0248,u144,c0101,A little dressed up,First date,Spring,2026-11-17T14:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Shoes,False
+o0249,u175,c0402,Color after dark,First date,Spring,2026-11-27T21:02:37.903141+00:00,2,Dresses/Tops,False
+o0250,u029,c0282,Soft layers,First date,Summer,2026-12-28T03:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0251,u049,c0270,Color after dark,Weekend,Summer,2026-11-20T12:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o0252,u054,c0106,The one that works,Weekend,Summer,2026-11-14T08:02:37.903141+00:00,4,Shoes/Tops,True
+o0253,u199,c0355,Weekend favorite,First date,Spring,2026-12-26T07:02:37.903141+00:00,3,Bottoms/Shoes,False
+o0254,u033,c0339,A little dressed up,Work,Summer,2026-12-24T09:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o0255,u154,c0251,The one that works,Work,Summer,2026-11-17T23:02:37.903141+00:00,2,Dresses/Tops,False
+o0256,u141,c0395,Weekend favorite,Everyday,Autumn,2026-12-08T09:02:37.903141+00:00,4,Shoes/Tops,True
+o0257,u029,c0302,Color after dark,First date,Autumn,2026-11-27T20:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Shoes,False
+o0258,u193,c0063,A good day uniform,Weekend,Winter,2026-12-06T19:02:37.903141+00:00,3,Accessories/Dresses,True
+o0259,u178,c0179,Soft layers,Party,Autumn,2026-12-06T08:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0260,u014,c0089,The one that works,Weekend,Winter,2026-12-02T07:02:37.903141+00:00,2,Dresses/Tops,False
+o0261,u195,c0355,A little dressed up,First date,Spring,2026-12-02T13:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o0262,u009,c0393,Color after dark,Work,Summer,2026-11-18T18:02:37.903141+00:00,3,Dresses/Tops,False
+o0263,u074,c0050,Color after dark,Everyday,Summer,2026-11-18T16:02:37.903141+00:00,2,Outerwear/Tops,False
+o0264,u049,c0088,Color after dark,Work,Winter,2026-11-15T22:02:37.903141+00:00,3,Bottoms/Dresses/Tops,True
+o0265,u187,c0408,A good day uniform,Weekend,Spring,2026-11-29T12:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0266,u090,c0077,Soft layers,Weekend,Autumn,2026-11-25T15:02:37.903141+00:00,4,Shoes/Tops,True
+o0267,u020,c0301,Color after dark,Work,Autumn,2026-12-23T12:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o0268,u098,c0111,Soft layers,First date,Autumn,2026-11-24T20:02:37.903141+00:00,4,Bottoms/Tops,True
+o0269,u109,c0048,A little dressed up,Weekend,Spring,2026-12-22T03:02:37.903141+00:00,4,Accessories/Outerwear/Shoes/Tops,False
+o0270,u180,c0000,Weekend favorite,First date,Spring,2026-11-23T06:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0271,u184,c0053,The one that works,Everyday,Summer,2026-11-29T22:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0272,u178,c0018,Color after dark,First date,Autumn,2026-12-09T11:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0273,u165,c0240,Weekend favorite,Party,Summer,2026-12-27T02:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0274,u076,c0087,A good day uniform,Everyday,Autumn,2026-12-03T08:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0275,u134,c0256,The one that works,Everyday,Spring,2026-12-23T23:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o0276,u176,c0098,The one that works,Everyday,Summer,2026-11-30T14:02:37.903141+00:00,3,Dresses/Shoes,False
+o0277,u068,c0099,Soft layers,Party,Summer,2026-12-18T23:02:37.903141+00:00,3,Outerwear/Shoes,False
+o0278,u194,c0050,Soft layers,Everyday,Summer,2026-12-16T06:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0279,u181,c0403,Weekend favorite,Weekend,Autumn,2026-11-28T23:02:37.903141+00:00,3,Dresses/Outerwear,True
+o0280,u009,c0192,Soft layers,First date,Winter,2026-12-07T04:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,False
+o0281,u187,c0340,Color after dark,Work,Spring,2026-11-30T23:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0282,u049,c0307,Soft layers,Work,Spring,2026-11-21T15:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0283,u157,c0293,A good day uniform,Party,Spring,2026-11-14T13:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0284,u065,c0344,A good day uniform,Party,Summer,2026-12-25T13:02:37.903141+00:00,2,Dresses/Tops,True
+o0285,u050,c0397,Weekend favorite,First date,Autumn,2026-11-15T20:02:37.903141+00:00,3,Accessories/Tops,False
+o0286,u075,c0122,Color after dark,Everyday,Spring,2026-12-11T06:02:37.903141+00:00,2,Bottoms,False
+o0287,u093,c0190,A little dressed up,First date,Winter,2026-11-20T20:02:37.903141+00:00,4,Dresses/Shoes,False
+o0288,u147,c0117,A good day uniform,Work,Autumn,2026-12-15T10:02:37.903141+00:00,4,Bottoms/Tops,False
+o0289,u055,c0403,Soft layers,Weekend,Autumn,2026-12-11T13:02:37.903141+00:00,2,Accessories/Outerwear,True
+o0290,u002,c0235,The one that works,First date,Spring,2026-12-02T20:02:37.903141+00:00,4,Accessories/Shoes,False
+o0291,u102,c0348,Soft layers,Everyday,Autumn,2026-11-22T21:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0292,u171,c0398,Weekend favorite,Work,Summer,2026-11-15T14:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0293,u182,c0187,Weekend favorite,Party,Autumn,2026-11-27T01:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0294,u133,c0275,A little dressed up,Weekend,Summer,2026-12-14T21:02:37.903141+00:00,3,Shoes,False
+o0295,u042,c0073,Soft layers,Work,Winter,2026-12-01T03:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,True
+o0296,u075,c0100,Weekend favorite,Weekend,Summer,2026-12-20T06:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o0297,u029,c0412,A good day uniform,Weekend,Spring,2026-12-26T18:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0298,u123,c0354,Soft layers,First date,Autumn,2026-12-04T07:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,False
+o0299,u114,c0287,Color after dark,Weekend,Spring,2026-12-08T11:02:37.903141+00:00,2,Bottoms/Tops,False
+o0300,u162,c0302,Color after dark,First date,Autumn,2026-12-22T08:02:37.903141+00:00,2,Shoes,True
+o0301,u000,c0199,Weekend favorite,First date,Spring,2026-12-06T19:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0302,u117,c0385,The one that works,Work,Spring,2026-12-11T20:02:37.903141+00:00,4,Outerwear/Tops,False
+o0303,u182,c0210,A good day uniform,Party,Winter,2026-12-16T18:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o0304,u070,c0274,Soft layers,Work,Spring,2026-11-17T02:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0305,u186,c0062,Soft layers,Everyday,Summer,2026-12-15T06:02:37.903141+00:00,4,Shoes/Tops,False
+o0306,u075,c0040,The one that works,First date,Winter,2026-12-15T13:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0307,u077,c0235,Soft layers,First date,Spring,2026-12-16T07:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0308,u079,c0362,A little dressed up,Weekend,Autumn,2026-11-28T09:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0309,u048,c0282,Color after dark,First date,Summer,2026-12-26T00:02:37.903141+00:00,2,Dresses/Shoes,False
+o0310,u009,c0122,Color after dark,Everyday,Spring,2026-12-10T23:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0311,u058,c0410,Soft layers,Work,Winter,2026-12-23T12:02:37.903141+00:00,2,Accessories/Tops,False
+o0312,u119,c0049,A little dressed up,Party,Winter,2026-12-08T04:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0313,u050,c0110,A good day uniform,Weekend,Winter,2026-11-15T00:02:37.903141+00:00,4,Accessories/Outerwear,False
+o0314,u075,c0251,A little dressed up,Work,Summer,2026-12-21T18:02:37.903141+00:00,2,Dresses/Tops,False
+o0315,u067,c0209,The one that works,Everyday,Autumn,2026-11-16T15:02:37.903141+00:00,2,Dresses,True
+o0316,u015,c0007,Color after dark,First date,Winter,2026-12-07T20:02:37.903141+00:00,3,Bottoms/Tops,False
+o0317,u070,c0154,Color after dark,First date,Autumn,2026-11-19T07:02:37.903141+00:00,3,Bottoms/Tops,True
+o0318,u149,c0157,Soft layers,Party,Spring,2026-12-26T16:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,False
+o0319,u074,c0096,The one that works,Work,Summer,2026-11-14T16:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0320,u176,c0070,A good day uniform,Everyday,Spring,2026-11-27T07:02:37.903141+00:00,4,Accessories/Bottoms/Tops,True
+o0321,u171,c0274,Color after dark,Work,Spring,2026-11-30T22:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,True
+o0322,u154,c0339,A good day uniform,Work,Summer,2026-11-19T06:02:37.903141+00:00,2,Dresses/Tops,False
+o0323,u047,c0187,Color after dark,Party,Autumn,2026-12-06T09:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0324,u013,c0083,Color after dark,Everyday,Spring,2026-12-16T14:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0325,u177,c0139,A good day uniform,Weekend,Winter,2026-12-19T07:02:37.903141+00:00,4,Dresses/Tops,False
+o0326,u198,c0319,The one that works,Everyday,Winter,2026-12-25T10:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0327,u103,c0028,The one that works,Work,Winter,2026-12-23T02:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o0328,u192,c0105,Weekend favorite,Everyday,Summer,2026-12-12T19:02:37.903141+00:00,2,Dresses,True
+o0329,u039,c0061,The one that works,Everyday,Autumn,2026-11-19T08:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o0330,u117,c0385,The one that works,Work,Spring,2026-11-18T15:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,True
+o0331,u045,c0072,Weekend favorite,First date,Autumn,2026-11-29T16:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,True
+o0332,u150,c0303,A little dressed up,First date,Autumn,2026-11-15T22:02:37.903141+00:00,2,Dresses/Tops,False
+o0333,u193,c0363,Soft layers,Party,Spring,2026-12-24T01:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0334,u057,c0026,A little dressed up,Weekend,Spring,2026-12-11T02:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0335,u118,c0331,Soft layers,Weekend,Winter,2026-12-17T12:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0336,u054,c0059,A good day uniform,Everyday,Winter,2026-12-10T19:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Shoes,False
+o0337,u101,c0375,Color after dark,First date,Autumn,2026-11-24T01:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,True
+o0338,u138,c0130,A little dressed up,Everyday,Spring,2026-12-27T12:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0339,u070,c0184,A little dressed up,Weekend,Winter,2026-12-08T15:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0340,u092,c0372,The one that works,Everyday,Autumn,2026-11-20T13:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0341,u155,c0094,Soft layers,Work,Summer,2026-11-14T08:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o0342,u050,c0188,Weekend favorite,Party,Summer,2026-12-19T20:02:37.903141+00:00,2,Accessories,False
+o0343,u081,c0159,A little dressed up,Everyday,Summer,2026-12-27T09:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0344,u030,c0331,A little dressed up,Weekend,Winter,2026-11-28T13:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0345,u007,c0384,Color after dark,Weekend,Summer,2026-11-29T16:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0346,u146,c0237,A little dressed up,Everyday,Winter,2026-11-28T02:02:37.903141+00:00,4,Bottoms/Tops,False
+o0347,u156,c0079,The one that works,Party,Spring,2026-12-11T02:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0348,u096,c0003,Soft layers,Everyday,Autumn,2026-12-22T23:02:37.903141+00:00,2,Dresses/Tops,False
+o0349,u149,c0180,Soft layers,Work,Winter,2026-11-26T11:02:37.903141+00:00,3,Outerwear,False
+o0350,u096,c0064,A good day uniform,Weekend,Spring,2026-12-25T22:02:37.903141+00:00,3,Bottoms/Tops,False
+o0351,u026,c0164,Color after dark,Everyday,Spring,2026-12-12T22:02:37.903141+00:00,2,Shoes/Tops,False
+o0352,u176,c0154,A good day uniform,First date,Autumn,2026-12-10T21:02:37.903141+00:00,4,Outerwear/Shoes,False
+o0353,u054,c0167,Soft layers,Weekend,Spring,2026-11-13T16:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0354,u048,c0173,Weekend favorite,Everyday,Autumn,2026-12-16T16:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o0355,u183,c0371,Weekend favorite,Weekend,Winter,2026-12-16T08:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0356,u069,c0010,Weekend favorite,Weekend,Autumn,2026-11-28T18:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,True
+o0357,u124,c0337,A good day uniform,Weekend,Summer,2026-12-09T20:02:37.903141+00:00,2,Bottoms/Tops,False
+o0358,u151,c0092,A good day uniform,First date,Summer,2026-11-22T17:02:37.903141+00:00,3,Accessories/Dresses,False
+o0359,u178,c0140,A little dressed up,Party,Winter,2026-11-19T13:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0360,u057,c0161,Weekend favorite,Party,Winter,2026-11-26T07:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0361,u047,c0322,A good day uniform,Work,Winter,2026-11-28T01:02:37.903141+00:00,2,Accessories/Dresses,False
+o0362,u148,c0010,A little dressed up,Weekend,Autumn,2026-12-11T21:02:37.903141+00:00,3,Accessories/Bottoms/Dresses,False
+o0363,u083,c0217,A good day uniform,Weekend,Autumn,2026-11-27T12:02:37.903141+00:00,4,Dresses/Tops,False
+o0364,u019,c0238,Weekend favorite,Party,Spring,2026-12-04T04:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0365,u021,c0409,The one that works,First date,Winter,2026-12-19T05:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,False
+o0366,u155,c0068,Weekend favorite,Weekend,Autumn,2026-11-22T04:02:37.903141+00:00,3,Accessories/Dresses,False
+o0367,u037,c0051,A little dressed up,Work,Summer,2026-11-19T17:02:37.903141+00:00,3,Accessories/Bottoms/Dresses,True
+o0368,u160,c0203,Weekend favorite,Party,Autumn,2026-11-25T19:02:37.903141+00:00,4,Outerwear/Shoes/Tops,False
+o0369,u188,c0182,A little dressed up,Weekend,Spring,2026-12-10T23:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0370,u109,c0232,A good day uniform,First date,Spring,2026-11-21T04:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0371,u067,c0282,A good day uniform,First date,Summer,2026-11-30T22:02:37.903141+00:00,3,Bottoms/Dresses/Tops,True
+o0372,u049,c0117,A little dressed up,Work,Autumn,2026-11-21T01:02:37.903141+00:00,2,Dresses/Shoes,True
+o0373,u076,c0201,Soft layers,Weekend,Winter,2026-12-22T01:02:37.903141+00:00,2,Accessories/Shoes,False
+o0374,u170,c0264,Soft layers,Work,Summer,2026-11-26T17:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,True
+o0375,u128,c0369,Soft layers,First date,Winter,2026-11-26T02:02:37.903141+00:00,4,Outerwear/Tops,True
+o0376,u141,c0273,The one that works,Everyday,Spring,2026-11-20T22:02:37.903141+00:00,3,Bottoms/Dresses/Tops,True
+o0377,u016,c0252,The one that works,Work,Spring,2026-12-24T17:02:37.903141+00:00,3,Accessories/Outerwear/Tops,True
+o0378,u092,c0104,Color after dark,Weekend,Summer,2026-11-14T00:02:37.903141+00:00,2,Shoes/Tops,False
+o0379,u014,c0348,The one that works,Everyday,Autumn,2026-12-14T09:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0380,u171,c0021,A little dressed up,Everyday,Spring,2026-11-25T15:02:37.903141+00:00,4,Accessories/Outerwear/Tops,True
+o0381,u151,c0242,A little dressed up,Party,Winter,2026-12-10T19:02:37.903141+00:00,2,Accessories,False
+o0382,u032,c0149,A little dressed up,Work,Autumn,2026-11-29T19:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0383,u090,c0061,Weekend favorite,Everyday,Autumn,2026-12-23T17:02:37.903141+00:00,3,Bottoms/Shoes,False
+o0384,u001,c0349,A little dressed up,Work,Autumn,2026-12-20T18:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0385,u147,c0364,Soft layers,Party,Spring,2026-12-22T22:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0386,u102,c0241,Weekend favorite,Weekend,Winter,2026-12-27T00:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0387,u088,c0094,The one that works,Work,Summer,2026-12-18T05:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0388,u050,c0151,Color after dark,Work,Spring,2026-11-15T13:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,False
+o0389,u050,c0039,Color after dark,Work,Summer,2026-11-18T20:02:37.903141+00:00,2,Outerwear/Tops,False
+o0390,u187,c0370,A good day uniform,Weekend,Autumn,2026-11-18T18:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0391,u085,c0233,Weekend favorite,Work,Spring,2026-11-19T09:02:37.903141+00:00,4,Bottoms/Dresses/Tops,True
+o0392,u140,c0076,Color after dark,First date,Winter,2026-12-10T11:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,True
+o0393,u046,c0238,A good day uniform,Party,Spring,2026-11-25T21:02:37.903141+00:00,3,Accessories/Shoes,False
+o0394,u116,c0325,Color after dark,Everyday,Spring,2026-12-23T08:02:37.903141+00:00,2,Dresses,False
+o0395,u037,c0243,The one that works,Party,Summer,2026-12-15T13:02:37.903141+00:00,2,Dresses/Shoes,False
+o0396,u098,c0367,The one that works,Weekend,Winter,2026-11-26T15:02:37.903141+00:00,4,Accessories/Bottoms/Tops,True
+o0397,u030,c0197,Weekend favorite,Party,Spring,2026-12-27T04:02:37.903141+00:00,2,Outerwear/Tops,False
+o0398,u158,c0111,A good day uniform,First date,Autumn,2026-11-14T14:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o0399,u134,c0236,Color after dark,Weekend,Spring,2026-12-22T18:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Shoes,True
+o0400,u039,c0026,Soft layers,Weekend,Spring,2026-12-17T16:02:37.903141+00:00,3,Shoes/Tops,True
+o0401,u066,c0250,Weekend favorite,Party,Autumn,2026-12-25T21:02:37.903141+00:00,2,Accessories/Dresses,False
+o0402,u082,c0169,Color after dark,Work,Spring,2026-12-22T03:02:37.903141+00:00,3,Dresses/Tops,False
+o0403,u073,c0016,A little dressed up,Work,Autumn,2026-11-15T04:02:37.903141+00:00,2,Outerwear/Tops,False
+o0404,u121,c0071,The one that works,Everyday,Autumn,2026-11-23T00:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0405,u099,c0032,Soft layers,Work,Summer,2026-12-21T19:02:37.903141+00:00,3,Accessories/Bottoms/Tops,False
+o0406,u069,c0109,A little dressed up,Weekend,Autumn,2026-11-18T19:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0407,u140,c0318,A good day uniform,Everyday,Spring,2026-11-26T19:02:37.903141+00:00,3,Accessories/Bottoms/Tops,False
+o0408,u184,c0242,A little dressed up,Party,Winter,2026-12-18T12:02:37.903141+00:00,3,Accessories/Shoes/Tops,True
+o0409,u059,c0346,Weekend favorite,First date,Spring,2026-11-28T15:02:37.903141+00:00,3,Bottoms/Outerwear,False
+o0410,u091,c0199,A good day uniform,First date,Spring,2026-11-15T05:02:37.903141+00:00,2,Outerwear/Shoes,True
+o0411,u023,c0059,Soft layers,Everyday,Winter,2026-11-20T08:02:37.903141+00:00,3,Accessories/Bottoms/Tops,False
+o0412,u023,c0275,Weekend favorite,Weekend,Summer,2026-11-25T23:02:37.903141+00:00,3,Bottoms/Outerwear,False
+o0413,u030,c0265,The one that works,Work,Summer,2026-12-19T07:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0414,u107,c0043,Color after dark,Party,Autumn,2026-11-30T06:02:37.903141+00:00,2,Accessories/Tops,False
+o0415,u177,c0413,A little dressed up,Work,Summer,2026-12-19T23:02:37.903141+00:00,2,Dresses/Tops,False
+o0416,u104,c0305,Weekend favorite,Weekend,Winter,2026-12-15T21:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,False
+o0417,u121,c0366,A good day uniform,Party,Summer,2026-12-24T13:02:37.903141+00:00,4,Accessories/Dresses,False
+o0418,u138,c0061,A good day uniform,Everyday,Autumn,2026-11-26T15:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,False
+o0419,u012,c0096,A good day uniform,Work,Summer,2026-12-04T17:02:37.903141+00:00,2,Outerwear/Shoes,True
+o0420,u061,c0071,Weekend favorite,Everyday,Autumn,2026-11-27T20:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0421,u157,c0200,Color after dark,Party,Spring,2026-12-19T03:02:37.903141+00:00,2,Accessories/Tops,False
+o0422,u132,c0286,The one that works,Party,Spring,2026-12-26T14:02:37.903141+00:00,2,Accessories/Dresses,False
+o0423,u078,c0333,Color after dark,Weekend,Summer,2026-11-16T17:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,False
+o0424,u019,c0057,A good day uniform,First date,Summer,2026-11-25T18:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0425,u020,c0331,Weekend favorite,Weekend,Winter,2026-11-29T20:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o0426,u137,c0160,Color after dark,Party,Summer,2026-12-10T23:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0427,u160,c0384,A little dressed up,Weekend,Summer,2026-11-24T01:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0428,u043,c0169,A good day uniform,Work,Spring,2026-11-14T07:02:37.903141+00:00,2,Shoes,False
+o0429,u162,c0318,Weekend favorite,Everyday,Spring,2026-12-01T04:02:37.903141+00:00,2,Shoes/Tops,True
+o0430,u161,c0306,A little dressed up,First date,Summer,2026-11-28T05:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0431,u033,c0345,Soft layers,First date,Summer,2026-12-06T09:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o0432,u189,c0073,Color after dark,Work,Winter,2026-11-24T13:02:37.903141+00:00,2,Bottoms/Tops,False
+o0433,u099,c0320,A little dressed up,Weekend,Winter,2026-11-22T12:02:37.903141+00:00,2,Outerwear,False
+o0434,u014,c0331,A good day uniform,Weekend,Winter,2026-11-29T02:02:37.903141+00:00,2,Shoes/Tops,False
+o0435,u073,c0003,The one that works,Everyday,Autumn,2026-12-20T04:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0436,u043,c0005,The one that works,First date,Summer,2026-11-14T06:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0437,u038,c0117,The one that works,Work,Autumn,2026-11-14T04:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0438,u037,c0235,Weekend favorite,First date,Spring,2026-12-12T01:02:37.903141+00:00,2,Shoes/Tops,False
+o0439,u081,c0038,Color after dark,Weekend,Winter,2026-11-20T07:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o0440,u057,c0199,Weekend favorite,First date,Spring,2026-11-13T16:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o0441,u054,c0345,Weekend favorite,First date,Summer,2026-11-26T13:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0442,u194,c0279,Weekend favorite,Everyday,Spring,2026-12-12T16:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0443,u069,c0194,Weekend favorite,Weekend,Winter,2026-11-28T18:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0444,u086,c0221,A good day uniform,Weekend,Spring,2026-12-17T18:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0445,u062,c0139,A little dressed up,Weekend,Winter,2026-11-14T14:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0446,u008,c0065,Weekend favorite,Everyday,Autumn,2026-12-20T18:02:37.903141+00:00,3,Accessories/Shoes,False
+o0447,u170,c0351,Soft layers,Work,Autumn,2026-11-20T03:02:37.903141+00:00,2,Dresses/Shoes,False
+o0448,u113,c0283,Color after dark,Work,Autumn,2026-12-17T06:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0449,u032,c0257,Soft layers,Weekend,Winter,2026-12-20T12:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0450,u076,c0350,Color after dark,Work,Summer,2026-12-27T18:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,False
+o0451,u042,c0002,Soft layers,Work,Autumn,2026-12-04T13:02:37.903141+00:00,3,Dresses/Outerwear,True
+o0452,u146,c0144,A little dressed up,Work,Spring,2026-12-12T21:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o0453,u000,c0026,A good day uniform,Weekend,Spring,2026-12-11T21:02:37.903141+00:00,3,Accessories/Dresses,False
+o0454,u166,c0418,The one that works,First date,Summer,2026-12-27T07:02:37.903141+00:00,2,Accessories/Bottoms,True
+o0455,u072,c0019,A good day uniform,Weekend,Winter,2026-11-23T16:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0456,u120,c0274,A little dressed up,Work,Spring,2026-11-26T15:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0457,u057,c0045,A good day uniform,Everyday,Spring,2026-11-26T23:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0458,u035,c0231,A little dressed up,Weekend,Spring,2026-12-04T00:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0459,u071,c0043,A good day uniform,Party,Autumn,2026-11-27T20:02:37.903141+00:00,3,Shoes/Tops,False
+o0460,u134,c0405,Weekend favorite,Weekend,Winter,2026-11-30T14:02:37.903141+00:00,2,Shoes/Tops,True
+o0461,u065,c0142,The one that works,Work,Summer,2026-12-19T05:02:37.903141+00:00,3,Accessories/Shoes,False
+o0462,u129,c0084,A good day uniform,Weekend,Summer,2026-12-24T12:02:37.903141+00:00,2,Accessories/Tops,False
+o0463,u199,c0222,A little dressed up,Weekend,Spring,2026-12-10T07:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0464,u103,c0156,A little dressed up,Party,Winter,2026-12-02T21:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0465,u125,c0398,A little dressed up,Work,Summer,2026-12-09T16:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0466,u092,c0188,A good day uniform,Party,Summer,2026-11-15T11:02:37.903141+00:00,3,Bottoms/Tops,False
+o0467,u005,c0118,A little dressed up,Work,Summer,2026-11-15T09:02:37.903141+00:00,2,Accessories/Shoes,False
+o0468,u047,c0376,Color after dark,Everyday,Summer,2026-12-20T05:02:37.903141+00:00,3,Bottoms/Shoes,True
+o0469,u022,c0099,A little dressed up,Party,Summer,2026-11-16T01:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0470,u011,c0371,A good day uniform,Weekend,Winter,2026-12-04T07:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0471,u087,c0195,Color after dark,Party,Winter,2026-11-14T20:02:37.903141+00:00,3,Accessories/Outerwear,False
+o0472,u059,c0300,Soft layers,Party,Winter,2026-12-18T05:02:37.903141+00:00,2,Bottoms,True
+o0473,u164,c0164,A good day uniform,Everyday,Spring,2026-12-19T14:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0474,u179,c0043,A little dressed up,Party,Autumn,2026-11-23T20:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0475,u125,c0204,Soft layers,First date,Winter,2026-11-15T23:02:37.903141+00:00,2,Accessories/Shoes,True
+o0476,u012,c0405,Color after dark,Weekend,Winter,2026-12-25T13:02:37.903141+00:00,4,Bottoms/Tops,False
+o0477,u138,c0153,Weekend favorite,Weekend,Winter,2026-12-28T09:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0478,u069,c0213,A good day uniform,Everyday,Winter,2026-11-16T14:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0479,u006,c0295,Color after dark,Everyday,Spring,2026-12-27T12:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0480,u015,c0015,The one that works,Work,Spring,2026-12-21T23:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0481,u113,c0029,Soft layers,Work,Winter,2026-12-13T03:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0482,u044,c0265,Soft layers,Work,Summer,2026-11-15T16:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0483,u146,c0247,Weekend favorite,First date,Autumn,2026-12-11T13:02:37.903141+00:00,3,Bottoms/Tops,False
+o0484,u051,c0303,A little dressed up,First date,Autumn,2026-12-25T13:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o0485,u017,c0067,Weekend favorite,First date,Winter,2026-11-24T03:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0486,u058,c0038,Weekend favorite,Weekend,Winter,2026-12-15T08:02:37.903141+00:00,2,Tops,False
+o0487,u065,c0329,A little dressed up,Weekend,Spring,2026-12-19T03:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o0488,u024,c0411,A good day uniform,First date,Autumn,2026-12-06T07:02:37.903141+00:00,2,Accessories/Dresses,False
+o0489,u141,c0103,A good day uniform,Work,Autumn,2026-12-09T15:02:37.903141+00:00,3,Bottoms/Outerwear,True
+o0490,u003,c0326,A good day uniform,Everyday,Autumn,2026-12-10T00:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0491,u133,c0166,The one that works,Party,Autumn,2026-12-11T10:02:37.903141+00:00,2,Accessories/Shoes,False
+o0492,u029,c0164,A good day uniform,Everyday,Spring,2026-12-16T23:02:37.903141+00:00,2,Accessories/Dresses,False
+o0493,u082,c0004,A little dressed up,Everyday,Spring,2026-12-22T20:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o0494,u194,c0380,Weekend favorite,First date,Autumn,2026-12-01T20:02:37.903141+00:00,2,Shoes/Tops,False
+o0495,u073,c0121,A good day uniform,First date,Autumn,2026-11-18T21:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0496,u188,c0196,A good day uniform,Everyday,Spring,2026-11-24T19:02:37.903141+00:00,4,Outerwear/Shoes/Tops,False
+o0497,u016,c0345,Weekend favorite,First date,Summer,2026-12-10T17:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o0498,u151,c0380,Color after dark,First date,Autumn,2026-12-08T20:02:37.903141+00:00,4,Dresses/Outerwear,True
+o0499,u078,c0079,The one that works,Party,Spring,2026-12-25T01:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,True
+o0500,u048,c0265,A little dressed up,Work,Summer,2026-11-14T08:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0501,u176,c0349,A little dressed up,Work,Autumn,2026-12-27T07:02:37.903141+00:00,2,Outerwear,False
+o0502,u053,c0266,A little dressed up,Everyday,Autumn,2026-12-16T18:02:37.903141+00:00,2,Outerwear/Tops,True
+o0503,u000,c0283,A good day uniform,Work,Autumn,2026-12-01T12:02:37.903141+00:00,3,Accessories/Shoes,False
+o0504,u116,c0379,A little dressed up,Work,Autumn,2026-11-18T21:02:37.903141+00:00,2,Dresses,False
+o0505,u034,c0328,A good day uniform,Work,Summer,2026-12-11T18:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0506,u106,c0301,Soft layers,Work,Autumn,2026-11-24T15:02:37.903141+00:00,2,Outerwear/Tops,False
+o0507,u159,c0185,Soft layers,Party,Autumn,2026-11-21T04:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0508,u176,c0056,A little dressed up,Work,Summer,2026-11-20T02:02:37.903141+00:00,2,Accessories/Tops,True
+o0509,u187,c0377,A good day uniform,Everyday,Spring,2026-11-30T10:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Shoes,False
+o0510,u103,c0126,Soft layers,First date,Spring,2026-12-02T00:02:37.903141+00:00,2,Accessories/Dresses,False
+o0511,u004,c0326,Weekend favorite,Everyday,Autumn,2026-11-20T01:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0512,u111,c0277,The one that works,Everyday,Winter,2026-12-28T01:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0513,u155,c0208,Color after dark,Party,Winter,2026-12-08T13:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0514,u173,c0194,A good day uniform,Weekend,Winter,2026-11-14T04:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0515,u162,c0395,A good day uniform,Everyday,Autumn,2026-12-04T10:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,True
+o0516,u119,c0196,Color after dark,Everyday,Spring,2026-11-28T03:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0517,u031,c0023,Weekend favorite,Weekend,Winter,2026-11-21T19:02:37.903141+00:00,2,Dresses/Shoes,False
+o0518,u052,c0368,The one that works,Weekend,Summer,2026-12-01T19:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0519,u168,c0166,The one that works,Party,Autumn,2026-11-28T14:02:37.903141+00:00,4,Accessories/Shoes/Tops,False
+o0520,u172,c0374,The one that works,Party,Autumn,2026-11-14T00:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0521,u139,c0284,Color after dark,First date,Spring,2026-11-25T14:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0522,u138,c0184,Weekend favorite,Weekend,Winter,2026-12-22T02:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0523,u113,c0305,Soft layers,Weekend,Winter,2026-12-11T07:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0524,u164,c0108,A little dressed up,Everyday,Autumn,2026-11-15T15:02:37.903141+00:00,4,Accessories/Outerwear/Tops,True
+o0525,u111,c0071,Color after dark,Everyday,Autumn,2026-11-26T19:02:37.903141+00:00,2,Dresses/Tops,False
+o0526,u139,c0163,Weekend favorite,Party,Summer,2026-11-27T01:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o0527,u173,c0278,The one that works,Work,Autumn,2026-12-22T11:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,True
+o0528,u080,c0208,A little dressed up,Party,Winter,2026-11-13T23:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,False
+o0529,u039,c0116,A little dressed up,Work,Winter,2026-12-20T19:02:37.903141+00:00,3,Bottoms/Tops,False
+o0530,u121,c0387,A good day uniform,Work,Autumn,2026-12-14T13:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0531,u033,c0413,A good day uniform,Work,Summer,2026-12-04T06:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0532,u025,c0052,Color after dark,Work,Summer,2026-11-20T13:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,True
+o0533,u041,c0268,Color after dark,First date,Spring,2026-12-01T16:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0534,u054,c0170,A good day uniform,First date,Winter,2026-12-21T08:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0535,u086,c0311,Color after dark,Everyday,Winter,2026-11-23T20:02:37.903141+00:00,3,Dresses/Outerwear,True
+o0536,u124,c0404,Weekend favorite,Party,Spring,2026-11-22T20:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o0537,u167,c0281,Color after dark,Work,Summer,2026-12-09T20:02:37.903141+00:00,2,Outerwear,False
+o0538,u020,c0344,A good day uniform,Party,Summer,2026-12-13T13:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0539,u074,c0035,Weekend favorite,Party,Summer,2026-12-08T19:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o0540,u037,c0251,Weekend favorite,Work,Summer,2026-12-01T03:02:37.903141+00:00,2,Dresses/Shoes,False
+o0541,u017,c0063,A little dressed up,Weekend,Winter,2026-11-23T01:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0542,u026,c0014,Soft layers,First date,Autumn,2026-12-23T06:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0543,u045,c0201,Weekend favorite,Weekend,Winter,2026-12-08T17:02:37.903141+00:00,4,Accessories/Tops,False
+o0544,u140,c0239,A good day uniform,First date,Spring,2026-12-14T01:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0545,u162,c0372,The one that works,Everyday,Autumn,2026-11-22T08:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0546,u165,c0070,The one that works,Everyday,Spring,2026-12-25T08:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0547,u126,c0274,Color after dark,Work,Spring,2026-11-21T14:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o0548,u189,c0345,A little dressed up,First date,Summer,2026-12-04T18:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,True
+o0549,u001,c0186,Weekend favorite,Work,Spring,2026-12-18T15:02:37.903141+00:00,2,Bottoms,False
+o0550,u140,c0112,A good day uniform,First date,Summer,2026-12-07T03:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o0551,u114,c0311,A good day uniform,Everyday,Winter,2026-11-24T23:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0552,u030,c0269,The one that works,Work,Summer,2026-12-20T09:02:37.903141+00:00,2,Dresses/Tops,False
+o0553,u147,c0105,Color after dark,Everyday,Summer,2026-11-16T16:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0554,u061,c0411,A little dressed up,First date,Autumn,2026-12-21T21:02:37.903141+00:00,2,Dresses/Outerwear,True
+o0555,u091,c0369,A little dressed up,First date,Winter,2026-12-25T11:02:37.903141+00:00,2,Dresses/Shoes,True
+o0556,u192,c0384,Color after dark,Weekend,Summer,2026-11-21T15:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,True
+o0557,u147,c0035,A good day uniform,Party,Summer,2026-12-16T19:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,False
+o0558,u139,c0394,The one that works,Party,Winter,2026-12-06T00:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0559,u187,c0182,Weekend favorite,Weekend,Spring,2026-12-13T02:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0560,u127,c0280,A little dressed up,Everyday,Winter,2026-12-21T18:02:37.903141+00:00,2,Bottoms/Tops,False
+o0561,u179,c0278,Weekend favorite,Work,Autumn,2026-12-07T08:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0562,u110,c0144,Weekend favorite,Work,Spring,2026-12-10T17:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0563,u093,c0394,A little dressed up,Party,Winter,2026-11-18T03:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0564,u197,c0008,Soft layers,Party,Spring,2026-12-24T04:02:37.903141+00:00,2,Accessories/Dresses,False
+o0565,u166,c0124,Soft layers,Work,Winter,2026-12-03T02:02:37.903141+00:00,2,Accessories/Tops,False
+o0566,u063,c0139,A good day uniform,Weekend,Winter,2026-12-08T09:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0567,u144,c0145,Weekend favorite,Work,Spring,2026-12-21T02:02:37.903141+00:00,2,Dresses/Shoes,False
+o0568,u104,c0293,Soft layers,Party,Spring,2026-12-08T12:02:37.903141+00:00,2,Shoes,False
+o0569,u026,c0054,Weekend favorite,First date,Winter,2026-12-06T09:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0570,u195,c0381,Soft layers,Work,Summer,2026-12-09T13:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0571,u119,c0116,The one that works,Work,Winter,2026-12-09T03:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0572,u118,c0177,Soft layers,First date,Spring,2026-12-27T15:02:37.903141+00:00,3,Tops,False
+o0573,u153,c0142,A good day uniform,Work,Summer,2026-11-25T08:02:37.903141+00:00,3,Accessories/Dresses,False
+o0574,u132,c0404,The one that works,Party,Spring,2026-11-20T19:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0575,u109,c0007,The one that works,First date,Winter,2026-12-15T09:02:37.903141+00:00,2,Shoes/Tops,False
+o0576,u097,c0338,The one that works,Party,Summer,2026-11-28T06:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0577,u146,c0125,The one that works,Everyday,Winter,2026-11-19T16:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0578,u191,c0040,Color after dark,First date,Winter,2026-12-02T10:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0579,u120,c0403,Weekend favorite,Weekend,Autumn,2026-11-21T08:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0580,u175,c0329,A good day uniform,Weekend,Spring,2026-12-19T02:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0581,u017,c0278,A little dressed up,Work,Autumn,2026-12-03T05:02:37.903141+00:00,3,Accessories/Bottoms/Tops,False
+o0582,u135,c0260,Weekend favorite,Weekend,Winter,2026-11-13T17:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0583,u120,c0279,A good day uniform,Everyday,Spring,2026-11-18T09:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,False
+o0584,u110,c0128,A little dressed up,Party,Spring,2026-12-23T20:02:37.903141+00:00,3,Bottoms/Tops,False
+o0585,u199,c0108,A good day uniform,Everyday,Autumn,2026-12-03T22:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0586,u018,c0003,Color after dark,Everyday,Autumn,2026-12-04T04:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0587,u042,c0215,Color after dark,Everyday,Spring,2026-12-16T15:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o0588,u132,c0016,The one that works,Work,Autumn,2026-12-22T15:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0589,u148,c0256,Soft layers,Everyday,Spring,2026-12-21T13:02:37.903141+00:00,2,Shoes/Tops,False
+o0590,u180,c0046,Weekend favorite,Work,Spring,2026-12-06T16:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0591,u027,c0355,A good day uniform,First date,Spring,2026-12-19T17:02:37.903141+00:00,2,Accessories/Dresses,False
+o0592,u164,c0383,A good day uniform,Party,Winter,2026-12-02T12:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,True
+o0593,u075,c0112,A good day uniform,First date,Summer,2026-12-05T14:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0594,u083,c0272,Color after dark,Party,Spring,2026-11-16T15:02:37.903141+00:00,2,Dresses/Tops,False
+o0595,u070,c0108,A good day uniform,Everyday,Autumn,2026-11-21T11:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0596,u159,c0002,A good day uniform,Work,Autumn,2026-11-18T09:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0597,u111,c0202,The one that works,Party,Spring,2026-12-24T21:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0598,u075,c0021,Soft layers,Everyday,Spring,2026-11-22T08:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0599,u167,c0072,A good day uniform,First date,Autumn,2026-11-20T14:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0600,u097,c0154,A little dressed up,First date,Autumn,2026-12-03T16:02:37.903141+00:00,3,Outerwear,False
+o0601,u197,c0204,Soft layers,First date,Winter,2026-12-04T21:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0602,u141,c0412,Color after dark,Weekend,Spring,2026-12-11T17:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0603,u030,c0058,Color after dark,Everyday,Autumn,2026-11-22T08:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0604,u194,c0169,Color after dark,Work,Spring,2026-12-12T12:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o0605,u098,c0188,Color after dark,Party,Summer,2026-12-26T05:02:37.903141+00:00,3,Bottoms/Shoes/Tops,True
+o0606,u046,c0333,A good day uniform,Weekend,Summer,2026-12-11T01:02:37.903141+00:00,3,Accessories/Dresses,False
+o0607,u193,c0098,Weekend favorite,Everyday,Summer,2026-11-15T21:02:37.903141+00:00,3,Dresses,True
+o0608,u143,c0122,Weekend favorite,Everyday,Spring,2026-11-22T08:02:37.903141+00:00,4,Accessories/Dresses,False
+o0609,u159,c0367,A good day uniform,Weekend,Winter,2026-12-06T12:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0610,u016,c0028,Color after dark,Work,Winter,2026-11-29T06:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0611,u000,c0371,A little dressed up,Weekend,Winter,2026-12-01T07:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,True
+o0612,u120,c0019,The one that works,Weekend,Winter,2026-12-09T05:02:37.903141+00:00,2,Dresses,False
+o0613,u120,c0193,The one that works,First date,Spring,2026-11-29T00:02:37.903141+00:00,2,Bottoms/Shoes,True
+o0614,u141,c0371,A good day uniform,Weekend,Winter,2026-12-12T15:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,True
+o0615,u007,c0071,The one that works,Everyday,Autumn,2026-12-12T15:02:37.903141+00:00,2,Accessories/Dresses,True
+o0616,u100,c0233,Color after dark,Work,Spring,2026-12-23T11:02:37.903141+00:00,4,Accessories/Shoes,False
+o0617,u025,c0064,A good day uniform,Weekend,Spring,2026-11-23T12:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o0618,u049,c0372,Color after dark,Everyday,Autumn,2026-12-25T01:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0619,u175,c0397,Soft layers,First date,Autumn,2026-11-17T19:02:37.903141+00:00,3,Bottoms/Shoes/Tops,True
+o0620,u003,c0060,Color after dark,Everyday,Summer,2026-12-26T13:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0621,u014,c0131,The one that works,Work,Spring,2026-12-20T14:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o0622,u072,c0196,Weekend favorite,Everyday,Spring,2026-12-17T19:02:37.903141+00:00,4,Outerwear/Shoes/Tops,True
+o0623,u112,c0376,A good day uniform,Everyday,Summer,2026-12-12T21:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o0624,u164,c0135,Soft layers,First date,Winter,2026-12-24T03:02:37.903141+00:00,2,Shoes/Tops,False
+o0625,u055,c0231,Weekend favorite,Weekend,Spring,2026-12-09T04:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,True
+o0626,u188,c0338,A little dressed up,Party,Summer,2026-12-23T18:02:37.903141+00:00,2,Bottoms/Dresses,True
+o0627,u158,c0202,Soft layers,Party,Spring,2026-11-16T17:02:37.903141+00:00,3,Bottoms,False
+o0628,u154,c0044,The one that works,First date,Summer,2026-11-14T22:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o0629,u015,c0006,Soft layers,Work,Spring,2026-12-03T13:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0630,u128,c0116,Color after dark,Work,Winter,2026-12-09T04:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o0631,u017,c0093,Weekend favorite,Everyday,Winter,2026-11-17T16:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o0632,u065,c0058,Weekend favorite,Everyday,Autumn,2026-12-21T00:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o0633,u050,c0348,Weekend favorite,Everyday,Autumn,2026-12-04T08:02:37.903141+00:00,2,Accessories,False
+o0634,u183,c0012,A little dressed up,Everyday,Autumn,2026-11-28T11:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0635,u106,c0054,The one that works,First date,Winter,2026-12-18T22:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0636,u140,c0129,Weekend favorite,First date,Spring,2026-12-21T13:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0637,u125,c0194,Color after dark,Weekend,Winter,2026-11-23T19:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0638,u168,c0408,Weekend favorite,Weekend,Spring,2026-12-07T16:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,False
+o0639,u173,c0034,Soft layers,Weekend,Winter,2026-11-25T06:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o0640,u004,c0089,Soft layers,Weekend,Winter,2026-12-25T23:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0641,u176,c0032,Soft layers,Work,Summer,2026-12-10T04:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,True
+o0642,u123,c0382,A good day uniform,Party,Autumn,2026-12-27T04:02:37.903141+00:00,3,Accessories/Bottoms/Tops,False
+o0643,u042,c0309,Color after dark,First date,Summer,2026-12-13T04:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0644,u050,c0328,The one that works,Work,Summer,2026-11-22T14:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0645,u045,c0189,The one that works,First date,Autumn,2026-12-25T19:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0646,u151,c0131,Color after dark,Work,Spring,2026-11-26T17:02:37.903141+00:00,4,Outerwear/Shoes/Tops,False
+o0647,u006,c0132,Color after dark,First date,Spring,2026-12-20T07:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,True
+o0648,u039,c0214,Weekend favorite,Party,Summer,2026-11-21T00:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,True
+o0649,u129,c0298,A little dressed up,Work,Spring,2026-12-04T04:02:37.903141+00:00,2,Dresses,True
+o0650,u166,c0205,A good day uniform,Weekend,Winter,2026-12-15T14:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0651,u145,c0244,A good day uniform,Party,Winter,2026-11-26T17:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,True
+o0652,u047,c0033,A little dressed up,Weekend,Spring,2026-12-16T14:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o0653,u184,c0128,Color after dark,Party,Spring,2026-11-17T04:02:37.903141+00:00,2,Accessories/Dresses,True
+o0654,u191,c0184,Color after dark,Weekend,Winter,2026-12-24T22:02:37.903141+00:00,3,Accessories/Tops,False
+o0655,u137,c0111,A good day uniform,First date,Autumn,2026-12-01T23:02:37.903141+00:00,4,Bottoms/Shoes,False
+o0656,u069,c0022,A good day uniform,First date,Autumn,2026-12-16T22:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,True
+o0657,u121,c0244,The one that works,Party,Winter,2026-12-12T19:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0658,u184,c0360,Weekend favorite,First date,Spring,2026-11-28T02:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o0659,u074,c0116,The one that works,Work,Winter,2026-12-21T23:02:37.903141+00:00,2,Shoes/Tops,True
+o0660,u035,c0207,Soft layers,Work,Autumn,2026-12-16T07:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0661,u124,c0382,Soft layers,Party,Autumn,2026-11-17T12:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0662,u166,c0112,Weekend favorite,First date,Summer,2026-11-14T00:02:37.903141+00:00,2,Accessories/Shoes,True
+o0663,u036,c0404,The one that works,Party,Spring,2026-12-07T21:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0664,u185,c0288,A little dressed up,Work,Spring,2026-12-23T21:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o0665,u134,c0043,Weekend favorite,Party,Autumn,2026-12-07T23:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o0666,u022,c0193,Soft layers,First date,Spring,2026-12-10T19:02:37.903141+00:00,3,Outerwear,False
+o0667,u081,c0301,Weekend favorite,Work,Autumn,2026-11-14T00:02:37.903141+00:00,3,Shoes/Tops,False
+o0668,u047,c0356,Color after dark,Weekend,Winter,2026-11-22T13:02:37.903141+00:00,2,Bottoms/Outerwear,True
+o0669,u005,c0059,Weekend favorite,Everyday,Winter,2026-12-25T14:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,False
+o0670,u128,c0092,The one that works,First date,Summer,2026-12-24T07:02:37.903141+00:00,2,Dresses/Tops,False
+o0671,u124,c0387,A good day uniform,Work,Autumn,2026-11-23T08:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0672,u002,c0130,Soft layers,Everyday,Spring,2026-11-30T03:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0673,u024,c0070,A little dressed up,Everyday,Spring,2026-11-24T00:02:37.903141+00:00,3,Accessories/Tops,False
+o0674,u127,c0095,A good day uniform,Weekend,Summer,2026-12-15T19:02:37.903141+00:00,2,Tops,False
+o0675,u156,c0346,Soft layers,First date,Spring,2026-11-18T11:02:37.903141+00:00,3,Accessories/Shoes,False
+o0676,u175,c0229,Weekend favorite,First date,Winter,2026-12-03T06:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0677,u059,c0244,A good day uniform,Party,Winter,2026-12-07T21:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0678,u102,c0313,Soft layers,First date,Autumn,2026-12-02T07:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o0679,u086,c0058,Soft layers,Everyday,Autumn,2026-12-09T05:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,True
+o0680,u018,c0128,Weekend favorite,Party,Spring,2026-12-16T15:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0681,u197,c0245,A little dressed up,First date,Spring,2026-12-03T01:02:37.903141+00:00,2,Outerwear/Tops,False
+o0682,u153,c0124,Color after dark,Work,Winter,2026-12-22T06:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0683,u133,c0035,Soft layers,Party,Summer,2026-11-15T11:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0684,u066,c0007,Soft layers,First date,Winter,2026-12-18T15:02:37.903141+00:00,3,Outerwear/Shoes/Tops,False
+o0685,u008,c0089,A good day uniform,Weekend,Winter,2026-12-23T21:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0686,u146,c0282,Soft layers,First date,Summer,2026-12-13T13:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,False
+o0687,u039,c0120,A good day uniform,Everyday,Summer,2026-11-15T14:02:37.903141+00:00,2,Shoes/Tops,False
+o0688,u046,c0394,A little dressed up,Party,Winter,2026-12-18T05:02:37.903141+00:00,4,Dresses/Shoes/Tops,True
+o0689,u126,c0110,The one that works,Weekend,Winter,2026-11-15T02:02:37.903141+00:00,2,Bottoms,False
+o0690,u059,c0120,Color after dark,Everyday,Summer,2026-12-04T15:02:37.903141+00:00,2,Bottoms/Tops,False
+o0691,u167,c0242,Color after dark,Party,Winter,2026-11-13T12:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0692,u043,c0249,Color after dark,Party,Summer,2026-11-25T17:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0693,u034,c0387,A good day uniform,Work,Autumn,2026-12-18T18:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,False
+o0694,u046,c0169,A little dressed up,Work,Spring,2026-12-11T18:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o0695,u133,c0120,A good day uniform,Everyday,Summer,2026-12-28T06:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o0696,u115,c0291,The one that works,Party,Spring,2026-11-27T19:02:37.903141+00:00,3,Outerwear/Tops,True
+o0697,u043,c0211,Soft layers,First date,Autumn,2026-11-29T22:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,False
+o0698,u157,c0307,Weekend favorite,Work,Spring,2026-12-08T07:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0699,u168,c0279,A little dressed up,Everyday,Spring,2026-12-09T10:02:37.903141+00:00,2,Outerwear/Tops,True
+o0700,u072,c0407,Color after dark,Work,Spring,2026-12-02T15:02:37.903141+00:00,4,Bottoms/Shoes,True
+o0701,u084,c0058,Soft layers,Everyday,Autumn,2026-11-29T18:02:37.903141+00:00,2,Dresses,False
+o0702,u091,c0120,Color after dark,Everyday,Summer,2026-12-10T03:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0703,u171,c0354,A good day uniform,First date,Autumn,2026-11-30T08:02:37.903141+00:00,3,Dresses/Outerwear,True
+o0704,u181,c0239,The one that works,First date,Spring,2026-12-13T17:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0705,u148,c0095,A good day uniform,Weekend,Summer,2026-12-21T19:02:37.903141+00:00,2,Accessories,False
+o0706,u019,c0138,Weekend favorite,Work,Winter,2026-11-25T12:02:37.903141+00:00,2,Shoes,True
+o0707,u167,c0347,Weekend favorite,Work,Winter,2026-11-15T17:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,True
+o0708,u073,c0198,Weekend favorite,Work,Autumn,2026-11-17T01:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0709,u081,c0110,A little dressed up,Weekend,Winter,2026-11-26T13:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o0710,u088,c0262,Color after dark,Everyday,Autumn,2026-12-10T04:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0711,u016,c0355,A good day uniform,First date,Spring,2026-11-27T12:02:37.903141+00:00,2,Dresses/Tops,False
+o0712,u170,c0241,Soft layers,Weekend,Winter,2026-11-30T21:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0713,u072,c0206,Color after dark,Party,Summer,2026-11-19T08:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0714,u195,c0031,A little dressed up,Weekend,Spring,2026-11-14T06:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o0715,u023,c0019,Weekend favorite,Weekend,Winter,2026-12-20T15:02:37.903141+00:00,4,Bottoms/Outerwear,False
+o0716,u012,c0352,Soft layers,Party,Spring,2026-12-23T01:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0717,u127,c0304,The one that works,Weekend,Autumn,2026-11-24T20:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,True
+o0718,u001,c0305,A little dressed up,Weekend,Winter,2026-11-23T17:02:37.903141+00:00,2,Dresses,False
+o0719,u037,c0202,A little dressed up,Party,Spring,2026-12-21T18:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o0720,u172,c0216,A good day uniform,Everyday,Summer,2026-12-09T08:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o0721,u157,c0048,A little dressed up,Weekend,Spring,2026-12-13T01:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0722,u101,c0337,Soft layers,Weekend,Summer,2026-11-24T01:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Shoes,True
+o0723,u024,c0100,Weekend favorite,Weekend,Summer,2026-12-05T03:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0724,u016,c0340,The one that works,Work,Spring,2026-12-23T18:02:37.903141+00:00,2,Dresses,False
+o0725,u165,c0007,Color after dark,First date,Winter,2026-12-04T18:02:37.903141+00:00,2,Dresses/Outerwear,True
+o0726,u056,c0269,Soft layers,Work,Summer,2026-11-29T17:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Shoes,False
+o0727,u028,c0070,Weekend favorite,Everyday,Spring,2026-11-24T18:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0728,u001,c0210,A little dressed up,Party,Winter,2026-12-01T19:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,True
+o0729,u137,c0079,A little dressed up,Party,Spring,2026-12-09T23:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0730,u105,c0341,Soft layers,Weekend,Winter,2026-12-04T03:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,True
+o0731,u043,c0310,Soft layers,First date,Summer,2026-12-25T11:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0732,u034,c0308,Weekend favorite,First date,Summer,2026-11-26T21:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,True
+o0733,u025,c0053,Weekend favorite,Everyday,Summer,2026-12-17T22:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,True
+o0734,u148,c0373,The one that works,Everyday,Spring,2026-12-10T11:02:37.903141+00:00,3,Outerwear/Shoes,False
+o0735,u011,c0387,A good day uniform,Work,Autumn,2026-12-02T22:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,True
+o0736,u061,c0286,A little dressed up,Party,Spring,2026-12-11T07:02:37.903141+00:00,4,Accessories/Shoes/Tops,False
+o0737,u074,c0416,Weekend favorite,Weekend,Autumn,2026-12-15T01:02:37.903141+00:00,2,Outerwear/Tops,False
+o0738,u102,c0390,Soft layers,Work,Winter,2026-12-19T18:02:37.903141+00:00,4,Dresses/Shoes,False
+o0739,u051,c0348,The one that works,Everyday,Autumn,2026-12-15T11:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o0740,u030,c0263,Soft layers,First date,Summer,2026-12-16T22:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0741,u045,c0048,Color after dark,Weekend,Spring,2026-11-28T04:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,True
+o0742,u036,c0279,The one that works,Everyday,Spring,2026-11-20T23:02:37.903141+00:00,3,Accessories/Tops,False
+o0743,u041,c0374,Color after dark,Party,Autumn,2026-12-21T21:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,False
+o0744,u173,c0045,Color after dark,Everyday,Spring,2026-12-14T22:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o0745,u057,c0294,Color after dark,Weekend,Spring,2026-11-20T19:02:37.903141+00:00,4,Bottoms/Outerwear,False
+o0746,u013,c0312,Color after dark,Party,Spring,2026-12-03T08:02:37.903141+00:00,2,Accessories/Dresses,False
+o0747,u115,c0098,Soft layers,Everyday,Summer,2026-12-02T18:02:37.903141+00:00,2,Shoes/Tops,False
+o0748,u136,c0143,Color after dark,Weekend,Summer,2026-11-27T22:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0749,u032,c0140,A little dressed up,Party,Winter,2026-12-09T04:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0750,u147,c0040,Soft layers,First date,Winter,2026-11-26T02:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o0751,u011,c0030,Weekend favorite,Party,Winter,2026-12-23T17:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0752,u018,c0398,A little dressed up,Work,Summer,2026-12-25T05:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0753,u166,c0189,Weekend favorite,First date,Autumn,2026-11-19T12:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0754,u040,c0247,Soft layers,First date,Autumn,2026-12-02T15:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0755,u142,c0188,Weekend favorite,Party,Summer,2026-12-01T18:02:37.903141+00:00,2,Bottoms/Tops,False
+o0756,u069,c0373,A little dressed up,Everyday,Spring,2026-12-20T04:02:37.903141+00:00,2,Outerwear,False
+o0757,u076,c0063,Weekend favorite,Weekend,Winter,2026-11-30T05:02:37.903141+00:00,4,Accessories/Bottoms,True
+o0758,u151,c0117,A little dressed up,Work,Autumn,2026-12-16T00:02:37.903141+00:00,3,Accessories/Outerwear,False
+o0759,u176,c0082,Weekend favorite,Work,Summer,2026-11-24T08:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,False
+o0760,u085,c0376,A little dressed up,Everyday,Summer,2026-12-01T22:02:37.903141+00:00,4,Dresses/Shoes/Tops,True
+o0761,u144,c0280,The one that works,Everyday,Winter,2026-12-01T09:02:37.903141+00:00,4,Accessories/Tops,False
+o0762,u099,c0374,A good day uniform,Party,Autumn,2026-12-11T14:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o0763,u027,c0303,Color after dark,First date,Autumn,2026-12-27T03:02:37.903141+00:00,2,Dresses/Shoes,False
+o0764,u168,c0106,A good day uniform,Weekend,Summer,2026-11-14T20:02:37.903141+00:00,2,Accessories/Outerwear,True
+o0765,u027,c0236,Soft layers,Weekend,Spring,2026-12-14T16:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0766,u015,c0050,Weekend favorite,Everyday,Summer,2026-11-16T11:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o0767,u037,c0298,A little dressed up,Work,Spring,2026-12-02T07:02:37.903141+00:00,2,Outerwear/Tops,False
+o0768,u197,c0232,A little dressed up,First date,Spring,2026-12-12T11:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o0769,u194,c0409,A good day uniform,First date,Winter,2026-11-22T11:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0770,u028,c0037,Weekend favorite,First date,Summer,2026-12-25T13:02:37.903141+00:00,3,Outerwear/Shoes/Tops,True
+o0771,u020,c0076,Color after dark,First date,Winter,2026-12-07T19:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0772,u036,c0021,A good day uniform,Everyday,Spring,2026-12-09T06:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0773,u061,c0300,A good day uniform,Party,Winter,2026-11-29T14:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0774,u011,c0151,The one that works,Work,Spring,2026-11-25T18:02:37.903141+00:00,2,Dresses,False
+o0775,u166,c0236,Soft layers,Weekend,Spring,2026-12-22T18:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0776,u172,c0252,Soft layers,Work,Spring,2026-11-24T18:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o0777,u151,c0156,Color after dark,Party,Winter,2026-11-30T22:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0778,u195,c0019,A good day uniform,Weekend,Winter,2026-12-11T17:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0779,u075,c0362,A good day uniform,Weekend,Autumn,2026-12-18T20:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0780,u042,c0148,Color after dark,Work,Spring,2026-11-28T23:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0781,u078,c0146,Soft layers,Party,Spring,2026-12-26T02:02:37.903141+00:00,2,Outerwear/Shoes,True
+o0782,u133,c0272,Soft layers,Party,Spring,2026-12-02T00:02:37.903141+00:00,2,Accessories/Shoes,False
+o0783,u083,c0234,Soft layers,Work,Winter,2026-11-15T14:02:37.903141+00:00,3,Dresses/Tops,False
+o0784,u012,c0178,A good day uniform,Work,Spring,2026-11-24T19:02:37.903141+00:00,4,Outerwear/Shoes/Tops,True
+o0785,u095,c0094,Color after dark,Work,Summer,2026-12-13T05:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0786,u115,c0258,A little dressed up,First date,Winter,2026-12-15T08:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0787,u015,c0314,A little dressed up,First date,Autumn,2026-12-22T04:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0788,u094,c0029,The one that works,Work,Winter,2026-11-14T09:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0789,u031,c0416,The one that works,Weekend,Autumn,2026-12-23T17:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o0790,u188,c0039,Weekend favorite,Work,Summer,2026-12-13T19:02:37.903141+00:00,4,Accessories/Dresses/Tops,True
+o0791,u141,c0107,A good day uniform,Weekend,Summer,2026-12-21T16:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0792,u165,c0110,A little dressed up,Weekend,Winter,2026-12-10T23:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0793,u004,c0061,A little dressed up,Everyday,Autumn,2026-12-05T22:02:37.903141+00:00,4,Outerwear/Shoes,False
+o0794,u035,c0321,The one that works,Work,Autumn,2026-11-16T04:02:37.903141+00:00,2,Outerwear/Tops,False
+o0795,u046,c0207,Color after dark,Work,Autumn,2026-12-26T13:02:37.903141+00:00,3,Accessories/Dresses,False
+o0796,u125,c0081,The one that works,Work,Winter,2026-12-04T11:02:37.903141+00:00,2,Dresses/Shoes,False
+o0797,u070,c0031,A little dressed up,Weekend,Spring,2026-12-16T09:02:37.903141+00:00,3,Accessories/Dresses,False
+o0798,u050,c0338,Weekend favorite,Party,Summer,2026-12-25T16:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o0799,u045,c0395,The one that works,Everyday,Autumn,2026-12-25T04:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,True
+o0800,u099,c0392,Soft layers,Weekend,Autumn,2026-11-19T06:02:37.903141+00:00,2,Outerwear,False
+o0801,u080,c0379,A little dressed up,Work,Autumn,2026-11-26T06:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o0802,u191,c0390,The one that works,Work,Winter,2026-12-04T16:02:37.903141+00:00,2,Accessories/Tops,False
+o0803,u052,c0259,Soft layers,Party,Summer,2026-11-28T13:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,False
+o0804,u072,c0371,Weekend favorite,Weekend,Winter,2026-11-27T05:02:37.903141+00:00,3,Bottoms/Shoes/Tops,True
+o0805,u000,c0062,Soft layers,Everyday,Summer,2026-11-19T17:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o0806,u008,c0163,A little dressed up,Party,Summer,2026-12-22T05:02:37.903141+00:00,2,Bottoms/Dresses,True
+o0807,u022,c0141,The one that works,Party,Summer,2026-12-23T08:02:37.903141+00:00,2,Outerwear,False
+o0808,u009,c0013,A little dressed up,Everyday,Summer,2026-11-23T20:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Shoes,False
+o0809,u136,c0129,Color after dark,First date,Spring,2026-11-25T20:02:37.903141+00:00,2,Accessories/Dresses,False
+o0810,u077,c0119,Soft layers,Everyday,Summer,2026-11-27T21:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0811,u084,c0009,Weekend favorite,Work,Summer,2026-12-23T06:02:37.903141+00:00,2,Accessories/Tops,False
+o0812,u165,c0094,Soft layers,Work,Summer,2026-11-25T08:02:37.903141+00:00,2,Dresses,False
+o0813,u165,c0376,A little dressed up,Everyday,Summer,2026-11-25T02:02:37.903141+00:00,2,Outerwear/Shoes,True
+o0814,u171,c0299,Color after dark,Work,Autumn,2026-12-26T00:02:37.903141+00:00,3,Accessories/Tops,True
+o0815,u049,c0035,Weekend favorite,Party,Summer,2026-12-02T19:02:37.903141+00:00,4,Accessories/Shoes,False
+o0816,u120,c0004,The one that works,Everyday,Spring,2026-11-26T15:02:37.903141+00:00,2,Accessories/Shoes,False
+o0817,u038,c0407,A good day uniform,Work,Spring,2026-12-12T18:02:37.903141+00:00,4,Accessories/Bottoms,False
+o0818,u117,c0108,The one that works,Everyday,Autumn,2026-11-28T22:02:37.903141+00:00,2,Outerwear/Tops,True
+o0819,u090,c0041,A little dressed up,Work,Spring,2026-11-22T14:02:37.903141+00:00,2,Outerwear/Tops,True
+o0820,u153,c0387,Weekend favorite,Work,Autumn,2026-11-18T02:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o0821,u136,c0375,Color after dark,First date,Autumn,2026-12-01T10:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0822,u024,c0193,Weekend favorite,First date,Spring,2026-12-13T16:02:37.903141+00:00,2,Outerwear/Tops,False
+o0823,u177,c0239,A good day uniform,First date,Spring,2026-12-27T08:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0824,u059,c0216,Color after dark,Everyday,Summer,2026-12-14T18:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0825,u056,c0363,Weekend favorite,Party,Spring,2026-12-24T09:02:37.903141+00:00,3,Dresses/Shoes,False
+o0826,u151,c0136,Weekend favorite,Everyday,Summer,2026-11-30T09:02:37.903141+00:00,3,Accessories/Dresses,False
+o0827,u121,c0309,Weekend favorite,First date,Summer,2026-12-01T17:02:37.903141+00:00,2,Accessories/Bottoms,False
+o0828,u038,c0266,The one that works,Everyday,Autumn,2026-12-19T15:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0829,u082,c0393,Color after dark,Work,Summer,2026-12-04T14:02:37.903141+00:00,4,Accessories/Bottoms/Tops,True
+o0830,u061,c0086,The one that works,Everyday,Summer,2026-11-25T23:02:37.903141+00:00,2,Bottoms/Tops,False
+o0831,u162,c0134,A good day uniform,Weekend,Summer,2026-11-19T20:02:37.903141+00:00,4,Bottoms/Shoes,True
+o0832,u191,c0301,The one that works,Work,Autumn,2026-12-17T21:02:37.903141+00:00,2,Bottoms/Dresses,False
+o0833,u098,c0065,Soft layers,Everyday,Autumn,2026-12-11T02:02:37.903141+00:00,2,Shoes/Tops,False
+o0834,u053,c0085,Color after dark,Party,Autumn,2026-12-17T18:02:37.903141+00:00,2,Accessories/Tops,False
+o0835,u187,c0063,The one that works,Weekend,Winter,2026-11-20T03:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o0836,u103,c0260,Weekend favorite,Weekend,Winter,2026-12-13T20:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o0837,u010,c0104,A good day uniform,Weekend,Summer,2026-12-08T11:02:37.903141+00:00,2,Dresses/Shoes,False
+o0838,u092,c0231,Weekend favorite,Weekend,Spring,2026-11-20T04:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0839,u151,c0098,Color after dark,Everyday,Summer,2026-12-22T09:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o0840,u136,c0018,Color after dark,First date,Autumn,2026-11-19T10:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o0841,u189,c0195,A little dressed up,Party,Winter,2026-11-23T14:02:37.903141+00:00,4,Accessories/Dresses,False
+o0842,u038,c0304,Weekend favorite,Weekend,Autumn,2026-12-23T14:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o0843,u129,c0183,A good day uniform,Everyday,Spring,2026-12-02T18:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o0844,u143,c0407,Weekend favorite,Work,Spring,2026-11-27T05:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0845,u156,c0413,A little dressed up,Work,Summer,2026-11-24T16:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o0846,u135,c0047,The one that works,Everyday,Winter,2026-12-27T09:02:37.903141+00:00,2,Accessories,False
+o0847,u000,c0053,Color after dark,Everyday,Summer,2026-11-29T13:02:37.903141+00:00,4,Accessories/Shoes/Tops,True
+o0848,u003,c0142,Soft layers,Work,Summer,2026-12-09T06:02:37.903141+00:00,2,Accessories/Shoes,False
+o0849,u193,c0113,The one that works,Weekend,Autumn,2026-12-23T00:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o0850,u161,c0245,Color after dark,First date,Spring,2026-12-03T10:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o0851,u065,c0340,Weekend favorite,Work,Spring,2026-12-17T18:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,True
+o0852,u121,c0234,The one that works,Work,Winter,2026-11-30T12:02:37.903141+00:00,3,Accessories/Dresses,False
+o0853,u035,c0266,Weekend favorite,Everyday,Autumn,2026-12-18T04:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0854,u133,c0123,Color after dark,First date,Autumn,2026-12-09T13:02:37.903141+00:00,2,Outerwear/Shoes,True
+o0855,u059,c0165,A little dressed up,Everyday,Autumn,2026-11-17T11:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,False
+o0856,u050,c0085,A good day uniform,Party,Autumn,2026-11-19T10:02:37.903141+00:00,3,Accessories/Tops,False
+o0857,u013,c0418,Soft layers,First date,Summer,2026-12-11T13:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o0858,u035,c0025,The one that works,Weekend,Spring,2026-11-13T11:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0859,u076,c0244,A little dressed up,Party,Winter,2026-12-16T04:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,True
+o0860,u027,c0171,A little dressed up,First date,Autumn,2026-11-20T01:02:37.903141+00:00,2,Accessories/Dresses,False
+o0861,u125,c0154,Color after dark,First date,Autumn,2026-11-18T01:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0862,u105,c0291,Color after dark,Party,Spring,2026-12-15T23:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0863,u022,c0352,Soft layers,Party,Spring,2026-12-26T17:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o0864,u082,c0129,Weekend favorite,First date,Spring,2026-12-19T04:02:37.903141+00:00,4,Bottoms/Tops,False
+o0865,u033,c0247,A little dressed up,First date,Autumn,2026-12-21T23:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,False
+o0866,u011,c0000,A good day uniform,First date,Spring,2026-12-17T08:02:37.903141+00:00,2,Accessories/Outerwear,True
+o0867,u184,c0117,The one that works,Work,Autumn,2026-12-08T01:02:37.903141+00:00,3,Outerwear/Shoes/Tops,False
+o0868,u119,c0238,Soft layers,Party,Spring,2026-12-17T14:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0869,u091,c0023,A good day uniform,Weekend,Winter,2026-11-16T04:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o0870,u155,c0024,Weekend favorite,Work,Autumn,2026-12-19T21:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0871,u060,c0216,A little dressed up,Everyday,Summer,2026-12-24T21:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0872,u199,c0195,Weekend favorite,Party,Winter,2026-11-21T20:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0873,u108,c0107,A good day uniform,Weekend,Summer,2026-12-13T04:02:37.903141+00:00,2,Shoes/Tops,False
+o0874,u186,c0250,Soft layers,Party,Autumn,2026-12-06T09:02:37.903141+00:00,2,Dresses,False
+o0875,u080,c0347,A good day uniform,Work,Winter,2026-12-23T12:02:37.903141+00:00,4,Outerwear/Shoes/Tops,True
+o0876,u173,c0014,A little dressed up,First date,Autumn,2026-11-29T11:02:37.903141+00:00,3,Outerwear/Tops,True
+o0877,u033,c0026,Soft layers,Weekend,Spring,2026-12-17T02:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0878,u185,c0008,Color after dark,Party,Spring,2026-11-28T13:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o0879,u088,c0307,A little dressed up,Work,Spring,2026-11-18T16:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o0880,u180,c0246,Soft layers,Weekend,Winter,2026-12-15T17:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0881,u099,c0247,The one that works,First date,Autumn,2026-11-15T00:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o0882,u155,c0291,The one that works,Party,Spring,2026-11-29T06:02:37.903141+00:00,4,Accessories/Outerwear,False
+o0883,u088,c0340,Soft layers,Work,Spring,2026-12-21T03:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0884,u027,c0355,Weekend favorite,First date,Spring,2026-12-14T03:02:37.903141+00:00,3,Dresses/Shoes,False
+o0885,u190,c0389,The one that works,Work,Spring,2026-12-08T14:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0886,u088,c0260,Weekend favorite,Weekend,Winter,2026-12-03T00:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o0887,u186,c0114,Color after dark,Party,Winter,2026-12-23T03:02:37.903141+00:00,3,Dresses/Shoes,False
+o0888,u109,c0268,Weekend favorite,First date,Spring,2026-12-22T05:02:37.903141+00:00,3,Shoes/Tops,False
+o0889,u144,c0048,A good day uniform,Weekend,Spring,2026-11-20T01:02:37.903141+00:00,2,Shoes,False
+o0890,u133,c0120,A good day uniform,Everyday,Summer,2026-12-03T04:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0891,u080,c0310,The one that works,First date,Summer,2026-11-28T10:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0892,u145,c0385,Color after dark,Work,Spring,2026-11-23T17:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0893,u166,c0330,A good day uniform,Party,Winter,2026-11-17T03:02:37.903141+00:00,2,Accessories/Bottoms,True
+o0894,u081,c0223,The one that works,Everyday,Autumn,2026-12-24T06:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0895,u041,c0063,A little dressed up,Weekend,Winter,2026-11-19T14:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Shoes,True
+o0896,u100,c0280,Color after dark,Everyday,Winter,2026-11-22T09:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o0897,u002,c0079,A little dressed up,Party,Spring,2026-12-26T08:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,False
+o0898,u107,c0324,A good day uniform,Work,Autumn,2026-12-12T05:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o0899,u117,c0415,Weekend favorite,Weekend,Winter,2026-12-06T14:02:37.903141+00:00,3,Dresses/Shoes/Tops,True
+o0900,u045,c0375,Color after dark,First date,Autumn,2026-12-05T14:02:37.903141+00:00,4,Accessories/Dresses,False
+o0901,u039,c0030,A good day uniform,Party,Winter,2026-11-26T23:02:37.903141+00:00,2,Bottoms/Tops,True
+o0902,u003,c0029,The one that works,Work,Winter,2026-12-15T07:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,False
+o0903,u054,c0077,A little dressed up,Weekend,Autumn,2026-11-13T22:02:37.903141+00:00,3,Accessories/Bottoms/Tops,True
+o0904,u030,c0059,Color after dark,Everyday,Winter,2026-11-27T01:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0905,u029,c0323,Soft layers,Party,Winter,2026-11-14T10:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o0906,u129,c0075,Weekend favorite,Party,Winter,2026-12-21T08:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,True
+o0907,u005,c0326,The one that works,Everyday,Autumn,2026-12-02T09:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o0908,u180,c0276,The one that works,Party,Autumn,2026-12-18T07:02:37.903141+00:00,3,Bottoms/Shoes,False
+o0909,u078,c0211,Color after dark,First date,Autumn,2026-12-20T18:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o0910,u173,c0038,Weekend favorite,Weekend,Winter,2026-11-20T07:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o0911,u036,c0369,A little dressed up,First date,Winter,2026-12-14T22:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o0912,u136,c0413,Color after dark,Work,Summer,2026-12-25T23:02:37.903141+00:00,3,Accessories/Bottoms,False
+o0913,u003,c0144,A good day uniform,Work,Spring,2026-11-27T13:02:37.903141+00:00,3,Accessories/Tops,False
+o0914,u140,c0395,Color after dark,Everyday,Autumn,2026-11-17T08:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,True
+o0915,u114,c0073,A little dressed up,Work,Winter,2026-11-17T16:02:37.903141+00:00,3,Bottoms/Shoes,False
+o0916,u047,c0373,Soft layers,Everyday,Spring,2026-11-15T15:02:37.903141+00:00,3,Accessories/Bottoms/Shoes,False
+o0917,u022,c0272,A little dressed up,Party,Spring,2026-12-14T07:02:37.903141+00:00,2,Accessories/Outerwear,False
+o0918,u167,c0230,Weekend favorite,Weekend,Summer,2026-12-27T10:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,False
+o0919,u175,c0313,Soft layers,First date,Autumn,2026-12-19T01:02:37.903141+00:00,3,Shoes/Tops,True
+o0920,u104,c0317,A little dressed up,Work,Winter,2026-12-17T06:02:37.903141+00:00,2,Accessories,True
+o0921,u109,c0124,Soft layers,Work,Winter,2026-12-04T13:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o0922,u039,c0121,A little dressed up,First date,Autumn,2026-11-25T02:02:37.903141+00:00,2,Outerwear/Tops,False
+o0923,u150,c0386,Color after dark,Everyday,Summer,2026-11-28T14:02:37.903141+00:00,2,Accessories/Dresses,True
+o0924,u113,c0375,A good day uniform,First date,Autumn,2026-11-15T23:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o0925,u166,c0275,Color after dark,Weekend,Summer,2026-12-14T16:02:37.903141+00:00,2,Shoes/Tops,False
+o0926,u063,c0239,The one that works,First date,Spring,2026-11-28T20:02:37.903141+00:00,2,Dresses/Shoes,False
+o0927,u095,c0254,Soft layers,First date,Autumn,2026-12-10T13:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Shoes,False
+o0928,u129,c0219,The one that works,Weekend,Summer,2026-12-24T18:02:37.903141+00:00,3,Dresses/Tops,False
+o0929,u177,c0071,A little dressed up,Everyday,Autumn,2026-12-16T01:02:37.903141+00:00,2,Bottoms/Shoes,True
+o0930,u028,c0093,Color after dark,Everyday,Winter,2026-12-18T18:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o0931,u117,c0144,Soft layers,Work,Spring,2026-12-02T18:02:37.903141+00:00,2,Dresses/Outerwear,False
+o0932,u125,c0323,Color after dark,Party,Winter,2026-12-06T20:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,True
+o0933,u185,c0148,A little dressed up,Work,Spring,2026-12-04T20:02:37.903141+00:00,2,Dresses/Tops,False
+o0934,u117,c0287,Weekend favorite,Weekend,Spring,2026-12-12T17:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o0935,u079,c0348,The one that works,Everyday,Autumn,2026-12-11T01:02:37.903141+00:00,2,Bottoms,False
+o0936,u044,c0272,A little dressed up,Party,Spring,2026-12-01T22:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0937,u115,c0289,A little dressed up,Weekend,Summer,2026-12-26T11:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0938,u073,c0189,Color after dark,First date,Autumn,2026-12-22T19:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o0939,u173,c0283,The one that works,Work,Autumn,2026-12-19T14:02:37.903141+00:00,3,Accessories/Tops,True
+o0940,u043,c0383,A little dressed up,Party,Winter,2026-11-24T03:02:37.903141+00:00,2,Shoes,False
+o0941,u100,c0006,A little dressed up,Work,Spring,2026-11-21T06:02:37.903141+00:00,2,Accessories,False
+o0942,u001,c0275,Weekend favorite,Weekend,Summer,2026-11-17T01:02:37.903141+00:00,2,Dresses/Tops,True
+o0943,u060,c0056,Color after dark,Work,Summer,2026-11-29T21:02:37.903141+00:00,2,Tops,False
+o0944,u002,c0148,Color after dark,Work,Spring,2026-12-26T01:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o0945,u070,c0051,The one that works,Work,Summer,2026-12-16T11:02:37.903141+00:00,3,Accessories/Dresses,False
+o0946,u103,c0317,The one that works,Work,Winter,2026-12-01T08:02:37.903141+00:00,4,Accessories/Bottoms,False
+o0947,u123,c0344,The one that works,Party,Summer,2026-11-14T11:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0948,u132,c0231,Soft layers,Weekend,Spring,2026-12-24T14:02:37.903141+00:00,2,Bottoms,False
+o0949,u001,c0301,Weekend favorite,Work,Autumn,2026-12-20T07:02:37.903141+00:00,2,Accessories/Dresses,True
+o0950,u125,c0047,A good day uniform,Everyday,Winter,2026-12-22T17:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0951,u074,c0103,The one that works,Work,Autumn,2026-11-15T19:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,True
+o0952,u102,c0266,A good day uniform,Everyday,Autumn,2026-12-23T00:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0953,u111,c0112,A good day uniform,First date,Summer,2026-11-17T03:02:37.903141+00:00,2,Bottoms/Tops,False
+o0954,u116,c0105,Color after dark,Everyday,Summer,2026-12-06T10:02:37.903141+00:00,3,Dresses/Tops,False
+o0955,u168,c0160,The one that works,Party,Summer,2026-12-06T02:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,False
+o0956,u079,c0199,Soft layers,First date,Spring,2026-12-17T01:02:37.903141+00:00,2,Accessories/Shoes,False
+o0957,u088,c0073,A little dressed up,Work,Winter,2026-12-14T03:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0958,u065,c0262,Soft layers,Everyday,Autumn,2026-11-21T10:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0959,u163,c0085,Soft layers,Party,Autumn,2026-12-06T13:02:37.903141+00:00,4,Dresses/Tops,False
+o0960,u102,c0144,A little dressed up,Work,Spring,2026-12-12T20:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o0961,u006,c0086,Soft layers,Everyday,Summer,2026-11-20T21:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o0962,u022,c0417,A little dressed up,Everyday,Spring,2026-12-03T15:02:37.903141+00:00,3,Dresses/Outerwear,False
+o0963,u070,c0107,A little dressed up,Weekend,Summer,2026-12-11T18:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o0964,u103,c0394,Weekend favorite,Party,Winter,2026-12-20T15:02:37.903141+00:00,4,Bottoms/Tops,False
+o0965,u148,c0316,Color after dark,First date,Summer,2026-12-27T01:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o0966,u046,c0099,Soft layers,Party,Summer,2026-12-16T23:02:37.903141+00:00,4,Dresses/Shoes/Tops,True
+o0967,u154,c0128,Color after dark,Party,Spring,2026-11-29T12:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,True
+o0968,u198,c0011,Soft layers,Party,Winter,2026-11-18T07:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o0969,u085,c0238,The one that works,Party,Spring,2026-12-06T16:02:37.903141+00:00,4,Bottoms/Tops,True
+o0970,u035,c0387,The one that works,Work,Autumn,2026-11-24T19:02:37.903141+00:00,3,Outerwear/Shoes/Tops,False
+o0971,u184,c0212,Soft layers,Weekend,Winter,2026-11-18T09:02:37.903141+00:00,2,Accessories,True
+o0972,u059,c0138,The one that works,Work,Winter,2026-12-10T02:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0973,u114,c0279,Color after dark,Everyday,Spring,2026-12-24T10:02:37.903141+00:00,2,Bottoms/Shoes,False
+o0974,u033,c0011,Soft layers,Party,Winter,2026-12-13T05:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o0975,u027,c0296,A good day uniform,Party,Autumn,2026-12-04T01:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0976,u073,c0168,Color after dark,First date,Spring,2026-12-11T03:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o0977,u102,c0309,Weekend favorite,First date,Summer,2026-12-02T07:02:37.903141+00:00,2,Outerwear/Shoes,False
+o0978,u012,c0126,Weekend favorite,First date,Spring,2026-11-18T17:02:37.903141+00:00,4,Bottoms/Dresses,False
+o0979,u185,c0243,Color after dark,Party,Summer,2026-11-26T05:02:37.903141+00:00,3,Accessories/Bottoms/Tops,True
+o0980,u092,c0376,A good day uniform,Everyday,Summer,2026-11-15T12:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o0981,u125,c0094,The one that works,Work,Summer,2026-11-27T04:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,True
+o0982,u029,c0338,A little dressed up,Party,Summer,2026-11-17T20:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o0983,u170,c0157,Color after dark,Party,Spring,2026-11-18T10:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Shoes,False
+o0984,u113,c0342,A little dressed up,Work,Spring,2026-11-22T07:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o0985,u008,c0036,Weekend favorite,Everyday,Autumn,2026-12-03T02:02:37.903141+00:00,2,Accessories/Dresses,False
+o0986,u156,c0049,A little dressed up,Party,Winter,2026-11-22T03:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o0987,u170,c0311,The one that works,Everyday,Winter,2026-12-18T06:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,True
+o0988,u051,c0168,Soft layers,First date,Spring,2026-11-20T19:02:37.903141+00:00,2,Accessories/Dresses,False
+o0989,u014,c0222,Color after dark,Weekend,Spring,2026-12-01T23:02:37.903141+00:00,3,Bottoms/Dresses,False
+o0990,u141,c0216,Weekend favorite,Everyday,Summer,2026-11-13T20:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o0991,u105,c0354,Color after dark,First date,Autumn,2026-12-25T20:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o0992,u076,c0253,The one that works,Everyday,Autumn,2026-12-02T06:02:37.903141+00:00,2,Accessories/Bottoms,True
+o0993,u164,c0325,Color after dark,Everyday,Spring,2026-12-02T05:02:37.903141+00:00,2,Outerwear,True
+o0994,u014,c0045,The one that works,Everyday,Spring,2026-12-06T18:02:37.903141+00:00,2,Accessories/Shoes,True
+o0995,u198,c0054,A little dressed up,First date,Winter,2026-12-11T20:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,True
+o0996,u114,c0275,The one that works,Weekend,Summer,2026-11-28T13:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o0997,u106,c0335,Color after dark,Work,Spring,2026-12-20T10:02:37.903141+00:00,3,Bottoms/Tops,False
+o0998,u065,c0334,Soft layers,Weekend,Winter,2026-11-24T04:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o0999,u125,c0172,Weekend favorite,First date,Winter,2026-12-18T00:02:37.903141+00:00,3,Accessories/Dresses,False
+o1000,u126,c0157,Weekend favorite,Party,Spring,2026-12-22T13:02:37.903141+00:00,3,Bottoms/Outerwear,False
+o1001,u149,c0369,Color after dark,First date,Winter,2026-11-24T11:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o1002,u064,c0026,The one that works,Weekend,Spring,2026-12-18T05:02:37.903141+00:00,3,Dresses,False
+o1003,u035,c0001,A little dressed up,First date,Spring,2026-11-25T16:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1004,u165,c0252,Soft layers,Work,Spring,2026-12-09T11:02:37.903141+00:00,2,Bottoms/Outerwear,True
+o1005,u133,c0296,Weekend favorite,Party,Autumn,2026-12-12T19:02:37.903141+00:00,3,Dresses/Shoes,False
+o1006,u013,c0315,Soft layers,Everyday,Autumn,2026-11-20T05:02:37.903141+00:00,2,Outerwear,False
+o1007,u116,c0400,Weekend favorite,Party,Summer,2026-12-22T03:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o1008,u028,c0205,Color after dark,Weekend,Winter,2026-12-14T08:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,False
+o1009,u048,c0079,Color after dark,Party,Spring,2026-12-06T14:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o1010,u093,c0110,A little dressed up,Weekend,Winter,2026-11-23T10:02:37.903141+00:00,2,Dresses,False
+o1011,u063,c0106,Color after dark,Weekend,Summer,2026-12-23T02:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o1012,u043,c0161,Weekend favorite,Party,Winter,2026-11-21T15:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o1013,u193,c0130,Weekend favorite,Everyday,Spring,2026-12-05T00:02:37.903141+00:00,3,Dresses/Tops,False
+o1014,u103,c0170,Color after dark,First date,Winter,2026-11-14T15:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,False
+o1015,u197,c0116,A little dressed up,Work,Winter,2026-12-18T10:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o1016,u162,c0337,Color after dark,Weekend,Summer,2026-11-14T14:02:37.903141+00:00,3,Bottoms/Tops,False
+o1017,u177,c0374,A little dressed up,Party,Autumn,2026-12-23T21:02:37.903141+00:00,3,Bottoms/Dresses,False
+o1018,u178,c0175,Weekend favorite,First date,Summer,2026-11-30T17:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o1019,u041,c0073,Color after dark,Work,Winter,2026-11-28T09:02:37.903141+00:00,3,Accessories/Bottoms,False
+o1020,u060,c0208,A good day uniform,Party,Winter,2026-12-16T05:02:37.903141+00:00,2,Tops,False
+o1021,u133,c0060,Color after dark,Everyday,Summer,2026-11-30T12:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,False
+o1022,u090,c0193,Soft layers,First date,Spring,2026-12-05T02:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o1023,u001,c0014,Weekend favorite,First date,Autumn,2026-12-04T05:02:37.903141+00:00,2,Bottoms/Tops,True
+o1024,u115,c0082,Weekend favorite,Work,Summer,2026-11-29T08:02:37.903141+00:00,2,Outerwear/Tops,True
+o1025,u067,c0165,A little dressed up,Everyday,Autumn,2026-12-03T02:02:37.903141+00:00,4,Bottoms/Tops,True
+o1026,u069,c0218,Color after dark,Everyday,Summer,2026-11-23T14:02:37.903141+00:00,2,Bottoms/Shoes,True
+o1027,u099,c0174,Weekend favorite,Work,Summer,2026-11-19T11:02:37.903141+00:00,3,Bottoms/Outerwear,False
+o1028,u067,c0046,Color after dark,Work,Spring,2026-12-21T01:02:37.903141+00:00,4,Bottoms/Dresses/Tops,True
+o1029,u162,c0381,The one that works,Work,Summer,2026-12-18T20:02:37.903141+00:00,2,Bottoms/Shoes,True
+o1030,u070,c0246,A good day uniform,Weekend,Winter,2026-12-06T10:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o1031,u073,c0145,A little dressed up,Work,Spring,2026-12-22T08:02:37.903141+00:00,4,Dresses/Outerwear,False
+o1032,u044,c0087,A little dressed up,Everyday,Autumn,2026-11-26T10:02:37.903141+00:00,2,Accessories/Tops,False
+o1033,u039,c0381,The one that works,Work,Summer,2026-12-20T18:02:37.903141+00:00,2,Dresses/Shoes,False
+o1034,u033,c0073,The one that works,Work,Winter,2026-12-21T12:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o1035,u013,c0352,A little dressed up,Party,Spring,2026-12-13T22:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1036,u026,c0328,Color after dark,Work,Summer,2026-12-10T17:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o1037,u032,c0414,A good day uniform,Everyday,Summer,2026-12-01T02:02:37.903141+00:00,3,Dresses/Shoes,False
+o1038,u176,c0245,The one that works,First date,Spring,2026-11-15T13:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1039,u105,c0355,A little dressed up,First date,Spring,2026-12-21T17:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1040,u065,c0114,Weekend favorite,Party,Winter,2026-11-17T09:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o1041,u109,c0381,Color after dark,Work,Summer,2026-12-02T13:02:37.903141+00:00,2,Tops,False
+o1042,u188,c0041,A little dressed up,Work,Spring,2026-11-18T03:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o1043,u090,c0079,Weekend favorite,Party,Spring,2026-11-27T14:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,True
+o1044,u031,c0160,A little dressed up,Party,Summer,2026-12-10T21:02:37.903141+00:00,2,Accessories/Dresses,False
+o1045,u072,c0315,Soft layers,Everyday,Autumn,2026-12-03T15:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o1046,u051,c0291,Soft layers,Party,Spring,2026-11-29T11:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,True
+o1047,u036,c0408,Soft layers,Weekend,Spring,2026-11-30T14:02:37.903141+00:00,3,Dresses/Tops,False
+o1048,u081,c0264,A little dressed up,Work,Summer,2026-12-15T08:02:37.903141+00:00,3,Bottoms/Tops,False
+o1049,u142,c0307,The one that works,Work,Spring,2026-12-23T12:02:37.903141+00:00,2,Accessories/Tops,True
+o1050,u108,c0341,Weekend favorite,Weekend,Winter,2026-12-26T17:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1051,u097,c0138,Weekend favorite,Work,Winter,2026-12-07T22:02:37.903141+00:00,4,Dresses,False
+o1052,u160,c0146,The one that works,Party,Spring,2026-11-27T09:02:37.903141+00:00,3,Outerwear/Tops,False
+o1053,u097,c0401,Color after dark,First date,Summer,2026-11-28T05:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o1054,u062,c0174,The one that works,Work,Summer,2026-11-27T02:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1055,u131,c0000,Color after dark,First date,Spring,2026-11-17T01:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1056,u175,c0202,The one that works,Party,Spring,2026-11-22T00:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,True
+o1057,u160,c0067,Weekend favorite,First date,Winter,2026-12-27T05:02:37.903141+00:00,2,Tops,True
+o1058,u072,c0049,A good day uniform,Party,Winter,2026-11-21T14:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o1059,u190,c0322,A good day uniform,Work,Winter,2026-11-19T19:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1060,u169,c0313,A little dressed up,First date,Autumn,2026-12-05T06:02:37.903141+00:00,2,Accessories/Bottoms,False
+o1061,u009,c0390,The one that works,Work,Winter,2026-12-07T08:02:37.903141+00:00,4,Accessories/Shoes/Tops,False
+o1062,u195,c0305,A little dressed up,Weekend,Winter,2026-12-08T02:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1063,u080,c0207,Weekend favorite,Work,Autumn,2026-11-13T14:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o1064,u102,c0057,Soft layers,First date,Summer,2026-12-17T03:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1065,u002,c0197,Soft layers,Party,Spring,2026-12-23T00:02:37.903141+00:00,3,Bottoms/Shoes/Tops,False
+o1066,u027,c0254,Weekend favorite,First date,Autumn,2026-12-08T01:02:37.903141+00:00,3,Bottoms/Dresses,False
+o1067,u110,c0336,The one that works,First date,Summer,2026-11-16T23:02:37.903141+00:00,3,Shoes/Tops,True
+o1068,u125,c0108,Color after dark,Everyday,Autumn,2026-12-14T20:02:37.903141+00:00,2,Dresses/Shoes,True
+o1069,u063,c0388,A good day uniform,Weekend,Winter,2026-12-06T20:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o1070,u143,c0206,A good day uniform,Party,Summer,2026-12-19T19:02:37.903141+00:00,2,Shoes,False
+o1071,u170,c0042,A little dressed up,Party,Autumn,2026-12-05T16:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,True
+o1072,u131,c0364,The one that works,Party,Spring,2026-12-28T00:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1073,u153,c0086,Weekend favorite,Everyday,Summer,2026-11-25T23:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o1074,u052,c0288,Color after dark,Work,Spring,2026-12-08T10:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o1075,u035,c0288,Color after dark,Work,Spring,2026-11-23T03:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o1076,u140,c0402,Weekend favorite,First date,Spring,2026-11-27T05:02:37.903141+00:00,3,Outerwear,True
+o1077,u124,c0345,A good day uniform,First date,Summer,2026-12-04T20:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o1078,u164,c0292,Color after dark,Work,Summer,2026-11-22T02:02:37.903141+00:00,2,Dresses/Tops,False
+o1079,u075,c0250,A little dressed up,Party,Autumn,2026-12-13T19:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o1080,u060,c0013,A little dressed up,Everyday,Summer,2026-11-30T06:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o1081,u056,c0217,The one that works,Weekend,Autumn,2026-12-13T03:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o1082,u080,c0183,A good day uniform,Everyday,Spring,2026-12-02T18:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o1083,u048,c0344,Color after dark,Party,Summer,2026-11-24T23:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o1084,u147,c0120,Weekend favorite,Everyday,Summer,2026-12-19T09:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o1085,u010,c0219,A good day uniform,Weekend,Summer,2026-11-30T18:02:37.903141+00:00,2,Accessories/Bottoms,True
+o1086,u088,c0113,The one that works,Weekend,Autumn,2026-11-18T08:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o1087,u194,c0334,Color after dark,Weekend,Winter,2026-11-14T03:02:37.903141+00:00,4,Bottoms/Dresses,False
+o1088,u054,c0242,The one that works,Party,Winter,2026-12-03T00:02:37.903141+00:00,3,Bottoms/Tops,False
+o1089,u123,c0286,A good day uniform,Party,Spring,2026-11-17T21:02:37.903141+00:00,2,Dresses/Outerwear,True
+o1090,u100,c0292,Soft layers,Work,Summer,2026-12-24T10:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o1091,u033,c0385,Weekend favorite,Work,Spring,2026-12-16T01:02:37.903141+00:00,2,Bottoms/Tops,True
+o1092,u199,c0357,A little dressed up,Everyday,Autumn,2026-12-26T08:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o1093,u175,c0132,Weekend favorite,First date,Spring,2026-11-20T21:02:37.903141+00:00,2,Accessories/Shoes,True
+o1094,u004,c0310,A good day uniform,First date,Summer,2026-12-21T07:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1095,u136,c0355,Soft layers,First date,Spring,2026-11-18T12:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o1096,u040,c0059,Soft layers,Everyday,Winter,2026-12-14T15:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,False
+o1097,u069,c0397,The one that works,First date,Autumn,2026-11-16T16:02:37.903141+00:00,3,Bottoms/Shoes/Tops,True
+o1098,u026,c0322,A little dressed up,Work,Winter,2026-12-23T13:02:37.903141+00:00,4,Outerwear/Shoes,False
+o1099,u172,c0098,A good day uniform,Everyday,Summer,2026-12-23T11:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o1100,u099,c0171,Color after dark,First date,Autumn,2026-12-13T06:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o1101,u062,c0085,The one that works,Party,Autumn,2026-11-21T01:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1102,u146,c0097,A good day uniform,Party,Winter,2026-11-16T04:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o1103,u183,c0397,Soft layers,First date,Autumn,2026-12-12T10:02:37.903141+00:00,2,Accessories/Shoes,False
+o1104,u103,c0185,Color after dark,Party,Autumn,2026-12-25T11:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1105,u123,c0053,Weekend favorite,Everyday,Summer,2026-12-14T07:02:37.903141+00:00,3,Bottoms/Tops,False
+o1106,u126,c0309,A little dressed up,First date,Summer,2026-12-08T21:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o1107,u126,c0218,A little dressed up,Everyday,Summer,2026-11-24T07:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o1108,u035,c0093,Weekend favorite,Everyday,Winter,2026-11-20T19:02:37.903141+00:00,3,Outerwear/Shoes,False
+o1109,u078,c0159,A little dressed up,Everyday,Summer,2026-12-01T01:02:37.903141+00:00,4,Outerwear/Shoes,False
+o1110,u139,c0331,Weekend favorite,Weekend,Winter,2026-11-14T16:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o1111,u018,c0306,Soft layers,First date,Summer,2026-12-19T10:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o1112,u070,c0122,The one that works,Everyday,Spring,2026-11-26T14:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o1113,u177,c0294,The one that works,Weekend,Spring,2026-12-07T02:02:37.903141+00:00,2,Dresses/Shoes,False
+o1114,u186,c0313,The one that works,First date,Autumn,2026-12-05T19:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1115,u176,c0206,The one that works,Party,Summer,2026-11-25T00:02:37.903141+00:00,3,Bottoms/Dresses/Tops,False
+o1116,u155,c0122,The one that works,Everyday,Spring,2026-11-28T18:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,False
+o1117,u142,c0326,Color after dark,Everyday,Autumn,2026-12-15T11:02:37.903141+00:00,4,Outerwear/Shoes/Tops,False
+o1118,u048,c0098,A good day uniform,Everyday,Summer,2026-11-22T19:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o1119,u056,c0236,Weekend favorite,Weekend,Spring,2026-12-09T09:02:37.903141+00:00,3,Dresses/Tops,False
+o1120,u026,c0235,Weekend favorite,First date,Spring,2026-11-21T04:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o1121,u125,c0034,Color after dark,Weekend,Winter,2026-12-27T00:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,True
+o1122,u123,c0168,Soft layers,First date,Spring,2026-12-04T06:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,True
+o1123,u116,c0027,A little dressed up,Weekend,Winter,2026-12-07T06:02:37.903141+00:00,3,Bottoms/Dresses/Tops,True
+o1124,u026,c0419,The one that works,Everyday,Winter,2026-12-18T14:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o1125,u162,c0381,Weekend favorite,Work,Summer,2026-12-13T22:02:37.903141+00:00,2,Bottoms/Shoes,True
+o1126,u129,c0379,The one that works,Work,Autumn,2026-11-14T03:02:37.903141+00:00,2,Dresses,True
+o1127,u176,c0095,The one that works,Weekend,Summer,2026-11-21T06:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Shoes,True
+o1128,u176,c0136,Color after dark,Everyday,Summer,2026-11-24T12:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o1129,u180,c0111,The one that works,First date,Autumn,2026-12-07T15:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o1130,u173,c0054,Soft layers,First date,Winter,2026-12-17T15:02:37.903141+00:00,3,Accessories/Outerwear/Tops,True
+o1131,u107,c0094,A little dressed up,Work,Summer,2026-12-20T20:02:37.903141+00:00,2,Dresses/Tops,False
+o1132,u152,c0262,Soft layers,Everyday,Autumn,2026-12-21T10:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o1133,u117,c0092,Soft layers,First date,Summer,2026-12-09T16:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1134,u151,c0220,Weekend favorite,Everyday,Spring,2026-11-28T00:02:37.903141+00:00,3,Dresses/Outerwear,False
+o1135,u125,c0311,Soft layers,Everyday,Winter,2026-11-20T06:02:37.903141+00:00,2,Outerwear/Shoes,True
+o1136,u067,c0349,A little dressed up,Work,Autumn,2026-12-13T07:02:37.903141+00:00,4,Bottoms/Dresses/Tops,True
+o1137,u119,c0074,Weekend favorite,First date,Summer,2026-12-08T15:02:37.903141+00:00,2,Bottoms/Tops,False
+o1138,u104,c0351,A little dressed up,Work,Autumn,2026-11-28T22:02:37.903141+00:00,3,Bottoms/Shoes,False
+o1139,u187,c0216,Soft layers,Everyday,Summer,2026-11-30T08:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o1140,u022,c0328,A good day uniform,Work,Summer,2026-12-08T14:02:37.903141+00:00,2,Dresses/Tops,False
+o1141,u050,c0238,Weekend favorite,Party,Spring,2026-12-09T13:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o1142,u147,c0119,The one that works,Everyday,Summer,2026-12-18T03:02:37.903141+00:00,3,Bottoms/Tops,False
+o1143,u076,c0234,Color after dark,Work,Winter,2026-12-27T04:02:37.903141+00:00,2,Accessories/Bottoms,False
+o1144,u028,c0251,Weekend favorite,Work,Summer,2026-12-19T17:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1145,u102,c0047,A good day uniform,Everyday,Winter,2026-12-04T23:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1146,u068,c0151,The one that works,Work,Spring,2026-11-30T08:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,True
+o1147,u058,c0065,The one that works,Everyday,Autumn,2026-12-20T19:02:37.903141+00:00,3,Outerwear/Tops,False
+o1148,u022,c0089,The one that works,Weekend,Winter,2026-12-26T00:02:37.903141+00:00,3,Dresses/Outerwear,False
+o1149,u196,c0095,A good day uniform,Weekend,Summer,2026-12-01T10:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,False
+o1150,u165,c0097,Weekend favorite,Party,Winter,2026-12-07T13:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,True
+o1151,u000,c0272,The one that works,Party,Spring,2026-12-19T06:02:37.903141+00:00,4,Accessories/Bottoms/Tops,True
+o1152,u157,c0190,A little dressed up,First date,Winter,2026-12-01T20:02:37.903141+00:00,2,Accessories/Dresses,False
+o1153,u080,c0088,Weekend favorite,Work,Winter,2026-12-09T20:02:37.903141+00:00,2,Bottoms/Outerwear,True
+o1154,u023,c0092,Soft layers,First date,Summer,2026-11-22T20:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1155,u023,c0137,Color after dark,Party,Spring,2026-12-04T17:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o1156,u193,c0396,The one that works,Weekend,Summer,2026-12-15T02:02:37.903141+00:00,3,Dresses/Outerwear,False
+o1157,u059,c0229,A little dressed up,First date,Winter,2026-12-23T03:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o1158,u077,c0140,The one that works,Party,Winter,2026-11-30T11:02:37.903141+00:00,3,Dresses,False
+o1159,u178,c0400,A little dressed up,Party,Summer,2026-12-23T18:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o1160,u153,c0306,Soft layers,First date,Summer,2026-12-05T05:02:37.903141+00:00,4,Accessories/Tops,False
+o1161,u139,c0397,A little dressed up,First date,Autumn,2026-12-16T08:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o1162,u026,c0288,A little dressed up,Work,Spring,2026-11-21T23:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o1163,u089,c0414,Soft layers,Everyday,Summer,2026-12-22T03:02:37.903141+00:00,3,Dresses/Tops,False
+o1164,u055,c0000,Weekend favorite,First date,Spring,2026-12-26T04:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o1165,u163,c0156,Color after dark,Party,Winter,2026-12-27T19:02:37.903141+00:00,4,Dresses/Shoes/Tops,True
+o1166,u062,c0280,A little dressed up,Everyday,Winter,2026-11-22T11:02:37.903141+00:00,2,Accessories/Tops,False
+o1167,u060,c0150,Soft layers,Party,Spring,2026-12-23T00:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,False
+o1168,u016,c0158,Soft layers,Everyday,Summer,2026-12-18T20:02:37.903141+00:00,3,Dresses/Tops,False
+o1169,u018,c0340,The one that works,Work,Spring,2026-11-20T10:02:37.903141+00:00,2,Outerwear/Tops,True
+o1170,u176,c0239,A little dressed up,First date,Spring,2026-12-27T19:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,True
+o1171,u173,c0352,Color after dark,Party,Spring,2026-12-20T23:02:37.903141+00:00,2,Dresses/Tops,False
+o1172,u145,c0221,Color after dark,Weekend,Spring,2026-11-13T23:02:37.903141+00:00,3,Accessories/Dresses,False
+o1173,u015,c0102,A good day uniform,Everyday,Spring,2026-11-27T23:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o1174,u098,c0256,A good day uniform,Everyday,Spring,2026-11-21T21:02:37.903141+00:00,2,Accessories/Tops,False
+o1175,u021,c0156,The one that works,Party,Winter,2026-11-27T08:02:37.903141+00:00,3,Accessories/Bottoms,False
+o1176,u002,c0047,The one that works,Everyday,Winter,2026-11-25T02:02:37.903141+00:00,2,Shoes/Tops,False
+o1177,u104,c0153,Weekend favorite,Weekend,Winter,2026-12-20T15:02:37.903141+00:00,2,Shoes,False
+o1178,u082,c0137,A little dressed up,Party,Spring,2026-12-24T01:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,True
+o1179,u190,c0107,The one that works,Weekend,Summer,2026-11-28T19:02:37.903141+00:00,2,Accessories/Dresses,False
+o1180,u132,c0107,Soft layers,Weekend,Summer,2026-11-29T19:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o1181,u153,c0088,Color after dark,Work,Winter,2026-12-10T05:02:37.903141+00:00,4,Outerwear/Shoes,False
+o1182,u004,c0058,A good day uniform,Everyday,Autumn,2026-12-01T02:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1183,u128,c0207,The one that works,Work,Autumn,2026-12-25T06:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1184,u063,c0049,The one that works,Party,Winter,2026-11-17T13:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,False
+o1185,u069,c0259,The one that works,Party,Summer,2026-11-28T08:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1186,u122,c0120,Color after dark,Everyday,Summer,2026-12-21T00:02:37.903141+00:00,2,Shoes/Tops,False
+o1187,u186,c0011,A little dressed up,Party,Winter,2026-11-15T05:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,False
+o1188,u085,c0355,Color after dark,First date,Spring,2026-12-19T22:02:37.903141+00:00,3,Bottoms/Shoes,False
+o1189,u114,c0313,Soft layers,First date,Autumn,2026-12-13T20:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o1190,u114,c0333,Soft layers,Weekend,Summer,2026-12-23T03:02:37.903141+00:00,3,Dresses/Outerwear,False
+o1191,u151,c0159,A little dressed up,Everyday,Summer,2026-11-26T21:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1192,u003,c0040,Weekend favorite,First date,Winter,2026-12-10T17:02:37.903141+00:00,2,Accessories,False
+o1193,u112,c0050,A good day uniform,Everyday,Summer,2026-12-14T23:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o1194,u046,c0249,Soft layers,Party,Summer,2026-12-07T20:02:37.903141+00:00,3,Accessories/Dresses,False
+o1195,u095,c0080,Color after dark,Everyday,Autumn,2026-12-25T22:02:37.903141+00:00,3,Bottoms/Shoes,False
+o1196,u157,c0156,Soft layers,Party,Winter,2026-11-15T13:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1197,u160,c0182,A little dressed up,Weekend,Spring,2026-11-19T00:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1198,u165,c0274,The one that works,Work,Spring,2026-11-18T05:02:37.903141+00:00,4,Bottoms/Dresses,False
+o1199,u026,c0390,Weekend favorite,Work,Winter,2026-12-16T22:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,False
+o1200,u089,c0049,The one that works,Party,Winter,2026-12-21T12:02:37.903141+00:00,3,Dresses/Shoes,True
+o1201,u100,c0045,Soft layers,Everyday,Spring,2026-11-22T21:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,False
+o1202,u074,c0005,The one that works,First date,Summer,2026-12-14T16:02:37.903141+00:00,4,Dresses/Shoes,False
+o1203,u090,c0244,A good day uniform,Party,Winter,2026-12-16T23:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o1204,u096,c0163,A little dressed up,Party,Summer,2026-12-13T02:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o1205,u007,c0228,Color after dark,Work,Winter,2026-12-27T02:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o1206,u096,c0347,Weekend favorite,Work,Winter,2026-12-27T04:02:37.903141+00:00,4,Dresses/Tops,False
+o1207,u139,c0295,Color after dark,Everyday,Spring,2026-12-24T11:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,False
+o1208,u057,c0191,A good day uniform,Everyday,Winter,2026-11-20T21:02:37.903141+00:00,3,Accessories/Tops,True
+o1209,u118,c0255,A good day uniform,Everyday,Autumn,2026-12-11T11:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o1210,u028,c0281,A little dressed up,Work,Summer,2026-12-25T06:02:37.903141+00:00,4,Outerwear/Tops,True
+o1211,u096,c0015,The one that works,Work,Spring,2026-11-13T11:02:37.903141+00:00,3,Dresses/Outerwear/Tops,False
+o1212,u055,c0108,The one that works,Everyday,Autumn,2026-12-27T06:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o1213,u139,c0419,A little dressed up,Everyday,Winter,2026-11-21T02:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o1214,u008,c0134,Weekend favorite,Weekend,Summer,2026-12-08T18:02:37.903141+00:00,2,Accessories/Dresses,False
+o1215,u062,c0006,Soft layers,Work,Spring,2026-11-21T02:02:37.903141+00:00,3,Bottoms/Tops,False
+o1216,u101,c0001,Color after dark,First date,Spring,2026-12-21T23:02:37.903141+00:00,3,Outerwear/Tops,False
+o1217,u172,c0038,The one that works,Weekend,Winter,2026-11-13T12:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o1218,u192,c0071,Soft layers,Everyday,Autumn,2026-11-20T15:02:37.903141+00:00,2,Accessories/Outerwear,True
+o1219,u026,c0226,The one that works,Work,Autumn,2026-12-08T09:02:37.903141+00:00,3,Outerwear/Tops,False
+o1220,u160,c0334,The one that works,Weekend,Winter,2026-11-19T04:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Shoes,False
+o1221,u171,c0357,A good day uniform,Everyday,Autumn,2026-12-21T17:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o1222,u141,c0390,A good day uniform,Work,Winter,2026-12-10T22:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1223,u167,c0159,Color after dark,Everyday,Summer,2026-12-14T05:02:37.903141+00:00,4,Accessories/Outerwear,False
+o1224,u094,c0368,Color after dark,Weekend,Summer,2026-12-09T22:02:37.903141+00:00,2,Dresses/Outerwear,True
+o1225,u030,c0165,Color after dark,Everyday,Autumn,2026-12-26T20:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1226,u106,c0269,The one that works,Work,Summer,2026-11-29T14:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,False
+o1227,u003,c0121,The one that works,First date,Autumn,2026-12-20T02:02:37.903141+00:00,3,Accessories/Dresses/Shoes,False
+o1228,u058,c0281,A little dressed up,Work,Summer,2026-12-09T02:02:37.903141+00:00,2,Outerwear/Tops,False
+o1229,u194,c0308,The one that works,First date,Summer,2026-12-05T05:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o1230,u041,c0018,Soft layers,First date,Autumn,2026-12-26T21:02:37.903141+00:00,3,Accessories/Dresses/Tops,False
+o1231,u078,c0104,Color after dark,Weekend,Summer,2026-12-08T07:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o1232,u026,c0088,A little dressed up,Work,Winter,2026-12-09T22:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o1233,u027,c0239,Color after dark,First date,Spring,2026-12-15T15:02:37.903141+00:00,3,Bottoms/Shoes,False
+o1234,u135,c0047,Color after dark,Everyday,Winter,2026-11-26T22:02:37.903141+00:00,2,Accessories/Bottoms,False
+o1235,u183,c0184,The one that works,Weekend,Winter,2026-12-02T10:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o1236,u078,c0001,Color after dark,First date,Spring,2026-12-22T01:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o1237,u127,c0310,A good day uniform,First date,Summer,2026-11-20T07:02:37.903141+00:00,3,Accessories/Tops,False
+o1238,u027,c0128,Color after dark,Party,Spring,2026-12-27T12:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o1239,u039,c0028,Soft layers,Work,Winter,2026-12-03T17:02:37.903141+00:00,3,Shoes/Tops,True
+o1240,u174,c0295,The one that works,Everyday,Spring,2026-12-21T06:02:37.903141+00:00,2,Dresses,False
+o1241,u062,c0125,Weekend favorite,Everyday,Winter,2026-11-30T22:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,False
+o1242,u049,c0190,A little dressed up,First date,Winter,2026-11-17T20:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,True
+o1243,u134,c0183,A little dressed up,Everyday,Spring,2026-11-17T21:02:37.903141+00:00,3,Outerwear/Shoes/Tops,False
+o1244,u006,c0206,The one that works,Party,Summer,2026-12-23T13:02:37.903141+00:00,4,Bottoms/Shoes/Tops,False
+o1245,u069,c0172,Weekend favorite,First date,Winter,2026-12-17T15:02:37.903141+00:00,3,Bottoms/Shoes/Tops,True
+o1246,u118,c0152,A little dressed up,Party,Summer,2026-12-25T20:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1247,u014,c0314,Soft layers,First date,Autumn,2026-12-17T10:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o1248,u032,c0356,Color after dark,Weekend,Winter,2026-12-03T14:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o1249,u106,c0020,A little dressed up,Work,Spring,2026-11-22T01:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1250,u074,c0226,A little dressed up,Work,Autumn,2026-11-20T10:02:37.903141+00:00,3,Outerwear/Tops,True
+o1251,u090,c0182,Soft layers,Weekend,Spring,2026-12-10T15:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o1252,u131,c0143,A little dressed up,Weekend,Summer,2026-11-23T17:02:37.903141+00:00,2,Dresses/Outerwear,True
+o1253,u084,c0109,Weekend favorite,Weekend,Autumn,2026-12-27T00:02:37.903141+00:00,2,Dresses/Tops,False
+o1254,u052,c0106,The one that works,Weekend,Summer,2026-12-15T18:02:37.903141+00:00,2,Dresses/Shoes,False
+o1255,u003,c0009,Soft layers,Work,Summer,2026-11-25T20:02:37.903141+00:00,3,Accessories/Tops,False
+o1256,u024,c0387,Color after dark,Work,Autumn,2026-12-21T18:02:37.903141+00:00,2,Dresses/Tops,False
+o1257,u071,c0408,A good day uniform,Weekend,Spring,2026-11-14T08:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Shoes,False
+o1258,u179,c0101,The one that works,First date,Spring,2026-12-03T01:02:37.903141+00:00,3,Dresses/Tops,False
+o1259,u185,c0158,Soft layers,Everyday,Summer,2026-11-28T15:02:37.903141+00:00,2,Accessories/Dresses,False
+o1260,u079,c0218,Weekend favorite,Everyday,Summer,2026-12-12T08:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1261,u165,c0126,Color after dark,First date,Spring,2026-12-06T23:02:37.903141+00:00,2,Dresses,False
+o1262,u009,c0340,Weekend favorite,Work,Spring,2026-11-25T12:02:37.903141+00:00,3,Bottoms/Shoes,False
+o1263,u003,c0204,Weekend favorite,First date,Winter,2026-12-25T15:02:37.903141+00:00,2,Accessories/Shoes,False
+o1264,u024,c0259,A little dressed up,Party,Summer,2026-11-20T03:02:37.903141+00:00,2,Accessories/Dresses,False
+o1265,u070,c0001,Color after dark,First date,Spring,2026-12-14T12:02:37.903141+00:00,2,Dresses/Shoes,False
+o1266,u001,c0226,Soft layers,Work,Autumn,2026-12-17T12:02:37.903141+00:00,4,Accessories/Dresses/Tops,True
+o1267,u018,c0344,A good day uniform,Party,Summer,2026-12-20T01:02:37.903141+00:00,2,Accessories/Bottoms,False
+o1268,u026,c0201,Weekend favorite,Weekend,Winter,2026-12-15T07:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1269,u050,c0369,Weekend favorite,First date,Winter,2026-11-23T19:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear,False
+o1270,u122,c0137,Weekend favorite,Party,Spring,2026-11-18T14:02:37.903141+00:00,3,Outerwear/Shoes,False
+o1271,u132,c0251,The one that works,Work,Summer,2026-12-17T23:02:37.903141+00:00,4,Bottoms/Shoes,False
+o1272,u052,c0126,The one that works,First date,Spring,2026-12-05T05:02:37.903141+00:00,2,Bottoms/Dresses,False
+o1273,u187,c0140,A little dressed up,Party,Winter,2026-11-24T07:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,False
+o1274,u044,c0238,Soft layers,Party,Spring,2026-11-27T06:02:37.903141+00:00,2,Accessories/Dresses,False
+o1275,u014,c0072,Color after dark,First date,Autumn,2026-11-25T04:02:37.903141+00:00,4,Accessories/Dresses/Shoes/Tops,False
+o1276,u092,c0092,Weekend favorite,First date,Summer,2026-11-25T05:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1277,u167,c0377,Soft layers,Everyday,Spring,2026-11-25T18:02:37.903141+00:00,2,Accessories/Tops,False
+o1278,u176,c0337,The one that works,Weekend,Summer,2026-12-12T17:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o1279,u128,c0315,Soft layers,Everyday,Autumn,2026-11-25T19:02:37.903141+00:00,3,Accessories/Tops,False
+o1280,u176,c0227,A little dressed up,Weekend,Autumn,2026-12-19T04:02:37.903141+00:00,3,Outerwear/Tops,False
+o1281,u181,c0016,Color after dark,Work,Autumn,2026-11-29T07:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,True
+o1282,u105,c0178,Color after dark,Work,Spring,2026-12-13T11:02:37.903141+00:00,4,Dresses/Outerwear/Shoes/Tops,False
+o1283,u080,c0221,Color after dark,Weekend,Spring,2026-12-04T06:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,True
+o1284,u041,c0231,Weekend favorite,Weekend,Spring,2026-12-21T12:02:37.903141+00:00,2,Shoes/Tops,False
+o1285,u177,c0407,The one that works,Work,Spring,2026-11-25T22:02:37.903141+00:00,2,Bottoms/Tops,False
+o1286,u198,c0367,A little dressed up,Weekend,Winter,2026-12-10T17:02:37.903141+00:00,2,Bottoms/Tops,False
+o1287,u025,c0107,Soft layers,Weekend,Summer,2026-12-19T00:02:37.903141+00:00,2,Accessories/Bottoms,False
+o1288,u046,c0004,A good day uniform,Everyday,Spring,2026-12-02T01:02:37.903141+00:00,3,Accessories/Shoes,False
+o1289,u107,c0409,Weekend favorite,First date,Winter,2026-11-20T19:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o1290,u101,c0318,A good day uniform,Everyday,Spring,2026-12-09T16:02:37.903141+00:00,2,Outerwear,False
+o1291,u075,c0415,Color after dark,Weekend,Winter,2026-11-30T18:02:37.903141+00:00,2,Bottoms,False
+o1292,u022,c0177,Weekend favorite,First date,Spring,2026-12-15T17:02:37.903141+00:00,3,Accessories/Outerwear,False
+o1293,u185,c0221,The one that works,Weekend,Spring,2026-12-09T13:02:37.903141+00:00,3,Accessories/Shoes/Tops,False
+o1294,u148,c0029,The one that works,Work,Winter,2026-12-05T04:02:37.903141+00:00,3,Outerwear/Shoes/Tops,False
+o1295,u026,c0266,The one that works,Everyday,Autumn,2026-11-20T23:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,False
+o1296,u081,c0233,The one that works,Work,Spring,2026-11-16T18:02:37.903141+00:00,3,Shoes/Tops,False
+o1297,u037,c0079,Color after dark,Party,Spring,2026-12-15T05:02:37.903141+00:00,4,Dresses/Tops,False
+o1298,u162,c0330,The one that works,Party,Winter,2026-11-16T15:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,True
+o1299,u160,c0262,Soft layers,Everyday,Autumn,2026-11-21T00:02:37.903141+00:00,3,Shoes/Tops,True
+o1300,u004,c0299,Weekend favorite,Work,Autumn,2026-12-06T11:02:37.903141+00:00,4,Outerwear/Shoes,False
+o1301,u000,c0354,A good day uniform,First date,Autumn,2026-12-03T20:02:37.903141+00:00,2,Accessories,False
+o1302,u117,c0060,A good day uniform,Everyday,Summer,2026-11-22T12:02:37.903141+00:00,2,Outerwear/Tops,True
+o1303,u047,c0137,A good day uniform,Party,Spring,2026-11-29T08:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,False
+o1304,u044,c0343,A good day uniform,Everyday,Autumn,2026-11-18T00:02:37.903141+00:00,3,Bottoms/Outerwear,False
+o1305,u012,c0061,A little dressed up,Everyday,Autumn,2026-11-17T03:02:37.903141+00:00,3,Accessories/Tops,False
+o1306,u182,c0016,A good day uniform,Work,Autumn,2026-11-23T16:02:37.903141+00:00,3,Bottoms/Dresses,False
+o1307,u165,c0044,Soft layers,First date,Summer,2026-12-05T17:02:37.903141+00:00,3,Dresses/Shoes,False
+o1308,u199,c0024,A little dressed up,Work,Autumn,2026-12-10T14:02:37.903141+00:00,3,Bottoms/Tops,False
+o1309,u026,c0340,Soft layers,Work,Spring,2026-11-30T21:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1310,u087,c0367,A little dressed up,Weekend,Winter,2026-12-17T17:02:37.903141+00:00,2,Outerwear/Tops,False
+o1311,u119,c0380,A good day uniform,First date,Autumn,2026-11-29T08:02:37.903141+00:00,2,Shoes/Tops,False
+o1312,u149,c0065,A good day uniform,Everyday,Autumn,2026-12-23T23:02:37.903141+00:00,2,Outerwear,False
+o1313,u160,c0262,A good day uniform,Everyday,Autumn,2026-12-17T11:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes,False
+o1314,u141,c0246,A little dressed up,Weekend,Winter,2026-12-26T23:02:37.903141+00:00,2,Outerwear/Shoes,True
+o1315,u179,c0093,Soft layers,Everyday,Winter,2026-12-27T20:02:37.903141+00:00,4,Outerwear/Shoes/Tops,False
+o1316,u141,c0288,A good day uniform,Work,Spring,2026-11-17T18:02:37.903141+00:00,4,Bottoms/Dresses/Tops,True
+o1317,u128,c0006,Soft layers,Work,Spring,2026-12-25T23:02:37.903141+00:00,2,Shoes/Tops,False
+o1318,u160,c0202,A good day uniform,Party,Spring,2026-11-21T10:02:37.903141+00:00,2,Dresses/Tops,False
+o1319,u129,c0202,Soft layers,Party,Spring,2026-12-10T08:02:37.903141+00:00,2,Dresses/Tops,False
+o1320,u192,c0308,Weekend favorite,First date,Summer,2026-12-07T06:02:37.903141+00:00,3,Accessories/Bottoms/Outerwear,False
+o1321,u199,c0330,Weekend favorite,Party,Winter,2026-12-17T13:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1322,u042,c0121,The one that works,First date,Autumn,2026-12-10T04:02:37.903141+00:00,4,Accessories/Dresses/Tops,True
+o1323,u020,c0213,A little dressed up,Everyday,Winter,2026-12-23T01:02:37.903141+00:00,3,Accessories/Tops,False
+o1324,u127,c0018,Soft layers,First date,Autumn,2026-11-25T14:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,True
+o1325,u033,c0060,Weekend favorite,Everyday,Summer,2026-12-19T12:02:37.903141+00:00,2,Dresses/Tops,False
+o1326,u118,c0359,A good day uniform,Weekend,Winter,2026-12-12T08:02:37.903141+00:00,3,Dresses/Outerwear/Tops,True
+o1327,u123,c0199,A good day uniform,First date,Spring,2026-11-24T09:02:37.903141+00:00,2,Accessories/Dresses,False
+o1328,u064,c0306,The one that works,First date,Summer,2026-12-15T13:02:37.903141+00:00,3,Accessories/Bottoms/Dresses,True
+o1329,u088,c0139,Weekend favorite,Weekend,Winter,2026-11-27T16:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1330,u062,c0075,A little dressed up,Party,Winter,2026-12-04T00:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o1331,u106,c0014,Color after dark,First date,Autumn,2026-12-20T13:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1332,u171,c0059,A good day uniform,Everyday,Winter,2026-11-18T10:02:37.903141+00:00,2,Outerwear,False
+o1333,u169,c0072,Weekend favorite,First date,Autumn,2026-12-10T03:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o1334,u142,c0200,A good day uniform,Party,Spring,2026-12-08T06:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,True
+o1335,u013,c0301,Weekend favorite,Work,Autumn,2026-11-16T00:02:37.903141+00:00,3,Accessories/Outerwear/Shoes,False
+o1336,u196,c0410,A little dressed up,Work,Winter,2026-11-15T21:02:37.903141+00:00,2,Bottoms,False
+o1337,u003,c0105,Weekend favorite,Everyday,Summer,2026-11-24T07:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o1338,u023,c0235,Color after dark,First date,Spring,2026-11-25T22:02:37.903141+00:00,4,Bottoms/Dresses/Shoes,False
+o1339,u188,c0167,A good day uniform,Weekend,Spring,2026-11-29T19:02:37.903141+00:00,2,Shoes/Tops,False
+o1340,u069,c0419,A little dressed up,Everyday,Winter,2026-12-25T06:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,False
+o1341,u059,c0058,Weekend favorite,Everyday,Autumn,2026-12-01T02:02:37.903141+00:00,4,Bottoms/Shoes,False
+o1342,u161,c0109,A little dressed up,Weekend,Autumn,2026-12-21T12:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Tops,False
+o1343,u096,c0241,Soft layers,Weekend,Winter,2026-12-10T10:02:37.903141+00:00,2,Outerwear/Tops,False
+o1344,u102,c0067,A good day uniform,First date,Winter,2026-12-27T03:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,False
+o1345,u026,c0243,Weekend favorite,Party,Summer,2026-12-15T04:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1346,u195,c0182,Soft layers,Weekend,Spring,2026-11-24T14:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o1347,u015,c0251,Color after dark,Work,Summer,2026-11-26T07:02:37.903141+00:00,3,Accessories/Dresses/Outerwear,False
+o1348,u096,c0144,A good day uniform,Work,Spring,2026-12-06T23:02:37.903141+00:00,4,Bottoms/Tops,False
+o1349,u118,c0335,Weekend favorite,Work,Spring,2026-12-07T07:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o1350,u031,c0290,Weekend favorite,First date,Summer,2026-12-02T06:02:37.903141+00:00,2,Shoes/Tops,False
+o1351,u085,c0320,A little dressed up,Weekend,Winter,2026-12-14T20:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1352,u184,c0359,A little dressed up,Weekend,Winter,2026-11-18T15:02:37.903141+00:00,3,Dresses/Outerwear/Shoes,False
+o1353,u073,c0251,Weekend favorite,Work,Summer,2026-11-25T04:02:37.903141+00:00,2,Dresses/Shoes,False
+o1354,u174,c0121,Soft layers,First date,Autumn,2026-12-19T13:02:37.903141+00:00,4,Accessories/Bottoms/Tops,False
+o1355,u134,c0391,A little dressed up,Work,Spring,2026-12-04T05:02:37.903141+00:00,2,Tops,True
+o1356,u143,c0406,Soft layers,First date,Winter,2026-12-14T16:02:37.903141+00:00,2,Shoes,False
+o1357,u089,c0184,A little dressed up,Weekend,Winter,2026-11-18T03:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o1358,u069,c0288,Weekend favorite,Work,Spring,2026-12-24T06:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Shoes,False
+o1359,u040,c0170,Weekend favorite,First date,Winter,2026-12-22T13:02:37.903141+00:00,2,Accessories/Dresses,False
+o1360,u156,c0042,The one that works,Party,Autumn,2026-12-16T17:02:37.903141+00:00,3,Accessories/Dresses,False
+o1361,u113,c0077,Soft layers,Weekend,Autumn,2026-11-16T23:02:37.903141+00:00,4,Accessories/Outerwear/Shoes/Tops,False
+o1362,u062,c0136,A good day uniform,Everyday,Summer,2026-11-19T11:02:37.903141+00:00,2,Bottoms/Tops,False
+o1363,u173,c0248,Color after dark,Party,Autumn,2026-12-25T12:02:37.903141+00:00,4,Accessories/Shoes,True
+o1364,u032,c0013,Soft layers,Everyday,Summer,2026-11-30T03:02:37.903141+00:00,4,Accessories/Dresses/Tops,False
+o1365,u004,c0262,A good day uniform,Everyday,Autumn,2026-12-22T11:02:37.903141+00:00,4,Accessories/Dresses/Shoes,False
+o1366,u024,c0178,The one that works,Work,Spring,2026-12-01T18:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o1367,u130,c0323,Soft layers,Party,Winter,2026-12-19T14:02:37.903141+00:00,2,Dresses/Shoes,False
+o1368,u050,c0048,Soft layers,Weekend,Spring,2026-12-20T09:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,False
+o1369,u194,c0050,Weekend favorite,Everyday,Summer,2026-12-01T23:02:37.903141+00:00,2,Shoes,False
+o1370,u117,c0019,A little dressed up,Weekend,Winter,2026-11-19T08:02:37.903141+00:00,2,Outerwear,False
+o1371,u155,c0179,A little dressed up,Party,Autumn,2026-12-22T14:02:37.903141+00:00,4,Accessories/Bottoms/Shoes/Tops,False
+o1372,u142,c0318,The one that works,Everyday,Spring,2026-11-23T23:02:37.903141+00:00,3,Accessories/Shoes/Tops,True
+o1373,u131,c0128,Soft layers,Party,Spring,2026-11-15T04:02:37.903141+00:00,2,Accessories/Dresses,True
+o1374,u018,c0176,The one that works,Everyday,Autumn,2026-12-06T21:02:37.903141+00:00,4,Accessories/Bottoms/Dresses/Outerwear,True
+o1375,u035,c0081,A good day uniform,Work,Winter,2026-12-09T14:02:37.903141+00:00,2,Bottoms/Dresses,False
+o1376,u118,c0370,A little dressed up,Weekend,Autumn,2026-12-19T09:02:37.903141+00:00,4,Accessories/Shoes/Tops,False
+o1377,u139,c0227,A little dressed up,Weekend,Autumn,2026-12-01T15:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1378,u025,c0351,The one that works,Work,Autumn,2026-12-23T16:02:37.903141+00:00,3,Bottoms/Shoes,True
+o1379,u016,c0270,The one that works,Weekend,Summer,2026-11-14T17:02:37.903141+00:00,4,Accessories/Dresses/Outerwear,True
+o1380,u032,c0254,The one that works,First date,Autumn,2026-12-17T18:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1381,u004,c0164,A little dressed up,Everyday,Spring,2026-12-08T08:02:37.903141+00:00,2,Outerwear/Tops,False
+o1382,u020,c0306,A little dressed up,First date,Summer,2026-12-26T08:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1383,u068,c0025,Soft layers,Weekend,Spring,2026-12-14T04:02:37.903141+00:00,2,Shoes/Tops,True
+o1384,u108,c0287,A good day uniform,Weekend,Spring,2026-11-16T06:02:37.903141+00:00,3,Outerwear/Shoes,False
+o1385,u183,c0207,A good day uniform,Work,Autumn,2026-12-13T07:02:37.903141+00:00,3,Accessories/Outerwear,False
+o1386,u041,c0078,A little dressed up,Everyday,Autumn,2026-12-14T03:02:37.903141+00:00,2,Bottoms/Tops,False
+o1387,u026,c0187,Color after dark,Party,Autumn,2026-12-28T08:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1388,u048,c0090,Weekend favorite,First date,Autumn,2026-12-01T12:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,False
+o1389,u157,c0385,Soft layers,Work,Spring,2026-11-25T23:02:37.903141+00:00,4,Outerwear/Tops,False
+o1390,u017,c0339,Soft layers,Work,Summer,2026-11-30T17:02:37.903141+00:00,3,Accessories/Dresses,False
+o1391,u071,c0306,A good day uniform,First date,Summer,2026-12-26T13:02:37.903141+00:00,2,Tops,False
+o1392,u176,c0303,A little dressed up,First date,Autumn,2026-12-17T06:02:37.903141+00:00,3,Outerwear/Tops,False
+o1393,u008,c0304,Weekend favorite,Weekend,Autumn,2026-11-26T22:02:37.903141+00:00,2,Bottoms/Dresses,True
+o1394,u162,c0041,A good day uniform,Work,Spring,2026-12-26T11:02:37.903141+00:00,2,Dresses,True
+o1395,u187,c0277,A little dressed up,Everyday,Winter,2026-12-08T20:02:37.903141+00:00,2,Dresses,False
+o1396,u008,c0091,A good day uniform,Everyday,Autumn,2026-12-21T07:02:37.903141+00:00,2,Accessories,False
+o1397,u128,c0101,Weekend favorite,First date,Spring,2026-11-30T04:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1398,u002,c0206,A little dressed up,Party,Summer,2026-12-26T00:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1399,u084,c0277,A good day uniform,Everyday,Winter,2026-11-14T22:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o1400,u111,c0130,Color after dark,Everyday,Spring,2026-11-19T18:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o1401,u148,c0377,Color after dark,Everyday,Spring,2026-12-03T22:02:37.903141+00:00,4,Accessories/Shoes/Tops,False
+o1402,u082,c0352,The one that works,Party,Spring,2026-11-22T06:02:37.903141+00:00,2,Shoes/Tops,True
+o1403,u060,c0007,A good day uniform,First date,Winter,2026-12-03T04:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o1404,u110,c0089,Weekend favorite,Weekend,Winter,2026-11-24T22:02:37.903141+00:00,4,Accessories/Bottoms/Shoes,True
+o1405,u180,c0030,Color after dark,Party,Winter,2026-11-24T20:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o1406,u165,c0253,Weekend favorite,Everyday,Autumn,2026-12-07T02:02:37.903141+00:00,2,Outerwear/Shoes,True
+o1407,u179,c0053,A little dressed up,Everyday,Summer,2026-12-11T19:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,False
+o1408,u165,c0387,A good day uniform,Work,Autumn,2026-12-25T13:02:37.903141+00:00,2,Bottoms/Dresses,False
+o1409,u186,c0393,The one that works,Work,Summer,2026-12-13T07:02:37.903141+00:00,4,Accessories/Bottoms/Dresses,False
+o1410,u126,c0348,A little dressed up,Everyday,Autumn,2026-11-26T14:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1411,u099,c0059,Weekend favorite,Everyday,Winter,2026-12-12T11:02:37.903141+00:00,3,Bottoms/Dresses/Outerwear,False
+o1412,u026,c0088,Color after dark,Work,Winter,2026-12-17T16:02:37.903141+00:00,3,Outerwear/Shoes,False
+o1413,u113,c0361,Weekend favorite,Everyday,Summer,2026-11-23T15:02:37.903141+00:00,4,Bottoms/Dresses,False
+o1414,u059,c0259,A little dressed up,Party,Summer,2026-12-15T13:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o1415,u121,c0120,Color after dark,Everyday,Summer,2026-12-13T11:02:37.903141+00:00,4,Dresses/Outerwear/Shoes,False
+o1416,u114,c0261,Soft layers,Party,Autumn,2026-11-29T14:02:37.903141+00:00,2,Bottoms/Dresses,False
+o1417,u060,c0383,A little dressed up,Party,Winter,2026-11-30T05:02:37.903141+00:00,4,Accessories/Outerwear/Tops,False
+o1418,u033,c0195,The one that works,Party,Winter,2026-11-28T13:02:37.903141+00:00,2,Accessories/Tops,True
+o1419,u160,c0065,Weekend favorite,Everyday,Autumn,2026-11-21T06:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,False
+o1420,u037,c0296,Soft layers,Party,Autumn,2026-11-23T20:02:37.903141+00:00,3,Outerwear/Shoes,False
+o1421,u172,c0285,Soft layers,First date,Spring,2026-11-25T09:02:37.903141+00:00,3,Accessories/Shoes/Tops,True
+o1422,u082,c0066,Color after dark,Party,Autumn,2026-11-29T00:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1423,u148,c0276,Weekend favorite,Party,Autumn,2026-12-12T14:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1424,u074,c0028,Color after dark,Work,Winter,2026-11-13T16:02:37.903141+00:00,2,Outerwear/Tops,False
+o1425,u136,c0170,Weekend favorite,First date,Winter,2026-12-19T16:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1426,u020,c0219,Weekend favorite,Weekend,Summer,2026-11-15T22:02:37.903141+00:00,4,Accessories/Outerwear/Shoes/Tops,False
+o1427,u143,c0286,The one that works,Party,Spring,2026-11-21T21:02:37.903141+00:00,2,Shoes/Tops,False
+o1428,u098,c0296,Soft layers,Party,Autumn,2026-11-23T16:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1429,u056,c0221,Soft layers,Weekend,Spring,2026-12-12T23:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1430,u173,c0214,Color after dark,Party,Summer,2026-11-20T10:02:37.903141+00:00,4,Accessories/Outerwear/Tops,True
+o1431,u075,c0354,The one that works,First date,Autumn,2026-11-25T23:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear/Tops,False
+o1432,u182,c0004,The one that works,Everyday,Spring,2026-11-30T09:02:37.903141+00:00,3,Bottoms/Outerwear/Shoes,True
+o1433,u084,c0382,Soft layers,Party,Autumn,2026-11-21T10:02:37.903141+00:00,2,Bottoms/Tops,False
+o1434,u147,c0146,A little dressed up,Party,Spring,2026-12-09T20:02:37.903141+00:00,2,Bottoms/Dresses,False
+o1435,u087,c0304,The one that works,Weekend,Autumn,2026-12-07T18:02:37.903141+00:00,4,Accessories/Outerwear,False
+o1436,u111,c0311,Weekend favorite,Everyday,Winter,2026-12-16T12:02:37.903141+00:00,3,Bottoms/Dresses,False
+o1437,u117,c0373,Color after dark,Everyday,Spring,2026-12-22T11:02:37.903141+00:00,3,Dresses/Tops,False
+o1438,u024,c0291,Soft layers,Party,Spring,2026-12-10T01:02:37.903141+00:00,4,Dresses/Shoes/Tops,False
+o1439,u165,c0416,A little dressed up,Weekend,Autumn,2026-12-11T12:02:37.903141+00:00,3,Bottoms/Dresses,False
+o1440,u159,c0263,A little dressed up,First date,Summer,2026-12-18T20:02:37.903141+00:00,4,Dresses/Tops,False
+o1441,u050,c0105,A little dressed up,Everyday,Summer,2026-11-22T01:02:37.903141+00:00,3,Accessories/Tops,False
+o1442,u039,c0347,The one that works,Work,Winter,2026-12-15T18:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1443,u004,c0076,Weekend favorite,First date,Winter,2026-11-22T16:02:37.903141+00:00,2,Dresses/Shoes,False
+o1444,u055,c0172,A little dressed up,First date,Winter,2026-11-27T00:02:37.903141+00:00,2,Bottoms/Outerwear,False
+o1445,u012,c0294,Soft layers,Weekend,Spring,2026-11-14T04:02:37.903141+00:00,2,Bottoms/Tops,False
+o1446,u119,c0398,Soft layers,Work,Summer,2026-11-21T22:02:37.903141+00:00,3,Shoes/Tops,False
+o1447,u173,c0378,A good day uniform,First date,Summer,2026-12-21T21:02:37.903141+00:00,4,Outerwear/Shoes/Tops,False
+o1448,u037,c0409,Soft layers,First date,Winter,2026-12-10T11:02:37.903141+00:00,3,Outerwear/Tops,False
+o1449,u186,c0378,A good day uniform,First date,Summer,2026-12-21T09:02:37.903141+00:00,3,Dresses/Shoes/Tops,False
+o1450,u004,c0305,A little dressed up,Weekend,Winter,2026-12-01T03:02:37.903141+00:00,2,Dresses/Shoes,False
+o1451,u062,c0174,A little dressed up,Work,Summer,2026-12-04T23:02:37.903141+00:00,4,Bottoms/Dresses/Tops,False
+o1452,u110,c0034,A good day uniform,Weekend,Winter,2026-12-02T04:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o1453,u066,c0162,Weekend favorite,First date,Summer,2026-12-03T03:02:37.903141+00:00,4,Accessories/Outerwear/Shoes/Tops,False
+o1454,u101,c0141,Weekend favorite,Party,Summer,2026-11-14T22:02:37.903141+00:00,3,Accessories/Outerwear/Tops,False
+o1455,u035,c0012,The one that works,Everyday,Autumn,2026-12-04T22:02:37.903141+00:00,2,Outerwear/Tops,False
+o1456,u009,c0075,A little dressed up,Party,Winter,2026-11-25T13:02:37.903141+00:00,2,Dresses/Tops,False
+o1457,u070,c0305,A good day uniform,Weekend,Winter,2026-12-05T20:02:37.903141+00:00,2,Accessories/Shoes,False
+o1458,u101,c0159,A little dressed up,Everyday,Summer,2026-12-16T00:02:37.903141+00:00,4,Outerwear/Shoes,True
+o1459,u130,c0087,A little dressed up,Everyday,Autumn,2026-12-17T06:02:37.903141+00:00,4,Bottoms/Outerwear/Shoes/Tops,False
+o1460,u072,c0161,A good day uniform,Party,Winter,2026-11-17T21:02:37.903141+00:00,4,Bottoms/Outerwear/Tops,False
+o1461,u147,c0005,The one that works,First date,Summer,2026-11-28T14:02:37.903141+00:00,3,Bottoms/Dresses,False
+o1462,u074,c0128,A little dressed up,Party,Spring,2026-12-25T18:02:37.903141+00:00,4,Dresses/Outerwear,False
+o1463,u042,c0010,Weekend favorite,Weekend,Autumn,2026-12-23T02:02:37.903141+00:00,4,Dresses/Outerwear/Tops,True
+o1464,u181,c0078,The one that works,Everyday,Autumn,2026-11-26T06:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1465,u025,c0308,The one that works,First date,Summer,2026-11-24T05:02:37.903141+00:00,2,Dresses/Shoes,True
+o1466,u114,c0072,The one that works,First date,Autumn,2026-12-21T11:02:37.903141+00:00,2,Bottoms/Dresses,False
+o1467,u179,c0350,Weekend favorite,Work,Summer,2026-12-03T15:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1468,u110,c0336,Soft layers,First date,Summer,2026-11-21T09:02:37.903141+00:00,4,Accessories/Bottoms/Outerwear/Tops,True
+o1469,u127,c0036,A little dressed up,Everyday,Autumn,2026-12-15T22:02:37.903141+00:00,4,Accessories/Tops,False
+o1470,u009,c0223,Color after dark,Everyday,Autumn,2026-11-20T08:02:37.903141+00:00,3,Accessories/Dresses,False
+o1471,u193,c0017,Soft layers,Work,Winter,2026-11-20T12:02:37.903141+00:00,2,Accessories/Dresses,False
+o1472,u006,c0247,Color after dark,First date,Autumn,2026-11-19T11:02:37.903141+00:00,4,Accessories/Outerwear/Shoes,True
+o1473,u055,c0347,Color after dark,Work,Winter,2026-12-16T01:02:37.903141+00:00,3,Dresses/Outerwear,False
+o1474,u169,c0271,The one that works,Party,Winter,2026-12-24T14:02:37.903141+00:00,2,Dresses/Tops,False
+o1475,u063,c0292,A good day uniform,Work,Summer,2026-12-17T21:02:37.903141+00:00,3,Dresses/Tops,False
+o1476,u076,c0260,Soft layers,Weekend,Winter,2026-11-16T12:02:37.903141+00:00,2,Accessories/Bottoms,False
+o1477,u082,c0177,Soft layers,First date,Spring,2026-12-26T07:02:37.903141+00:00,4,Bottoms/Dresses/Shoes/Tops,True
+o1478,u107,c0344,A little dressed up,Party,Summer,2026-12-27T10:02:37.903141+00:00,4,Outerwear/Tops,False
+o1479,u058,c0190,A little dressed up,First date,Winter,2026-12-17T19:02:37.903141+00:00,4,Accessories/Dresses/Outerwear/Tops,False
+o1480,u018,c0341,Color after dark,Weekend,Winter,2026-11-17T22:02:37.903141+00:00,2,Dresses,False
+o1481,u104,c0175,The one that works,First date,Summer,2026-12-09T12:02:37.903141+00:00,2,Accessories/Shoes,False
+o1482,u115,c0177,Color after dark,First date,Spring,2026-12-28T05:02:37.903141+00:00,2,Outerwear/Tops,False
+o1483,u031,c0074,Weekend favorite,First date,Summer,2026-11-16T23:02:37.903141+00:00,3,Bottoms/Dresses,False
+o1484,u193,c0360,A good day uniform,First date,Spring,2026-12-28T01:02:37.903141+00:00,2,Accessories/Outerwear,False
+o1485,u118,c0343,The one that works,Everyday,Autumn,2026-12-04T04:02:37.903141+00:00,2,Bottoms/Shoes,False
+o1486,u033,c0252,Weekend favorite,Work,Spring,2026-11-18T03:02:37.903141+00:00,2,Outerwear,False
+o1487,u193,c0116,Weekend favorite,Work,Winter,2026-12-14T12:02:37.903141+00:00,2,Dresses,True
+o1488,u136,c0207,A good day uniform,Work,Autumn,2026-11-14T00:02:37.903141+00:00,4,Accessories/Dresses,False
+o1489,u067,c0367,Weekend favorite,Weekend,Winter,2026-11-26T23:02:37.903141+00:00,3,Bottoms/Outerwear/Tops,True
+o1490,u127,c0112,Soft layers,First date,Summer,2026-12-18T06:02:37.903141+00:00,3,Accessories/Tops,False
+o1491,u165,c0024,Soft layers,Work,Autumn,2026-12-23T01:02:37.903141+00:00,3,Bottoms/Dresses/Shoes,False
+o1492,u074,c0203,Color after dark,Party,Autumn,2026-11-28T10:02:37.903141+00:00,4,Dresses/Outerwear/Tops,False
+o1493,u178,c0181,A little dressed up,Work,Spring,2026-11-14T01:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1494,u110,c0377,Soft layers,Everyday,Spring,2026-12-22T10:02:37.903141+00:00,4,Outerwear/Tops,False
+o1495,u092,c0403,A good day uniform,Weekend,Autumn,2026-11-19T01:02:37.903141+00:00,2,Dresses/Outerwear,False
+o1496,u092,c0110,The one that works,Weekend,Winter,2026-11-26T10:02:37.903141+00:00,4,Bottoms/Dresses/Outerwear,False
+o1497,u056,c0090,Soft layers,First date,Autumn,2026-12-10T20:02:37.903141+00:00,2,Tops,True
+o1498,u034,c0132,Soft layers,First date,Spring,2026-12-20T05:02:37.903141+00:00,2,Outerwear/Shoes,False
+o1499,u019,c0205,A little dressed up,Weekend,Winter,2026-11-18T04:02:37.903141+00:00,2,Shoes,True

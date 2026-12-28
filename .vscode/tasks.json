@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run CloseTea in browser",
+			"type": "shell",
+			"command": "streamlit",
+			"args": [
+				"run",
+				"CloseTea-app/app.py",
+				"--server.address",
+				"0.0.0.0",
+				"--server.port",
+				"8501",
+				"--server.headless",
+				"true"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
